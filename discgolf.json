@@ -1,22 +1,7 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "3rd Annual Renny PPC Holiday Flex",
-   "url": "https://www.discgolfscene.com/tournaments/3rd_Annual_Renny_PPC_Flex_2026",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "tier": "PDGA Flex C-tier",
-   "format": "Flex start",
-   "course": "Renaissance Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 74,
-   "cap": null,
-   "regOpen": true
-  },
   {
    "name": "2026 Charlotte Doubles Championship",
    "url": "https://www.discgolfscene.com/tournaments/2026_Charlotte_Doubles_Championship",
@@ -28,9 +13,9 @@
    "city": "Monroe",
    "state": "NC",
    "close": false,
-   "players": 44,
+   "players": 50,
    "cap": 72,
-   "regOpen": true
+   "regOpen": false
   },
   {
    "name": "Birdie Derby at Renske",
@@ -58,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 10,
+   "players": 11,
    "cap": null,
    "regOpen": true
   },
@@ -133,7 +118,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 67,
+   "players": 68,
    "cap": 216,
    "regOpen": true
   }
