@@ -1,108 +1,7 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "https://foodtruckscharlotte.org/",
  "days": [
-  {
-   "date": "2026-11-29",
-   "stops": [
-    {
-     "truck": "S&K Funnel Cakes",
-     "cuisine": "Desserts, American",
-     "spot": "Friendship MBC  Food Truck Rally",
-     "street": "3400 Beatties Ford Rd",
-     "city": "Charlotte",
-     "start": "9:00 AM",
-     "end": "3:00 PM",
-     "lat": 35.28025,
-     "lon": -80.85551,
-     "url": "https://foodtruckscharlotte.org/member/skfunnelcake"
-    },
-    {
-     "truck": "Flaming bird bbq",
-     "cuisine": "Burgers, American, Barbeque",
-     "spot": "Farmers Market",
-     "street": "1801 Yorkmont Rd",
-     "city": "Charlotte",
-     "start": "10:00 AM",
-     "end": "2:00 PM",
-     "lat": 35.18677,
-     "lon": -80.91006,
-     "url": "https://foodtruckscharlotte.org/member/Falmingbirdbbq"
-    },
-    {
-     "truck": "Tacos Las Catrinas",
-     "cuisine": "Mexican",
-     "spot": "Plot",
-     "street": "1518 Lyon Ct",
-     "city": "Charlotte",
-     "start": "10:00 AM",
-     "end": "2:00 PM",
-     "lat": 35.21901,
-     "lon": -80.80007,
-     "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
-    },
-    {
-     "truck": "La Señora De Hotdogs",
-     "cuisine": "Comfort Food, Breakfast, Spanish",
-     "spot": "Carolina Rent to Own",
-     "street": "3109 Freedom Dr",
-     "city": "Charlotte",
-     "start": "1:00 PM",
-     "end": "8:00 PM",
-     "lat": 35.242,
-     "lon": -80.88921,
-     "url": "https://foodtruckscharlotte.org/member/SenoraDeHotdogs"
-    },
-    {
-     "truck": "Deejai Food Truck",
-     "cuisine": "Thai, Asian Fusion",
-     "spot": "The Chamber by Wooden Robot",
-     "street": "416 E 36th St Ste 100",
-     "city": "Charlotte",
-     "start": "2:00 PM",
-     "end": "8:00 PM",
-     "lat": 35.24879,
-     "lon": -80.8062,
-     "url": "https://foodtruckscharlotte.org/member/Deejai"
-    },
-    {
-     "truck": "Tacos Las Catrinas",
-     "cuisine": "Mexican",
-     "spot": "Carolina Holiday Light Spectacular",
-     "street": "11611 N Community House Rd",
-     "city": "Charlotte",
-     "start": "4:00 PM",
-     "end": "10:00 PM",
-     "lat": 35.06028,
-     "lon": -80.83908,
-     "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
-    },
-    {
-     "truck": "Queen City Cheesesteaks",
-     "cuisine": "Cheesesteaks, Wings, American",
-     "spot": "Daniel Stowe Conservatory",
-     "street": "6500 S New Hope Rd",
-     "city": "Belmont",
-     "start": "5:00 PM",
-     "end": "10:00 PM",
-     "lat": 35.16741,
-     "lon": -81.05684,
-     "url": "https://foodtruckscharlotte.org/member/queencitycheesesteak"
-    },
-    {
-     "truck": "Round The Way Eatery",
-     "cuisine": "Seafood, Fish & Chips, Southern",
-     "spot": "5407 Statesville Rd",
-     "street": "5407 Statesville Rd",
-     "city": "Charlotte",
-     "start": "7:30 PM",
-     "end": "3:00 AM",
-     "lat": 35.29359,
-     "lon": -80.83877,
-     "url": "https://foodtruckscharlotte.org/member/RoundTheWayEatery"
-    }
-   ]
-  },
   {
    "date": "2026-11-30",
    "stops": [
@@ -290,6 +189,18 @@
      "lat": 35.32676,
      "lon": -80.75519,
      "url": "https://foodtruckscharlotte.org/member/KabutoOnWheels"
+    },
+    {
+     "truck": "Baltimore CrabCakeCo CLT",
+     "cuisine": "Seafood, Coastal, Soup",
+     "spot": "Matthews Glen",
+     "street": "733 Pavilion View Dr",
+     "city": "Matthews",
+     "start": "11:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.11859,
+     "lon": -80.73814,
+     "url": "https://foodtruckscharlotte.org/member/BaltimoreCrabCakeCLT"
     },
     {
      "truck": "Norma’s Latin Fusion",
@@ -847,6 +758,30 @@
      "url": "https://foodtruckscharlotte.org/member/TravelinTomsEGC"
     },
     {
+     "truck": "Norma’s Latin Fusion",
+     "cuisine": "Colombian, Latin American, Caribbean",
+     "spot": "Pins Mechanical Co",
+     "street": "307 W Tremont Ave",
+     "city": "Charlotte",
+     "start": "2:00 PM",
+     "end": "8:30 PM",
+     "lat": 35.2107,
+     "lon": -80.8641,
+     "url": "https://foodtruckscharlotte.org/member/normaslatinfusion"
+    },
+    {
+     "truck": "Baltimore CrabCakeCo CLT",
+     "cuisine": "Seafood, Coastal, Soup",
+     "spot": "Deck the halls mt holy",
+     "street": "400 E Central Ave",
+     "city": "Mt Holly",
+     "start": "4:00 PM",
+     "end": "8:00 PM",
+     "lat": 35.29642,
+     "lon": -81.01028,
+     "url": "https://foodtruckscharlotte.org/member/BaltimoreCrabCakeCLT"
+    },
+    {
      "truck": "Unc’s Wings & Things",
      "cuisine": "American, Burgers, Caribbean",
      "spot": "Uncs @ Keltonwood at Berewick",
@@ -1164,6 +1099,18 @@
      "url": "https://foodtruckscharlotte.org/member/donutshack"
     },
     {
+     "truck": "Norma’s Latin Fusion",
+     "cuisine": "Colombian, Latin American, Caribbean",
+     "spot": "CLT Airport Overlook",
+     "street": "5130 Airport Overlook Dr",
+     "city": "Charlotte",
+     "start": "4:00 PM",
+     "end": "8:00 PM",
+     "lat": 35.22451,
+     "lon": -80.96224,
+     "url": "https://foodtruckscharlotte.org/member/normaslatinfusion"
+    },
+    {
      "truck": "La Señora De Hotdogs",
      "cuisine": "Comfort Food, Breakfast, Spanish",
      "spot": "Carolina Rent to Own",
@@ -1224,6 +1171,18 @@
      "url": "https://foodtruckscharlotte.org/member/PlatoPronto"
     },
     {
+     "truck": "Norma’s Latin Fusion",
+     "cuisine": "Colombian, Latin American, Caribbean",
+     "spot": "Pins Mechanical Co",
+     "street": "307 W Tremont Ave",
+     "city": "Charlotte",
+     "start": "8:00 PM",
+     "end": "2:30 AM",
+     "lat": 35.2107,
+     "lon": -80.8641,
+     "url": "https://foodtruckscharlotte.org/member/normaslatinfusion"
+    },
+    {
      "truck": "La Señora De Hotdogs",
      "cuisine": "Comfort Food, Breakfast, Spanish",
      "spot": "ALDI",
@@ -1234,6 +1193,95 @@
      "lat": 35.23705,
      "lon": -80.8803,
      "url": "https://foodtruckscharlotte.org/member/SenoraDeHotdogs"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "stops": [
+    {
+     "truck": "Detour Coffeebar",
+     "cuisine": "Coffee, Breakfast, Smoothies",
+     "spot": "Providence Row",
+     "street": "5350 Pinehurst Park Dr",
+     "city": "Charlotte",
+     "start": "8:30 AM",
+     "end": "11:00 AM",
+     "lat": 35.15713,
+     "lon": -80.79767,
+     "url": "https://foodtruckscharlotte.org/member/detourcoffeebar"
+    },
+    {
+     "truck": "Flaming bird bbq",
+     "cuisine": "Burgers, American, Barbeque",
+     "spot": "Farmers Market",
+     "street": "1801 Yorkmont Rd",
+     "city": "Charlotte",
+     "start": "10:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.18677,
+     "lon": -80.91006,
+     "url": "https://foodtruckscharlotte.org/member/Falmingbirdbbq"
+    },
+    {
+     "truck": "Travelin' Tom's Coffee of Gaston Co",
+     "cuisine": "Coffee",
+     "spot": "The Crown",
+     "street": "333 E Trade St",
+     "city": "Charlotte",
+     "start": "11:00 AM",
+     "end": "4:00 PM",
+     "lat": 35.22519,
+     "lon": -80.83934,
+     "url": "https://foodtruckscharlotte.org/member/TravelinTomsEGC"
+    },
+    {
+     "truck": "Pinoy Plates",
+     "cuisine": "Filipino, American",
+     "spot": "AAPI CULTURAL HOLIDAY FESTIVAŁ HEALTH FAIR",
+     "street": "11836 Verhoeff Dr",
+     "city": "Huntersville",
+     "start": "12:00 PM",
+     "end": "4:00 PM",
+     "lat": 35.39144,
+     "lon": -80.84405,
+     "url": "https://foodtruckscharlotte.org/member/PinoyPlates"
+    },
+    {
+     "truck": "Deejai Food Truck",
+     "cuisine": "Thai, Asian Fusion",
+     "spot": "Rosie's Coffee & Wine Garden",
+     "street": "940 N Davidson St",
+     "city": "Charlotte",
+     "start": "12:00 PM",
+     "end": "4:00 PM",
+     "lat": 35.22993,
+     "lon": -80.82789,
+     "url": "https://foodtruckscharlotte.org/member/Deejai"
+    },
+    {
+     "truck": "La Señora De Hotdogs",
+     "cuisine": "Comfort Food, Breakfast, Spanish",
+     "spot": "Carolina Rent to Own",
+     "street": "3109 Freedom Dr",
+     "city": "Charlotte",
+     "start": "1:00 PM",
+     "end": "8:00 PM",
+     "lat": 35.242,
+     "lon": -80.88921,
+     "url": "https://foodtruckscharlotte.org/member/SenoraDeHotdogs"
+    },
+    {
+     "truck": "Queen City Cheesesteaks",
+     "cuisine": "Cheesesteaks, Wings, American",
+     "spot": "Daniel Stowe Conservatory",
+     "street": "6500 S New Hope Rd",
+     "city": "Belmont",
+     "start": "5:00 PM",
+     "end": "10:00 PM",
+     "lat": 35.16741,
+     "lon": -81.05684,
+     "url": "https://foodtruckscharlotte.org/member/queencitycheesesteak"
     }
    ]
   }

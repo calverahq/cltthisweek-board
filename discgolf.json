@@ -1,22 +1,7 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "2026 Charlotte Doubles Championship",
-   "url": "https://www.discgolfscene.com/tournaments/2026_Charlotte_Doubles_Championship",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "tier": "",
-   "format": "Doubles",
-   "course": "Dry Creek",
-   "city": "Monroe",
-   "state": "NC",
-   "close": false,
-   "players": 50,
-   "cap": 72,
-   "regOpen": false
-  },
   {
    "name": "Birdie Derby at Renske",
    "url": "https://www.discgolfscene.com/tournaments/Birdie_Derby_at_Renske_2026",
@@ -28,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 7,
+   "players": 9,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +58,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 11,
+   "players": 13,
    "cap": null,
    "regOpen": true
   },
@@ -118,7 +103,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 68,
+   "players": 70,
    "cap": 216,
    "regOpen": true
   }

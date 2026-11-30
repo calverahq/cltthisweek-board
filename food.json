@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "method": "(one entry per thread or article, never per comment):\n  Reddit or forum thread from locals ... 3 points, +2 if it was a top-voted pick or named by 3+ commenters\n  Local guide or article ............... 2 points if from the last ~2 years, 1.5 if 2-3 years old, 1 if older or undated\n  Seen only in a search snippet ........ half points\n  Sources more than 3 years old count half (threads too).\nTies go to the place with more independent sources. Places not confirmed open are held back, unless someone recommended them in the last 12 months.",
  "categories": [
   {
@@ -65,6 +65,63 @@
      "rank": 1
     },
     {
+     "name": "Restaurant Constance",
+     "area": "Wesley Heights",
+     "address": "2200 Thrift Rd, Charlotte, NC 28208",
+     "website": "https://restaurantconstance.com",
+     "price": "$$$$",
+     "cuisine": "Seasonal New American",
+     "why": "Sam Diminich builds each plate around a vegetable rather than a protein, and the menu turns over two or three times a month with what local farms bring in. Recent dishes include blue crab dumplings in tom yum and steelhead trout with celery root; the kale salad and chocolate tart are the constants.",
+     "score": 12,
+     "threads": 0,
+     "guides": 7,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=151361",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=133416",
+       "date": "undated (c.2019-2020)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/behind-the-seasonal-menu-restaurant-constance-builds-dishes-in-reverse/",
+       "date": "2026-11-24",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 2
+    },
+    {
      "name": "The Fig Tree Restaurant",
      "area": "Elizabeth",
      "address": "1601 E 7th St, Charlotte, NC 28204",
@@ -113,32 +170,20 @@
        "label": "fishbowlapp.com"
       }
      ],
-     "rank": 2
+     "rank": 3
     },
     {
-     "name": "Restaurant Constance",
-     "area": "Wesley Heights",
-     "address": "2200 Thrift Rd, Charlotte, NC 28208",
-     "website": "https://restaurantconstance.com",
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
      "price": "$$$$",
-     "cuisine": "Seasonal New American",
-     "why": "Chef Sam Diminich's seasonal American restaurant kept its Michelin recommendation in the 2026 guide.",
+     "cuisine": "Southern steakhouse",
+     "why": "The church-turned-steakhouse also has a serious wine program; its sommelier was a 2026 Unpretentious Palate award finalist, so the bottle list is worth as much attention as the steaks.",
      "score": 10,
      "threads": 0,
-     "guides": 6,
+     "guides": 5,
      "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=151361",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=133416",
-       "date": "undated (c.2019-2020)",
-       "label": "Charlotte Magazine"
-      },
       {
        "type": "article",
        "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
@@ -162,9 +207,15 @@
        "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
        "date": "2026-10-22",
        "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
       }
      ],
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Fin & Fino",
@@ -215,7 +266,7 @@
        "label": "The Infatuation"
       }
      ],
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Counter-",
@@ -238,45 +289,6 @@
       {
        "type": "article",
        "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      }
-     ],
-     "rank": 5
-    },
-    {
-     "name": "Supperland",
-     "area": "Plaza Midwood",
-     "address": "1212 The Plaza, Charlotte, NC 28205",
-     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
-     "price": "$$$$",
-     "cuisine": "Southern steakhouse",
-     "why": "Southern steakhouse that stayed on Michelin's recommended list for 2026.",
-     "score": 8,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
        "date": "2026-03",
        "label": "The Infatuation"
       },
@@ -473,6 +485,45 @@
      "rank": 11
     },
     {
+     "name": "Mariposa",
+     "area": "Uptown (Mint Museum)",
+     "address": "500 S Tryon St, Charlotte, NC 28202",
+     "website": "https://mariposaclt.com",
+     "price": "$$$",
+     "cuisine": "Global small plates",
+     "why": "Small plates with global influences inside the Mint Museum Uptown, steps from the Knight Theater, which makes it an easy pre-show dinner.",
+     "score": 5,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=151361",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=152859",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=133416",
+       "date": "undated (c.2019-2020)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "label": "Scoop Charlotte"
+      }
+     ],
+     "rank": 12
+    },
+    {
      "name": "McNinch House Restaurant",
      "area": "Uptown (Fourth Ward)",
      "address": "511 N Church St, Charlotte, NC 28202",
@@ -509,7 +560,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Beef 'N Bottle Steakhouse",
@@ -542,7 +593,7 @@
        "label": "The Infatuation"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Spaghett",
@@ -575,7 +626,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
      "name": "The Artisan's Palate",
@@ -608,7 +659,34 @@
        "label": "The Infatuation"
       }
      ],
-     "rank": 15
+     "rank": 16
+    },
+    {
+     "name": "Emmy Lou's",
+     "area": "Dilworth (Park Rd)",
+     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
+     "website": "https://emmylouswinebar.com/",
+     "price": "$$",
+     "cuisine": "Wine bar and small plates",
+     "why": "Its wine lead was a finalist for Unpretentious Palate's 2026 sommelier award; the list leans toward grower Champagne and Italian reds, so ask for a recommendation to go with the small plates.",
+     "score": 4,
+     "threads": 0,
+     "guides": 2,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 17
     },
     {
      "name": "PostScript",
@@ -635,40 +713,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 16
-    },
-    {
-     "name": "Mariposa",
-     "area": "Uptown (Mint Museum)",
-     "address": "500 S Tryon St, Charlotte, NC 28202",
-     "website": "https://mariposaclt.com",
-     "price": "$$$",
-     "cuisine": "Global small plates",
-     "why": "Restaurant inside the Mint Museum with skyline views, world-influenced dishes and a standout dessert.",
-     "score": 3,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=151361",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=152859",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=133416",
-       "date": "undated (c.2019-2020)",
-       "label": "Charlotte Magazine"
-      }
-     ],
-     "rank": 17
+     "rank": 18
     },
     {
      "name": "Aqua e Vino",
@@ -695,7 +740,28 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 18
+     "rank": 19
+    },
+    {
+     "name": "Angeline's",
+     "area": "Uptown (Kimpton Tryon Park)",
+     "address": "303 S Church St, Charlotte, NC 28202",
+     "website": "https://www.angelinescharlotte.com/",
+     "price": "$$$",
+     "cuisine": "Italian with Southern touches",
+     "why": "Hotel restaurant doing Italian cooking with a Southern accent; a convenient sit-down dinner before heading to the holiday lights and events around Truist Field.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "label": "Scoop Charlotte"
+      }
+     ],
+     "rank": 20
     },
     {
      "name": "Deepwell",
@@ -716,7 +782,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Dressler's",
@@ -737,28 +803,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 20
-    },
-    {
-     "name": "Emmy Lou's",
-     "area": "Dilworth (Park Rd)",
-     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
-     "website": "https://emmylouswinebar.com/",
-     "price": "$$",
-     "cuisine": "Wine bar and small plates",
-     "why": "Small wine bar and bottle shop from the Customshop owners with communal tables, a seven-seat bar and a patio; seasonal snacks and light plates make it an easy, walk-in date. No reservations.",
-     "score": 2,
-     "threads": 0,
-     "guides": 1,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      }
-     ],
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Guard & Grace",
@@ -779,7 +824,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Seaboy",
@@ -800,7 +845,28 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 23
+     "rank": 24
+    },
+    {
+     "name": "The Asbury",
+     "area": "Uptown (The Dunhill Hotel)",
+     "address": "235 N Tryon St, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=The+Asbury+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Modern Southern",
+     "why": "Modern Southern cooking in the historic Dunhill Hotel, a short walk from the Belk Theater, Booth Playhouse and Carolina Theatre; a classic choice for dinner before a show.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "label": "Scoop Charlotte"
+      }
+     ],
+     "rank": 25
     },
     {
      "name": "Zamindar's Clubhouse",
@@ -821,7 +887,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 24
+     "rank": 26
     }
    ]
   },
@@ -2148,6 +2214,27 @@
       }
      ],
      "rank": 15
+    },
+    {
+     "name": "Mariposa",
+     "area": "Uptown (Mint Museum)",
+     "address": "500 S Tryon St, Charlotte, NC 28202",
+     "website": "https://mariposaclt.com",
+     "price": "$$$",
+     "cuisine": "Global small plates",
+     "why": "Sunday brunch comes with live jazz in the Mint Museum Uptown, and you can pair it with a museum visit or a Knight Theater matinee.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "label": "Scoop Charlotte"
+      }
+     ],
+     "rank": 16
     }
    ]
   },
@@ -2560,6 +2647,27 @@
       }
      ],
      "rank": 13
+    },
+    {
+     "name": "Culinary Dropout",
+     "area": "Ballantyne (The Bowl)",
+     "address": "15220 Bowl St, Charlotte, NC 28277",
+     "website": "https://www.culinarydropout.com/locations/charlotte-ballantyne/",
+     "price": "$$",
+     "cuisine": "Gastropub comfort food",
+     "why": "New two-story gastropub at The Bowl with an indoor bar plus a rooftop bar, serving comfort food and cocktails; open late on weekends and does weekend brunch.",
+     "score": 1.0,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/11/20/ballantyne-guide-november-2026",
+       "date": "2026-11-20",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 14
     }
    ]
   },
@@ -4611,6 +4719,33 @@
      "rank": 11
     },
     {
+     "name": "Omakase Experience by Prime Fish",
+     "area": "Myers Park / Cotswold (Providence Rd)",
+     "address": "2907 Providence Rd Ste 101, Charlotte, NC 28211",
+     "website": "https://primefishclt.com/",
+     "price": "$$$$",
+     "cuisine": "Edomae sushi omakase",
+     "why": "Its beverage lead won Unpretentious Palate's 2026 Sommelier of the Year, so the sake and wine pairings deserve as much attention as the counter's nigiri progression.",
+     "score": 4,
+     "threads": 0,
+     "guides": 2,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
+       "date": "2026-11-09",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 12
+    },
+    {
      "name": "Sun's Kitchen",
      "area": "Lower South End",
      "address": "",
@@ -4635,7 +4770,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Pepero Korean Restaurant",
@@ -4662,7 +4797,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Ru San's",
@@ -4687,27 +4822,6 @@
        "url": "https://www.charlottesgotalot.com/articles/eat-drink/sushi-restaurants-in-charlotte",
        "date": "undated (site c.2026)",
        "label": "Charlotte's Got A Lot"
-      }
-     ],
-     "rank": 14
-    },
-    {
-     "name": "Omakase Experience by Prime Fish",
-     "area": "Myers Park / Cotswold (Providence Rd)",
-     "address": "2907 Providence Rd Ste 101, Charlotte, NC 28211",
-     "website": "https://primefishclt.com/",
-     "price": "$$$$",
-     "cuisine": "Edomae sushi omakase",
-     "why": "Six-seat reservation-only sushi counter from chef Robin Anthony with fish flown in from Tokyo's Toyosu market and thoughtful wine and sake pairings; a splurge separate from the walk-in Prime Fish in Ballantyne.",
-     "score": 2,
-     "threads": 0,
-     "guides": 1,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
-       "date": "2026-11-09",
-       "label": "Unpretentious Palate"
       }
      ],
      "rank": 15
@@ -5138,6 +5252,27 @@
       }
      ],
      "rank": 13
+    },
+    {
+     "name": "Brasserie Copain",
+     "area": "Ballantyne (The Bowl)",
+     "address": "14020 Stream Way Ste 118, Charlotte, NC 28277",
+     "website": "https://www.toasttab.com/local/order/copain-ballantyne-14020-stream-way-suite-118",
+     "price": "$$",
+     "cuisine": "French bakery, cafe and brasserie",
+     "why": "The third and largest Copain: counter service for coffee and pastries from early morning, plus a full-service French brasserie later in the day, so it works for a quick latte or a sit-down meal.",
+     "score": 1.0,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/11/20/ballantyne-guide-november-2026",
+       "date": "2026-11-20",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 14
     }
    ]
   },

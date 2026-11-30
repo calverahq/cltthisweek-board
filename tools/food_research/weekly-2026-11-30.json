@@ -1,0 +1,220 @@
+{
+ "categories": [
+  {
+   "id": "date-night",
+   "places": [
+    {
+     "name": "Restaurant Constance",
+     "area": "Wesley Heights",
+     "address": "2200 Thrift Rd, Charlotte, NC 28208",
+     "website": "https://restaurantconstance.com",
+     "price": "$$$$",
+     "cuisine": "Seasonal New American",
+     "why": "Sam Diminich builds each plate around a vegetable rather than a protein, and the menu turns over two or three times a month with what local farms bring in. Recent dishes include blue crab dumplings in tom yum and steelhead trout with celery root; the kale salad and chocolate tart are the constants.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/behind-the-seasonal-menu-restaurant-constance-builds-dishes-in-reverse/",
+       "date": "2026-11-24",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-11-24 profiles the current, actively changing menu; official site live)"
+    },
+    {
+     "name": "Angeline's",
+     "area": "Uptown (Kimpton Tryon Park)",
+     "address": "303 S Church St, Charlotte, NC 28202",
+     "website": "https://www.angelinescharlotte.com/",
+     "price": "$$$",
+     "cuisine": "Italian with Southern touches",
+     "why": "Hotel restaurant doing Italian cooking with a Southern accent; a convenient sit-down dinner before heading to the holiday lights and events around Truist Field.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (official site live with no closure notice; Scoop Charlotte 2026-11-17 recommends it; Unpretentious Palate 2026-11-05 lists its 2026 Thanksgiving dinner)"
+    },
+    {
+     "name": "Mariposa",
+     "area": "Uptown (Mint Museum)",
+     "address": "500 S Tryon St, Charlotte, NC 28202",
+     "website": "https://mariposaclt.com",
+     "price": "$$$",
+     "cuisine": "Global small plates",
+     "why": "Small plates with global influences inside the Mint Museum Uptown, steps from the Knight Theater, which makes it an easy pre-show dinner.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (official site lists current Tue-Sat lunch/dinner and weekend brunch hours, no closure notice)"
+    },
+    {
+     "name": "The Asbury",
+     "area": "Uptown (The Dunhill Hotel)",
+     "address": "235 N Tryon St, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=The+Asbury+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Modern Southern",
+     "why": "Modern Southern cooking in the historic Dunhill Hotel, a short walk from the Belk Theater, Booth Playhouse and Carolina Theatre; a classic choice for dinner before a show.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Scoop Charlotte 2026-11-17 recommends it; Local District's 2026 Thanksgiving list says its hours were confirmed on its own site)"
+    },
+    {
+     "name": "Emmy Lou's",
+     "area": "Dilworth (Park Rd)",
+     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
+     "website": "https://emmylouswinebar.com/",
+     "price": "$$",
+     "cuisine": "Wine bar and small plates",
+     "why": "Its wine lead was a finalist for Unpretentious Palate's 2026 sommelier award; the list leans toward grower Champagne and Italian reds, so ask for a recommendation to go with the small plates.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-11-16 names its current sommelier; Scoop Charlotte 2026-11-21 lists daily hours)"
+    },
+    {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "The church-turned-steakhouse also has a serious wine program; its sommelier was a 2026 Unpretentious Palate award finalist, so the bottle list is worth as much attention as the steaks.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-11-16 names its current sommelier; owners featured on WBTV QC Life 2026-10-13)"
+    }
+   ]
+  },
+  {
+   "id": "brunch",
+   "places": [
+    {
+     "name": "Mariposa",
+     "area": "Uptown (Mint Museum)",
+     "address": "500 S Tryon St, Charlotte, NC 28202",
+     "website": "https://mariposaclt.com",
+     "price": "$$$",
+     "cuisine": "Global small plates",
+     "why": "Sunday brunch comes with live jazz in the Mint Museum Uptown, and you can pair it with a museum visit or a Knight Theater matinee.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
+       "date": "2026-11-17",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (official site lists Sat 11-3 and Sun 11-4 brunch with live jazz on Sundays)"
+    }
+   ]
+  },
+  {
+   "id": "asian",
+   "places": [
+    {
+     "name": "Omakase Experience by Prime Fish",
+     "area": "Myers Park / Cotswold (Providence Rd)",
+     "address": "2907 Providence Rd Ste 101, Charlotte, NC 28211",
+     "website": "https://primefishclt.com/",
+     "price": "$$$$",
+     "cuisine": "Edomae sushi omakase",
+     "why": "Its beverage lead won Unpretentious Palate's 2026 Sommelier of the Year, so the sake and wine pairings deserve as much attention as the counter's nigiri progression.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-11-16 names it as the current home of its 2026 Sommelier of the Year; official site live)"
+    }
+   ]
+  },
+  {
+   "id": "patios",
+   "places": [
+    {
+     "name": "Culinary Dropout",
+     "area": "Ballantyne (The Bowl)",
+     "address": "15220 Bowl St, Charlotte, NC 28277",
+     "website": "https://www.culinarydropout.com/locations/charlotte-ballantyne/",
+     "price": "$$",
+     "cuisine": "Gastropub comfort food",
+     "why": "New two-story gastropub at The Bowl with an indoor bar plus a rooftop bar, serving comfort food and cocktails; open late on weekends and does weekend brunch.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/11/20/ballantyne-guide-november-2026",
+       "date": "2026-11-20",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (opened Nov 4, 2026; official location page says Now Open with daily hours)"
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "places": [
+    {
+     "name": "Brasserie Copain",
+     "area": "Ballantyne (The Bowl)",
+     "address": "14020 Stream Way Ste 118, Charlotte, NC 28277",
+     "website": "https://www.toasttab.com/local/order/copain-ballantyne-14020-stream-way-suite-118",
+     "price": "$$",
+     "cuisine": "French bakery, cafe and brasserie",
+     "why": "The third and largest Copain: counter service for coffee and pastries from early morning, plus a full-service French brasserie later in the day, so it works for a quick latte or a sit-down meal.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/11/20/ballantyne-guide-november-2026",
+       "date": "2026-11-20",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (opened Jan 9, 2026 per Ballantyne press room; Toast ordering page lists 7am-9pm daily)"
+    }
+   ]
+  }
+ ],
+ "closed": []
+}
