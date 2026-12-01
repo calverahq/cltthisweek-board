@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "weekOf": "2026-11-30",
   "coverage": "2026-11-30 to 2027-01-31",
   "featured": {
@@ -67,62 +67,62 @@
   ],
   "forecast": [
    {
-    "date": "2026-11-30",
-    "hi": 60,
-    "lo": 36,
-    "sky": "Increasing Clouds",
-    "wind": "WSW 7-11 mph",
-    "gust": 21,
-    "detail": "Increasing clouds, with a high near 60. West southwest wind 7 to 11 mph becoming north northwest in the afternoon. Winds could gust as high as 21 mph.",
-    "night": "Partly cloudy, low 36°"
-   },
-   {
     "date": "2026-12-01",
-    "hi": 55,
+    "hi": 57,
     "lo": 33,
-    "sky": "Sunny",
+    "sky": "Becoming Sunny",
     "wind": "NE 5 mph",
-    "detail": "Sunny, with a high near 55. Northeast wind around 5 mph becoming calm  in the afternoon.",
+    "detail": "Partly sunny, then gradually becoming sunny, with a high near 57. Northeast wind around 5 mph becoming calm  in the afternoon.",
     "night": "Clear, low 33°"
    },
    {
     "date": "2026-12-02",
     "hi": 60,
-    "lo": 40,
+    "lo": 38,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 60. Light and variable wind.",
-    "night": "Partly cloudy, low 40°"
+    "detail": "Sunny, with a high near 60. Calm wind.",
+    "night": "Partly cloudy, low 38°"
    },
    {
     "date": "2026-12-03",
-    "hi": 65,
-    "lo": 48,
-    "sky": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 65.",
-    "night": "Mostly cloudy, low 48°"
+    "hi": 63,
+    "lo": 50,
+    "sky": "Partly Sunny",
+    "detail": "Partly sunny, with a high near 63. Calm wind.",
+    "night": "Mostly cloudy, low 50°"
    },
    {
     "date": "2026-12-04",
     "hi": 67,
-    "lo": 59,
-    "sky": "Rain Likely",
-    "rain": 60,
-    "detail": "Rain likely after 1pm.  Mostly cloudy, with a high near 67. Chance of precipitation is 60%.",
-    "night": "Rain (90%), low 59°"
+    "lo": 60,
+    "sky": "Showers",
+    "rain": 80,
+    "detail": "Showers, mainly after 7am.  High near 67. Chance of precipitation is 80%.",
+    "night": "Showers, then rain likely (80%), low 60°"
    },
    {
     "date": "2026-12-05",
-    "hi": 71,
-    "lo": 46,
+    "hi": 72,
+    "lo": 53,
     "sky": "Partly Sunny",
-    "detail": "Partly sunny, with a high near 71.",
-    "night": "Partly cloudy, low 46°"
+    "detail": "Partly sunny, with a high near 72.",
+    "night": "Mostly cloudy, low 53°"
    },
    {
     "date": "2026-12-06",
-    "hi": 58,
-    "sky": "Partly Sunny",
-    "detail": "Partly sunny, with a high near 58."
+    "hi": 64,
+    "lo": 55,
+    "sky": "Chance Rain",
+    "rain": 30,
+    "detail": "A 30 percent chance of rain.  Mostly cloudy, with a high near 64.",
+    "night": "Rain (80%), low 55°"
+   },
+   {
+    "date": "2026-12-07",
+    "hi": 68,
+    "sky": "Chance Rain",
+    "rain": 40,
+    "detail": "A 40 percent chance of rain.  Partly sunny, with a high near 68."
    }
   ],
   "forecastSource": "https://forecast.weather.gov/MapClick.php?lat=35.2271&lon=-80.8431",
@@ -6242,67 +6242,6 @@
   },
   {
    "kind": "dated",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "time": "6:00 PM",
-   "title": "Belmont Christmas Tree Lighting",
-   "venue": "Downtown Belmont",
-   "area": "Belmont",
-   "zone": "nearby",
-   "cat": "festival",
-   "tag": "Tree Lighting",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "At Old City Hall, 37 N. Main St. Treats and caroling",
-   "url": "https://downtownbelmont.org/belmont-christmas-tree-lighting/",
-   "checked": "2026-11-16",
-   "outdoor": true,
-   "kids": true,
-   "season": "holidays",
-   "id": "e259"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "time": "7:00 PM",
-   "title": "Hornets vs. Wizards",
-   "venue": "Spectrum Center",
-   "area": "Uptown",
-   "cat": "sports",
-   "tag": "NBA",
-   "price": "Tickets",
-   "free": false,
-   "note": "",
-   "url": "https://www.cbssports.com/nba/teams/CHA/charlotte-hornets/schedule/",
-   "checked": "2026-11-23",
-   "priceTier": "ticketed",
-   "zone": "charlotte",
-   "id": "e260"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "time": "8:15 PM",
-   "title": "Panthers at Buccaneers MNF Watch Party at Edge City Brewery",
-   "venue": "Edge City Brewery",
-   "area": "East Charlotte",
-   "zone": "charlotte",
-   "cat": "sports",
-   "tag": "Watch Party",
-   "price": "No price listed; free food",
-   "free": false,
-   "priceTier": "varies",
-   "unconfirmedTime": true,
-   "note": "Brewery stays open late for the whole Monday Night Football game (8:15 PM kickoff, ESPN), with drink specials and free food.",
-   "url": "https://edge-city-brewery.mailchimpsites.com/",
-   "checked": "2026-11-16",
-   "id": "e261"
-  },
-  {
-   "kind": "dated",
    "start": "2026-12-01",
    "end": "2026-12-01",
    "time": "6:30 PM",
@@ -10126,25 +10065,6 @@
    "kids": true,
    "season": "holidays",
    "id": "e432"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "time": "7:00 PM",
-   "title": "Free Comedy Night with Craig Collin",
-   "venue": "Carolina Beer Temple",
-   "area": "Matthews",
-   "zone": "nearby",
-   "cat": "arts",
-   "tag": "Comedy",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Open-mic style comedy night; performer sign-up from 6:30 PM. Listed every other Monday (next: Dec 14).",
-   "url": "https://www.charlotteonthecheap.com/carolina-beer-temple-matthews",
-   "checked": "2026-11-23",
-   "id": "e433"
   },
   {
    "kind": "dated",
