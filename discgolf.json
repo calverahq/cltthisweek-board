@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "Birdie Derby at Renske",
-   "url": "https://www.discgolfscene.com/tournaments/Birdie_Derby_at_Renske_2026",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "tier": "",
-   "format": "Flex start",
-   "course": "Renaissance Park Renske DGC",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 19,
-   "cap": 30,
-   "regOpen": true
-  },
   {
    "name": "The Hills of RL",
    "url": "https://www.discgolfscene.com/tournaments/The_Hills_of_RL_2026",
@@ -28,9 +13,9 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 23,
+   "players": 38,
    "cap": null,
-   "regOpen": true
+   "regOpen": false
   },
   {
    "name": "Chain Reactions Winter Series #1 (Y6) @Eastway",
@@ -43,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 11,
+   "players": 20,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +58,7 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 32,
+   "players": 33,
    "cap": 108,
    "regOpen": true
   },
@@ -88,7 +73,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 15,
+   "players": 17,
    "cap": 105,
    "regOpen": true
   },
@@ -103,7 +88,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 95,
+   "players": 99,
    "cap": 216,
    "regOpen": true
   },
