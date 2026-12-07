@@ -1,34 +1,19 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
-   "name": "The Hills of RL",
-   "url": "https://www.discgolfscene.com/tournaments/The_Hills_of_RL_2026",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Robert L. Smith Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 38,
-   "cap": null,
-   "regOpen": false
-  },
-  {
-   "name": "Chain Reactions Winter Series #1 (Y6) @Eastway",
+   "name": "Chain Reactions Winter Series #1 (Y6) @Eastway - Driven by INNOVA",
    "url": "https://www.discgolfscene.com/tournaments/Chain_Reactions_Winter_Series_1_Y6_atEastway_2026",
    "start": "2026-12-12",
    "end": "2026-12-12",
-   "tier": "",
+   "tier": "PDGA Flex C-tier",
    "format": "Flex start",
    "course": "Eastway Park",
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 20,
+   "players": 31,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 17,
+   "players": 20,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +58,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 17,
+   "players": 18,
    "cap": 105,
    "regOpen": true
   },
@@ -88,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 99,
+   "players": 110,
    "cap": 216,
    "regOpen": true
   },
@@ -104,6 +89,21 @@
    "state": "NC",
    "close": true,
    "players": null,
+   "cap": null,
+   "regOpen": false
+  },
+  {
+   "name": "Charlotte Masters Championship Presented by Innova",
+   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Masters_Championship_Presented_by_Innova_2026",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "tier": "",
+   "format": "",
+   "course": "Eastway Park",
+   "city": "Charlotte",
+   "state": "NC",
+   "close": true,
+   "players": 15,
    "cap": null,
    "regOpen": false
   }

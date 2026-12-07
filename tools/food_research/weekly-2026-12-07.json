@@ -1,0 +1,142 @@
+{
+ "categories": [
+  {
+   "id": "date-night",
+   "places": [
+    {
+     "name": "Beef 'N Bottle Steakhouse",
+     "area": "LoSo (South Blvd)",
+     "address": "4538 South Blvd, Charlotte, NC 28209",
+     "website": "https://www.google.com/maps/search/?api=1&query=Beef+N+Bottle+Steakhouse+4538+South+Blvd+Charlotte",
+     "price": "$$$",
+     "cuisine": "Classic steakhouse",
+     "why": "Dark, old-school steakhouse that has held the same South Boulevard spot since 1978. Start with the shrimp cocktail, whose sharp horseradish sauce Unpretentious Palate rates the best in town, then go for a thick cut and a stiff drink.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends its current shrimp cocktail; long-running at the same address)"
+    },
+    {
+     "name": "Albertine",
+     "area": "Uptown (Duke Energy Plaza)",
+     "address": "525 S Tryon St Ste 125, Charlotte, NC 28202",
+     "website": "https://www.albertinerestaurant.com/",
+     "price": "$$$",
+     "cuisine": "Mediterranean with Southern influences",
+     "why": "The Kindred team's Uptown dining room mixes Mediterranean cooking with Southern touches and was newly Michelin-recommended in 2026. Its take on shrimp cocktail is chilled deepwater shrimp with a garlicky black-mustard toum.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 describes its current menu; Michelin-recommended October 2026)"
+    },
+    {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "Steakhouse in a converted 1950s church, with a strong wine list (its sommelier was a 2026 Unpretentious Palate award finalist). The shrimp cocktail is one of the starters local writers point to.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends it)"
+    },
+    {
+     "name": "Seaboy",
+     "area": "Cornelius (Lake Norman)",
+     "address": "20822 N Main St, Cornelius, NC 28031",
+     "website": "https://www.seaboyrestaurant.com/",
+     "price": "$$$",
+     "cuisine": "Coastal seafood",
+     "why": "Small chef-run seafood room in a converted Cornelius house from Jonny Cox, who cooked at Fin & Fino and Chapter 6. The menu is seasonal coastal plates built on Carolina produce, and the shrimp cocktail is a local favorite. Book ahead.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends it)"
+    }
+   ]
+  },
+  {
+   "id": "bbq",
+   "places": [
+    {
+     "name": "Midwood Smokehouse",
+     "area": "Plaza Midwood (plus Park Rd, Ballantyne, other locations)",
+     "address": "1401 Central Ave, Charlotte, NC 28205",
+     "website": "https://midwoodsmokehouse.com/",
+     "price": "$$",
+     "cuisine": "Barbecue, Tex-Mex leaning",
+     "why": "The sit-down barbecue spot locals send visitors to, known for brisket, ribs, queso and brisket tacos. It is also an easy way to cover a holiday potluck: order meats and sides by the tray from any location.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends its holiday takeout at its several locations)"
+    },
+    {
+     "name": "Sweet Lew's BBQ",
+     "area": "Belmont (Charlotte)",
+     "address": "923 Belmont Ave, Charlotte, NC 28205",
+     "website": "https://www.sweetlewsbbq.com/",
+     "price": "$$",
+     "cuisine": "Carolina barbecue",
+     "why": "Small counter-service joint praised for hickory-smoked chopped pork, brisket and ribs, plus specials like Midlands-style hash and rice. It also does barbecue and sides in bulk if you need to bring something to a holiday gathering.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends its holiday takeout)"
+    }
+   ]
+  },
+  {
+   "id": "hidden-gems",
+   "places": [
+    {
+     "name": "Kopper Kettle",
+     "area": "Pineville",
+     "address": "11000 Nations Ford Rd, Pineville, NC 28134",
+     "website": "https://www.instagram.com/kopper_kettle1971/",
+     "price": "$",
+     "cuisine": "Southern diner, breakfast and lunch",
+     "why": "Family-run Greek-American diner that has fed Pineville since 1971 and just reopened after a fire shut it down for about two years. Come early (it opens at 5 a.m.) for homemade biscuits, loaded breakfast potatoes and burritos, or at lunch for cubed steak with brown gravy and mashed potatoes. It closes at 2:30 p.m.",
+     "sources": [
+      {"type": "article", "url": "https://qclife.wbtv.com/2026/12/04/kopper-kettle-welcomes-community-back/", "date": "2026-12-04", "top": false, "snippet": false}
+     ],
+     "open_check": "open (QC Life 2026-12-04 reports it has reopened after a fire and lists current breakfast and lunch hours)"
+    },
+    {
+     "name": "Mano Bella",
+     "area": "SouthPark (Morrison Place); stall at The Market at 7th Street, Uptown",
+     "address": "721 Governor Morrison St Ste 150, Charlotte, NC 28211",
+     "website": "https://7thstreetpublicmarket.com/mano-bella-artisan-foods/",
+     "price": "$$",
+     "cuisine": "Italian, handmade pasta and sandwiches",
+     "why": "Small from-scratch pasta maker that has grown into a SouthPark eatery and an Uptown market counter. Try the beef ragu, the ravioli or the house-smoked pancetta PLT, and for the holidays it sells Italian dishes by the tray.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/", "date": "2026-12-03", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-03 recommends its SouthPark holiday trays)"
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "places": [
+    {
+     "name": "Enderly Coffee Co.",
+     "area": "Enderly Park (West Charlotte)",
+     "address": "2620 Tuckaseegee Rd, Charlotte, NC 28208",
+     "website": "https://www.google.com/maps/search/?api=1&query=Enderly+Coffee+Co+2620+Tuckaseegee+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Coffee roaster and cafe",
+     "why": "West side roaster that started as a backyard hobby and now supplies beans to cafes and grocery stores around town. The small shop shows rotating local art and is a lively place to meet people rather than a quiet place for a laptop.",
+     "sources": [
+      {"type": "article", "url": "https://unpretentiouspalate.com/tony-santoro-loves-the-coffee-shop-he-never-planned-to-own/", "date": "2026-11-30", "top": false, "snippet": false}
+     ],
+     "open_check": "open (Unpretentious Palate 2026-11-30 profiles the operating shop and its ~12 staff; address confirmed by multiple listings)"
+    }
+   ]
+  }
+ ],
+ "closed": []
+}

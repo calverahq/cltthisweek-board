@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "method": "(one entry per thread or article, never per comment):\n  Reddit or forum thread from locals ... 3 points, +2 if it was a top-voted pick or named by 3+ commenters\n  Local guide or article ............... 2 points if from the last ~2 years, 1.5 if 2-3 years old, 1 if older or undated\n  Seen only in a search snippet ........ half points\n  Sources more than 3 years old count half (threads too).\nTies go to the place with more independent sources. Places not confirmed open are held back, unless someone recommended them in the last 12 months.",
  "categories": [
   {
@@ -122,6 +122,57 @@
      "rank": 2
     },
     {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "Steakhouse in a converted 1950s church, with a strong wine list (its sommelier was a 2026 Unpretentious Palate award finalist). The shrimp cocktail is one of the starters local writers point to.",
+     "score": 12,
+     "threads": 0,
+     "guides": 6,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 3
+    },
+    {
      "name": "The Fig Tree Restaurant",
      "area": "Elizabeth",
      "address": "1601 E 7th St, Charlotte, NC 28204",
@@ -168,51 +219,6 @@
        "url": "https://www.fishbowlapp.com/post/just-moved-to-the-city-and-im-excited-to-get-out-and-try-some-new-restaurants-whats-your-all-time-favorite-spot-to-grab-a-bite",
        "date": "c.2022",
        "label": "fishbowlapp.com"
-      }
-     ],
-     "rank": 3
-    },
-    {
-     "name": "Supperland",
-     "area": "Plaza Midwood",
-     "address": "1212 The Plaza, Charlotte, NC 28205",
-     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
-     "price": "$$$$",
-     "cuisine": "Southern steakhouse",
-     "why": "The church-turned-steakhouse also has a serious wine program; its sommelier was a 2026 Unpretentious Palate award finalist, so the bottle list is worth as much attention as the steaks.",
-     "score": 10,
-     "threads": 0,
-     "guides": 5,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
-       "date": "2026-11-16",
-       "label": "Unpretentious Palate"
       }
      ],
      "rank": 4
@@ -269,6 +275,45 @@
      "rank": 5
     },
     {
+     "name": "Albertine",
+     "area": "Uptown (Duke Energy Plaza)",
+     "address": "525 S Tryon St Ste 125, Charlotte, NC 28202",
+     "website": "https://www.albertinerestaurant.com/",
+     "price": "$$$",
+     "cuisine": "Mediterranean with Southern influences",
+     "why": "The Kindred team's Uptown dining room mixes Mediterranean cooking with Southern touches and was newly Michelin-recommended in 2026. Its take on shrimp cocktail is chilled deepwater shrimp with a garlicky black-mustard toum.",
+     "score": 8,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
+       "date": "2026-11-09",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 6
+    },
+    {
      "name": "Counter-",
      "area": "Wesley Heights",
      "address": "",
@@ -305,7 +350,46 @@
        "label": "WSOC"
       }
      ],
-     "rank": 6
+     "rank": 7
+    },
+    {
+     "name": "Beef 'N Bottle Steakhouse",
+     "area": "LoSo (South Blvd)",
+     "address": "4538 South Blvd, Charlotte, NC 28209",
+     "website": "https://www.google.com/maps/search/?api=1&query=Beef+N+Bottle+Steakhouse+4538+South+Blvd+Charlotte",
+     "price": "$$$",
+     "cuisine": "Classic steakhouse",
+     "why": "Dark, old-school steakhouse that has held the same South Boulevard spot since 1978. Start with the shrimp cocktail, whose sharp horseradish sauce Unpretentious Palate rates the best in town, then go for a thick cut and a stiff drink.",
+     "score": 7,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=152859",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 8
     },
     {
      "name": "La Belle Hélène",
@@ -344,7 +428,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 7
+     "rank": 9
     },
     {
      "name": "Sea Level NC",
@@ -383,7 +467,7 @@
        "label": "stacker.com"
       }
      ],
-     "rank": 8
+     "rank": 10
     },
     {
      "name": "Yunta Nikkei",
@@ -416,40 +500,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 9
-    },
-    {
-     "name": "Albertine",
-     "area": "Uptown (Duke Energy Plaza)",
-     "address": "525 S Tryon St Ste 125, Charlotte, NC 28202",
-     "website": "https://www.albertinerestaurant.com/",
-     "price": "$$$",
-     "cuisine": "Mediterranean with Southern influences",
-     "why": "The Kindred team's uptown dining room pairing Mediterranean cooking with Southern touches; newly Michelin-recommended in 2026.",
-     "score": 6,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
-       "date": "2026-11-09",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "L'Ostrica",
@@ -482,7 +533,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Mariposa",
@@ -521,7 +572,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "McNinch House Restaurant",
@@ -558,39 +609,6 @@
        "url": "https://www.charlottesgotalot.com/articles/things-to-do/charlotte-for-couples",
        "date": "2026-10",
        "label": "Charlotte's Got A Lot"
-      }
-     ],
-     "rank": 13
-    },
-    {
-     "name": "Beef 'N Bottle Steakhouse",
-     "area": "LoSo (South Blvd)",
-     "address": "4538 South Blvd, Charlotte, NC 28209",
-     "website": "https://www.google.com/maps/search/?api=1&query=Beef+N+Bottle+Steakhouse+4538+South+Blvd+Charlotte",
-     "price": "$$$",
-     "cuisine": "Classic steakhouse",
-     "why": "Dark, old-school steakhouse with thick cuts and stiff drinks; retro romance without the corporate feel.",
-     "score": 5,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=152859",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
-       "date": "2026-03",
-       "label": "The Infatuation"
       }
      ],
      "rank": 14
@@ -716,6 +734,33 @@
      "rank": 18
     },
     {
+     "name": "Seaboy",
+     "area": "Cornelius (Lake Norman)",
+     "address": "20822 N Main St, Cornelius, NC 28031",
+     "website": "https://www.seaboyrestaurant.com/",
+     "price": "$$$",
+     "cuisine": "Coastal seafood",
+     "why": "Small chef-run seafood room in a converted Cornelius house from Jonny Cox, who cooked at Fin & Fino and Chapter 6. The menu is seasonal coastal plates built on Carolina produce, and the shrimp cocktail is a local favorite. Book ahead.",
+     "score": 4,
+     "threads": 0,
+     "guides": 2,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
+       "date": "2026-11-09",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 19
+    },
+    {
      "name": "Aqua e Vino",
      "area": "Providence Rd (Myers Park area)",
      "address": "4219 Providence Rd, Charlotte, NC 28211",
@@ -740,7 +785,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Angeline's",
@@ -761,7 +806,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 20
+     "rank": 21
     },
     {
      "name": "Deepwell",
@@ -782,7 +827,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Dressler's",
@@ -803,7 +848,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Guard & Grace",
@@ -822,27 +867,6 @@
        "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
        "date": "2026-11-21",
        "label": "Scoop Charlotte"
-      }
-     ],
-     "rank": 23
-    },
-    {
-     "name": "Seaboy",
-     "area": "Cornelius (Lake Norman)",
-     "address": "20822 N Main St, Cornelius, NC 28031",
-     "website": "https://www.seaboyrestaurant.com/",
-     "price": "$$$",
-     "cuisine": "Coastal seafood",
-     "why": "Tiny chef-run seafood room in a converted Cornelius house from Jonny Cox (ex-Fin & Fino, Chapter 6); seasonal coastal plates built on Carolina produce, with personal, small-room service. Reserve ahead.",
-     "score": 2,
-     "threads": 0,
-     "guides": 1,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
-       "date": "2026-11-09",
-       "label": "Unpretentious Palate"
       }
      ],
      "rank": 24
@@ -3092,10 +3116,10 @@
      "website": "https://midwoodsmokehouse.com/",
      "price": "$$",
      "cuisine": "Barbecue, Tex-Mex leaning",
-     "why": "The go-to sit-down barbecue pick locals send visitors to, known for brisket, ribs and its queso and brisket tacos.",
-     "score": 12.0,
+     "why": "The sit-down barbecue spot locals send visitors to, known for brisket, ribs, queso and brisket tacos. It is also an easy way to cover a holiday potluck: order meats and sides by the tray from any location.",
+     "score": 13.0,
      "threads": 1,
-     "guides": 5,
+     "guides": 6,
      "sources": [
       {
        "type": "reddit",
@@ -3132,6 +3156,12 @@
        "url": "https://barbecuebros.co/rankings/charlotte-rankings/",
        "date": "2023-11",
        "label": "barbecuebros.co"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 1
@@ -3143,10 +3173,10 @@
      "website": "https://www.sweetlewsbbq.com/",
      "price": "$$",
      "cuisine": "Carolina barbecue",
-     "why": "Small counter-service joint praised for hickory-smoked chopped pork, brisket and ribs plus specials like Midlands-style hash and rice.",
-     "score": 9.5,
+     "why": "Small counter-service joint praised for hickory-smoked chopped pork, brisket and ribs, plus specials like Midlands-style hash and rice. It also does barbecue and sides in bulk if you need to bring something to a holiday gathering.",
+     "score": 10.5,
      "threads": 0,
-     "guides": 7,
+     "guides": 8,
      "sources": [
       {
        "type": "article",
@@ -3189,6 +3219,12 @@
        "url": "https://www.aol.com/articles/north-carolinas-5-best-affordable-120000318.html",
        "date": "n.d. (undated page, read 2026-10)",
        "label": "aol.com"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 2
@@ -3279,7 +3315,7 @@
      "price": "$$",
      "cuisine": "Barbecue, roadhouse",
      "why": "Biker-friendly family roadhouse known for smoked wings, pit-smoked pot roast and big combo platters.",
-     "score": 3.5,
+     "score": 3,
      "threads": 0,
      "guides": 3,
      "sources": [
@@ -3312,7 +3348,7 @@
      "price": "$$",
      "cuisine": "Tex-Mex barbecue",
      "why": "Barbecue writers' favorite truck for barbacoa, carnitas, al pastor sausage and brisket on house-made tortillas.",
-     "score": 3.5,
+     "score": 3.0,
      "threads": 0,
      "guides": 2,
      "sources": [
@@ -4146,7 +4182,7 @@
      "price": "$",
      "cuisine": "Smash burgers",
      "why": "Short smash-burger menu at Optimist Hall known for crispy edges and very cheesy doubles (and a Juicy Lucy).",
-     "score": 4,
+     "score": 3.5,
      "threads": 0,
      "guides": 3,
      "sources": [
@@ -5254,6 +5290,27 @@
      "rank": 13
     },
     {
+     "name": "Enderly Coffee Co.",
+     "area": "Enderly Park (West Charlotte)",
+     "address": "2620 Tuckaseegee Rd, Charlotte, NC 28208",
+     "website": "https://www.google.com/maps/search/?api=1&query=Enderly+Coffee+Co+2620+Tuckaseegee+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Coffee roaster and cafe",
+     "why": "West side roaster that started as a backyard hobby and now supplies beans to cafes and grocery stores around town. The small shop shows rotating local art and is a lively place to meet people rather than a quiet place for a laptop.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/tony-santoro-loves-the-coffee-shop-he-never-planned-to-own/",
+       "date": "2026-11-30",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 14
+    },
+    {
      "name": "Brasserie Copain",
      "area": "Ballantyne (The Bowl)",
      "address": "14020 Stream Way Ste 118, Charlotte, NC 28277",
@@ -5272,7 +5329,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 14
+     "rank": 15
     }
    ]
   },
@@ -5429,6 +5486,33 @@
      "rank": 5
     },
     {
+     "name": "Mano Bella",
+     "area": "SouthPark (Morrison Place); stall at The Market at 7th Street, Uptown",
+     "address": "721 Governor Morrison St Ste 150, Charlotte, NC 28211",
+     "website": "https://7thstreetpublicmarket.com/mano-bella-artisan-foods/",
+     "price": "$$",
+     "cuisine": "Italian, handmade pasta and sandwiches",
+     "why": "Small from-scratch pasta maker that has grown into a SouthPark eatery and an Uptown market counter. Try the beef ragu, the ravioli or the house-smoked pancetta PLT, and for the holidays it sells Italian dishes by the tray.",
+     "score": 4,
+     "threads": 0,
+     "guides": 2,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/mano-bella-keeps-evolving/",
+       "date": "2026-10-30",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 6
+    },
+    {
      "name": "Hatoya",
      "area": "Pineville",
      "address": "605 N Polk St, Pineville, NC 28134",
@@ -5447,28 +5531,28 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 6
+     "rank": 7
     },
     {
-     "name": "Mano Bella",
-     "area": "SouthPark (Morrison Place); stall at The Market at 7th Street, Uptown",
-     "address": "721 Governor Morrison St Ste 150, Charlotte, NC 28211",
-     "website": "https://7thstreetpublicmarket.com/mano-bella-artisan-foods/",
-     "price": "$$",
-     "cuisine": "Italian, handmade pasta and sandwiches",
-     "why": "Small from-scratch pasta maker that has grown into a SouthPark eatery and an Uptown market counter; go for the beef ragu, ravioli or the house-smoked pancetta PLT, and watch for its pasta and mozzarella classes.",
+     "name": "Kopper Kettle",
+     "area": "Pineville",
+     "address": "11000 Nations Ford Rd, Pineville, NC 28134",
+     "website": "https://www.instagram.com/kopper_kettle1971/",
+     "price": "$",
+     "cuisine": "Southern diner, breakfast and lunch",
+     "why": "Family-run Greek-American diner that has fed Pineville since 1971 and just reopened after a fire shut it down for about two years. Come early (it opens at 5 a.m.) for homemade biscuits, loaded breakfast potatoes and burritos, or at lunch for cubed steak with brown gravy and mashed potatoes. It closes at 2:30 p.m.",
      "score": 2,
      "threads": 0,
      "guides": 1,
      "sources": [
       {
        "type": "article",
-       "url": "https://unpretentiouspalate.com/mano-bella-keeps-evolving/",
-       "date": "2026-10-30",
-       "label": "Unpretentious Palate"
+       "url": "https://qclife.wbtv.com/2026/12/04/kopper-kettle-welcomes-community-back/",
+       "date": "2026-12-04",
+       "label": "WBTV"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Crispy Banh Mi",
@@ -5489,7 +5573,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "King of Spicy",
@@ -5510,7 +5594,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 9
+     "rank": 10
     },
     {
      "name": "Malaya Kitchen",
@@ -5531,7 +5615,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "Nile Ethiopian Restaurant & Grocery",
@@ -5552,7 +5636,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Rice and Spice",
@@ -5573,7 +5657,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Saigon Palace",
@@ -5594,7 +5678,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 13
+     "rank": 14
     }
    ]
   }
