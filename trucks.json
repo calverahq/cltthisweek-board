@@ -1,96 +1,7 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "https://foodtruckscharlotte.org/",
  "days": [
-  {
-   "date": "2026-12-07",
-   "stops": [
-    {
-     "truck": "A Little Taste of Chicago",
-     "cuisine": "American, Comfort Food",
-     "spot": "Appointment at HENDRICK CHRYSLER DODGE JEEP RAM CONCORD",
-     "street": "7630 Hendrick Auto Plaza NW",
-     "city": "Concord",
-     "start": "7:15 AM",
-     "end": "8:15 AM",
-     "lat": 35.36185,
-     "lon": -80.70462,
-     "url": "https://foodtruckscharlotte.org/member/alittletasteofchi"
-    },
-    {
-     "truck": "XARAXPRESS",
-     "cuisine": "Middle Eastern, American, Mexican",
-     "spot": "3rd Phaze Body Oils",
-     "street": "3300 N Graham St",
-     "city": "Charlotte",
-     "start": "10:00 AM",
-     "end": "6:30 PM",
-     "lat": 35.26179,
-     "lon": -80.81863,
-     "url": "https://foodtruckscharlotte.org/member/xaraxpressclt"
-    },
-    {
-     "truck": "A Pinch of Soul",
-     "cuisine": "Soul Food, Seafood, Southern",
-     "spot": "Sardis Rd Appointments with Vista Auction",
-     "street": "2500 Sardis Rd N",
-     "city": "Charlotte",
-     "start": "3:15 PM",
-     "end": "3:30 PM",
-     "lat": 35.14356,
-     "lon": -80.72508,
-     "url": "https://foodtruckscharlotte.org/member/apinchofsoul"
-    },
-    {
-     "truck": "Tacos Las Catrinas",
-     "cuisine": "Mexican",
-     "spot": "Cascade",
-     "street": "2320 Cascade Pointe Boulevard",
-     "city": "Charlotte",
-     "start": "11:00 AM",
-     "end": "2:00 PM",
-     "lat": 35.19844,
-     "lon": -80.91567,
-     "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
-    },
-    {
-     "truck": "Joejohn’s Burgers & Soul",
-     "cuisine": "Armenian, Soul Food, Southern",
-     "spot": "Innovation Park",
-     "street": "8505 IBM Dr",
-     "city": "Charlotte",
-     "start": "11:30 AM",
-     "end": "1:30 PM",
-     "lat": 35.30863,
-     "lon": -80.76825,
-     "url": "https://foodtruckscharlotte.org/member/JoeJohnsBurgers"
-    },
-    {
-     "truck": "Deejai Food Truck",
-     "cuisine": "Thai, Asian Fusion",
-     "spot": "Solstice at eastland yard",
-     "street": "5625 Hollyfield Dr",
-     "city": "Charlotte",
-     "start": "5:00 PM",
-     "end": "8:00 PM",
-     "lat": 35.2083,
-     "lon": -80.75141,
-     "url": "https://foodtruckscharlotte.org/member/Deejai"
-    },
-    {
-     "truck": "A Tana Empanada",
-     "cuisine": "Latin American, South American",
-     "spot": "Birdsong Brewery",
-     "street": "1016 N Davidson St",
-     "city": "Charlotte",
-     "start": "5:00 PM",
-     "end": "9:00 PM",
-     "lat": 35.23086,
-     "lon": -80.82658,
-     "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
-    }
-   ]
-  },
   {
    "date": "2026-12-08",
    "stops": [
@@ -117,6 +28,18 @@
      "lat": 35.26179,
      "lon": -80.81863,
      "url": "https://foodtruckscharlotte.org/member/xaraxpressclt"
+    },
+    {
+     "truck": "A Pinch of Soul",
+     "cuisine": "Soul Food, Seafood, Southern",
+     "spot": "Sardis Rd Appointments with Vista Auction",
+     "street": "2500 Sardis Rd N",
+     "city": "Charlotte",
+     "start": "3:30 PM",
+     "end": "3:45 PM",
+     "lat": 35.14356,
+     "lon": -80.72508,
+     "url": "https://foodtruckscharlotte.org/member/apinchofsoul"
     },
     {
      "truck": "Deejai Food Truck",
@@ -213,6 +136,18 @@
      "lat": 35.30863,
      "lon": -80.76825,
      "url": "https://foodtruckscharlotte.org/member/QueenCityHalal"
+    },
+    {
+     "truck": "Tigers Halal",
+     "cuisine": "Halal, Greek, Mediterranean",
+     "spot": "Resource Square - Building 4",
+     "street": "10735 David Taylor Dr",
+     "city": "Charlotte",
+     "start": "11:30 AM",
+     "end": "1:30 PM",
+     "lat": 35.33656,
+     "lon": -80.76557,
+     "url": "https://foodtruckscharlotte.org/member/tigershalal"
     },
     {
      "truck": "Hibachi By Isabella",
@@ -568,6 +503,18 @@
      "url": "https://foodtruckscharlotte.org/member/BaltimoreCrabCakeCLT"
     },
     {
+     "truck": "Jamrock Jerk Spot",
+     "cuisine": "Caribbean",
+     "spot": "The Estates at Ballantyne",
+     "street": "16311 Hawfield Way Dr",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "7:00 PM",
+     "lat": 35.02652,
+     "lon": -80.85017,
+     "url": "https://foodtruckscharlotte.org/member/jamrockjerkspot"
+    },
+    {
      "truck": "Nacho Business Food Truck",
      "cuisine": "Mediterranean, Asian Fusion, Mexican",
      "spot": "Daniel Stowe Botanical Garden",
@@ -621,6 +568,18 @@
      "url": "https://foodtruckscharlotte.org/member/detourcoffeebar"
     },
     {
+     "truck": "Chutney Cat",
+     "cuisine": "Indian",
+     "spot": "Daniel <> Arjun: Intros & Tweaking Partnership!",
+     "street": "1440 S Tryon St Unit 110",
+     "city": "Charlotte",
+     "start": "9:00 AM",
+     "end": "10:30 AM",
+     "lat": 35.21682,
+     "lon": -80.85681,
+     "url": "https://foodtruckscharlotte.org/member/chutneycat313"
+    },
+    {
      "truck": "XARAXPRESS",
      "cuisine": "Middle Eastern, American, Mexican",
      "spot": "3rd Phaze Body Oils",
@@ -657,6 +616,18 @@
      "url": "https://foodtruckscharlotte.org/member/TheAtomicDog"
     },
     {
+     "truck": "Tiny Biscuit",
+     "cuisine": "Southern, Brunch, Comfort Food",
+     "spot": "Harris Corner",
+     "street": "9115 Harris Corners Pkwy",
+     "city": "Charlotte",
+     "start": "11:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.34545,
+     "lon": -80.84423,
+     "url": "https://foodtruckscharlotte.org/member/TinyBiscuit"
+    },
+    {
      "truck": "A Tana Empanada",
      "cuisine": "Latin American, South American",
      "spot": "One University",
@@ -679,6 +650,18 @@
      "lat": 35.30849,
      "lon": -80.74961,
      "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
+    },
+    {
+     "truck": "Jamrock Jerk Spot",
+     "cuisine": "Caribbean",
+     "spot": "Hendricks Automall",
+     "street": "7560 Bruton Smith Blvd",
+     "city": "Concord",
+     "start": "11:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.36403,
+     "lon": -80.70637,
+     "url": "https://foodtruckscharlotte.org/member/jamrockjerkspot"
     },
     {
      "truck": "22 Street Kitchen",
@@ -859,6 +842,18 @@
      "lat": 35.28292,
      "lon": -80.90053,
      "url": "https://foodtruckscharlotte.org/member/PlatoPronto"
+    },
+    {
+     "truck": "Round The Way Eatery",
+     "cuisine": "Seafood, Fish & Chips, Southern",
+     "spot": "5407 Statesville Rd",
+     "street": "5407 Statesville Rd",
+     "city": "Charlotte",
+     "start": "7:30 PM",
+     "end": "3:00 AM",
+     "lat": 35.29359,
+     "lon": -80.83877,
+     "url": "https://foodtruckscharlotte.org/member/RoundTheWayEatery"
     }
    ]
   },
@@ -936,6 +931,18 @@
      "lat": 35.06028,
      "lon": -80.83908,
      "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
+    },
+    {
+     "truck": "Jamrock Jerk Spot",
+     "cuisine": "Caribbean",
+     "spot": "Courtney Ridge",
+     "street": "7030 Pkwy Cmns Dr",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "7:00 PM",
+     "lat": 35.18299,
+     "lon": -80.90088,
+     "url": "https://foodtruckscharlotte.org/member/jamrockjerkspot"
     },
     {
      "truck": "TACO GREEN-GO!",
@@ -1044,6 +1051,18 @@
      "lat": 35.28292,
      "lon": -80.90053,
      "url": "https://foodtruckscharlotte.org/member/PlatoPronto"
+    },
+    {
+     "truck": "Round The Way Eatery",
+     "cuisine": "Seafood, Fish & Chips, Southern",
+     "spot": "5407 Statesville Rd",
+     "street": "5407 Statesville Rd",
+     "city": "Charlotte",
+     "start": "7:30 PM",
+     "end": "4:00 AM",
+     "lat": 35.29359,
+     "lon": -80.83877,
+     "url": "https://foodtruckscharlotte.org/member/RoundTheWayEatery"
     },
     {
      "truck": "La Señora De Hotdogs",
@@ -1183,6 +1202,18 @@
      "url": "https://foodtruckscharlotte.org/member/ITOFTACOS"
     },
     {
+     "truck": "Jamrock Jerk Spot",
+     "cuisine": "Caribbean",
+     "spot": "12301 Gambrell Dr",
+     "street": "12301 Gambrell Dr",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "7:30 PM",
+     "lat": 35.09699,
+     "lon": -81.00561,
+     "url": "https://foodtruckscharlotte.org/member/jamrockjerkspot"
+    },
+    {
      "truck": "ShawermaG",
      "cuisine": "Middle Eastern, Halal, Mediterranean",
      "spot": "New Event",
@@ -1229,6 +1260,18 @@
      "lat": 35.22815,
      "lon": -80.82294,
      "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
+    },
+    {
+     "truck": "Round The Way Eatery",
+     "cuisine": "Seafood, Fish & Chips, Southern",
+     "spot": "5407 Statesville Rd",
+     "street": "5407 Statesville Rd",
+     "city": "Charlotte",
+     "start": "7:30 PM",
+     "end": "4:00 AM",
+     "lat": 35.29359,
+     "lon": -80.83877,
+     "url": "https://foodtruckscharlotte.org/member/RoundTheWayEatery"
     },
     {
      "truck": "La Señora De Hotdogs",
@@ -1342,6 +1385,119 @@
      "lat": 35.25867,
      "lon": -81.07683,
      "url": "https://foodtruckscharlotte.org/member/BunnsHotDogs"
+    },
+    {
+     "truck": "Round The Way Eatery",
+     "cuisine": "Seafood, Fish & Chips, Southern",
+     "spot": "5407 Statesville Rd",
+     "street": "5407 Statesville Rd",
+     "city": "Charlotte",
+     "start": "7:30 PM",
+     "end": "3:00 AM",
+     "lat": 35.29359,
+     "lon": -80.83877,
+     "url": "https://foodtruckscharlotte.org/member/RoundTheWayEatery"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "stops": [
+    {
+     "truck": "XARAXPRESS",
+     "cuisine": "Middle Eastern, American, Mexican",
+     "spot": "3rd Phaze Body Oils",
+     "street": "3300 N Graham St",
+     "city": "Charlotte",
+     "start": "10:00 AM",
+     "end": "6:30 PM",
+     "lat": 35.26179,
+     "lon": -80.81863,
+     "url": "https://foodtruckscharlotte.org/member/xaraxpressclt"
+    },
+    {
+     "truck": "Joejohn’s Burgers & Soul",
+     "cuisine": "Armenian, Soul Food, Southern",
+     "spot": "Cascade",
+     "street": "2320 Cascade Pointe Boulevard",
+     "city": "Charlotte",
+     "start": "11:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.19844,
+     "lon": -80.91567,
+     "url": "https://foodtruckscharlotte.org/member/JoeJohnsBurgers"
+    },
+    {
+     "truck": "On the Block Foods & Catering",
+     "cuisine": "American, Vegan",
+     "spot": "Innovation Park",
+     "street": "8505 IBM Dr",
+     "city": "Charlotte",
+     "start": "11:30 AM",
+     "end": "1:30 PM",
+     "lat": 35.30863,
+     "lon": -80.76825,
+     "url": "https://foodtruckscharlotte.org/member/ontheblockfoods"
+    },
+    {
+     "truck": "Deejai Food Truck",
+     "cuisine": "Thai, Asian Fusion",
+     "spot": "Hazel South Park",
+     "street": "4401 Barclay Downs Dr",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "8:00 PM",
+     "lat": 35.15317,
+     "lon": -80.83573,
+     "url": "https://foodtruckscharlotte.org/member/Deejai"
+    },
+    {
+     "truck": "Tacos Las Catrinas",
+     "cuisine": "Mexican",
+     "spot": "The Colony Charlotte",
+     "street": "4220 Colony Plz Dr",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "8:30 PM",
+     "lat": 35.15593,
+     "lon": -80.8268,
+     "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
+    },
+    {
+     "truck": "A Tana Empanada",
+     "cuisine": "Latin American, South American",
+     "spot": "Birdsong Brewery",
+     "street": "1016 N Davidson St",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "9:00 PM",
+     "lat": 35.23086,
+     "lon": -80.82658,
+     "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
+    },
+    {
+     "truck": "Maki Taco",
+     "cuisine": "Asian Fusion",
+     "spot": "Olde Georgetown",
+     "street": "7930 Whistlestop Rd",
+     "city": "Charlotte",
+     "start": "5:30 PM",
+     "end": "7:30 PM",
+     "lat": 35.12519,
+     "lon": -80.84835,
+     "url": "https://foodtruckscharlotte.org/member/makitacotruck"
+    },
+    {
+     "truck": "Queen City Cheesesteaks",
+     "cuisine": "Cheesesteaks, Wings, American",
+     "spot": "HIIVE Meeting",
+     "street": "200 S Tryon St #1600",
+     "city": "Charlotte",
+     "start": "6:30 PM",
+     "end": "8:30 PM",
+     "lat": 35.22651,
+     "lon": -80.8447,
+     "url": "https://foodtruckscharlotte.org/member/queencitycheesesteak"
     }
    ]
   }
