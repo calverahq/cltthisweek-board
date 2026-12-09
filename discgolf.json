@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 59,
+   "players": 101,
    "cap": null,
    "regOpen": true
   },
@@ -28,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 20,
+   "players": 22,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 33,
+   "players": 46,
    "cap": 108,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 19,
+   "players": 20,
    "cap": 105,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 126,
+   "players": 134,
    "cap": 216,
    "regOpen": true
   },
@@ -97,7 +97,7 @@
    "url": "https://www.discgolfscene.com/tournaments/6th_Annual_Hornets_Nest_Buzz_Off_2027",
    "start": "2027-01-30",
    "end": "2027-01-30",
-   "tier": "",
+   "tier": "PDGA C-tier",
    "format": "",
    "course": "Hornets Nest Park",
    "city": "Charlotte",
@@ -112,7 +112,7 @@
    "url": "https://www.discgolfscene.com/tournaments/2027_Double_Down_Dubs_Run_Kickoff_USDGC_Dubs_Qualifier",
    "start": "2027-01-31",
    "end": "2027-01-31",
-   "tier": "",
+   "tier": "PDGA Doubles XC-tier",
    "format": "Doubles",
    "course": "Hornets Nest Park",
    "city": "Charlotte",
