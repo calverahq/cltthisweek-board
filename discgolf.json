@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -43,7 +43,7 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 56,
+   "players": 57,
    "cap": 108,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 20,
+   "players": 23,
    "cap": 105,
    "regOpen": true
   },
@@ -73,8 +73,23 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 153,
+   "players": 160,
    "cap": 216,
+   "regOpen": true
+  },
+  {
+   "name": "Chain Reactions Winter Series #2 (Y6) @Stumpy Creek",
+   "url": "https://www.discgolfscene.com/tournaments/Chain_Reactions_Winter_Series_2_Y6_atStumpy_Creek_2027",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "tier": "",
+   "format": "Flex start",
+   "course": "Stumpy Creek",
+   "city": "Mooresville",
+   "state": "NC",
+   "close": false,
+   "players": 1,
+   "cap": null,
    "regOpen": true
   },
   {
