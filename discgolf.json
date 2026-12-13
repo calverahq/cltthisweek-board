@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "Chain Reactions Winter Series #1 (Y6) @Eastway - Driven by INNOVA",
-   "url": "https://www.discgolfscene.com/tournaments/Chain_Reactions_Winter_Series_1_Y6_atEastway_2026",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "tier": "PDGA Flex C-tier",
-   "format": "Flex start",
-   "course": "Eastway Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 128,
-   "cap": 128,
-   "regOpen": true
-  },
   {
    "name": "The Charlotte Charity Classic",
    "url": "https://www.discgolfscene.com/tournaments/The_Charlotte_Charity_Classic_2026",
@@ -28,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 25,
+   "players": 31,
    "cap": null,
    "regOpen": true
   },
@@ -58,7 +43,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 23,
+   "players": 25,
    "cap": 105,
    "regOpen": true
   },
@@ -73,7 +58,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 160,
+   "players": 167,
    "cap": 216,
    "regOpen": true
   },
@@ -88,7 +73,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 1,
+   "players": 3,
    "cap": null,
    "regOpen": true
   },
@@ -97,7 +82,7 @@
    "url": "https://www.discgolfscene.com/tournaments/The_Kilway_Classic_2027",
    "start": "2027-01-23",
    "end": "2027-01-23",
-   "tier": "",
+   "tier": "PDGA B-tier",
    "format": "",
    "course": "Eastway Park",
    "city": "Charlotte",
