@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "method": "(one entry per thread or article, never per comment):\n  Reddit or forum thread from locals ... 3 points, +2 if it was a top-voted pick or named by 3+ commenters\n  Local guide or article ............... 2 points if from the last ~2 years, 1.5 if 2-3 years old, 1 if older or undated\n  Seen only in a search snippet ........ half points\n  Sources more than 3 years old count half (threads too).\nTies go to the place with more independent sources. Places not confirmed open are held back, unless someone recommended them in the last 12 months.",
  "categories": [
   {
@@ -13,11 +13,11 @@
      "address": "1601 Elizabeth Ave, Charlotte, NC 28204",
      "website": "https://www.google.com/maps/search/?api=1&query=Customshop+1601+Elizabeth+Ave+Charlotte",
      "price": "$$$",
-     "cuisine": "Seasonal American",
-     "why": "Kept its Michelin recommendation in the 2026 American South guide.",
-     "score": 13,
+     "cuisine": "Seasonal New American",
+     "why": "Small, cozy Elizabeth dining room with a seasonal menu that leans on handmade pasta and simple seafood. It is one of the local picks for a quieter Christmas Eve dinner, with a menu of squash, croquetas, scallops, halibut and pork ragu.",
+     "score": 15,
      "threads": 1,
-     "guides": 6,
+     "guides": 7,
      "sources": [
       {
        "type": "article",
@@ -60,9 +60,72 @@
        "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
        "date": "2026-11-09",
        "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 1
+    },
+    {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "Steakhouse in a converted 1950s church with a deep wine list. This season it runs a four-course holiday tasting built around dishes from around the world, each paired with a cocktail; dressing up is encouraged.",
+     "score": 14,
+     "threads": 0,
+     "guides": 7,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 2
     },
     {
      "name": "Restaurant Constance",
@@ -116,57 +179,6 @@
        "type": "article",
        "url": "https://unpretentiouspalate.com/behind-the-seasonal-menu-restaurant-constance-builds-dishes-in-reverse/",
        "date": "2026-11-24",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 2
-    },
-    {
-     "name": "Supperland",
-     "area": "Plaza Midwood",
-     "address": "1212 The Plaza, Charlotte, NC 28205",
-     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
-     "price": "$$$$",
-     "cuisine": "Southern steakhouse",
-     "why": "Steakhouse in a converted 1950s church, with a strong wine list (its sommelier was a 2026 Unpretentious Palate award finalist). The shrimp cocktail is one of the starters local writers point to.",
-     "score": 12,
-     "threads": 0,
-     "guides": 6,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
-       "date": "2026-11-16",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
-       "date": "2026-12-03",
        "label": "Unpretentious Palate"
       }
      ],
@@ -275,6 +287,51 @@
      "rank": 5
     },
     {
+     "name": "La Belle Hélène",
+     "area": "Uptown",
+     "address": "300 S Tryon St, Ste 100, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=La+Belle+Helene+300+S+Tryon+St+Charlotte",
+     "price": "$$$",
+     "cuisine": "French brasserie",
+     "why": "Grand, Paris-style brasserie Uptown that works for both a dressy dinner and a long brunch. It serves its regular dinner plus holiday specials on Christmas Eve.",
+     "score": 8,
+     "threads": 1,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=151361",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=152859",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=133416",
+       "date": "undated (c.2019-2020)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "reddit",
+       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
+       "date": "2025-06",
+       "label": "r/Charlotte thread"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 6
+    },
+    {
      "name": "Albertine",
      "area": "Uptown (Duke Energy Plaza)",
      "address": "525 S Tryon St Ste 125, Charlotte, NC 28202",
@@ -311,7 +368,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Counter-",
@@ -350,7 +407,7 @@
        "label": "WSOC"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Beef 'N Bottle Steakhouse",
@@ -387,45 +444,6 @@
        "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
        "date": "2026-12-03",
        "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 8
-    },
-    {
-     "name": "La Belle Hélène",
-     "area": "Uptown",
-     "address": "300 S Tryon St, Ste 100, Charlotte, NC 28202",
-     "website": "https://www.google.com/maps/search/?api=1&query=La+Belle+Helene+300+S+Tryon+St+Charlotte",
-     "price": "$$$",
-     "cuisine": "French brasserie",
-     "why": "Grand Parisian-style brasserie with classics like steak tartare; good for impressing a date or visitors.",
-     "score": 6,
-     "threads": 1,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=151361",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=152859",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=133416",
-       "date": "undated (c.2019-2020)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "reddit",
-       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
-       "date": "2025-06",
-       "label": "r/Charlotte thread"
       }
      ],
      "rank": 9
@@ -503,6 +521,39 @@
      "rank": 11
     },
     {
+     "name": "Emmy Lou's",
+     "area": "Dilworth (Park Rd)",
+     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
+     "website": "https://emmylouswinebar.com/",
+     "price": "$$",
+     "cuisine": "Wine bar, small plates",
+     "why": "Relaxed neighborhood wine bar for a low-key date, with snacky plates like wagyu tartare and baked feta. It opens daytime on Christmas Eve with a special menu.",
+     "score": 6,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 12
+    },
+    {
      "name": "L'Ostrica",
      "area": "Park Rd / Madison Park, near Montford",
      "address": "4701 Park Rd Ste D, Charlotte, NC 28209",
@@ -533,7 +584,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Mariposa",
@@ -572,7 +623,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "McNinch House Restaurant",
@@ -611,7 +662,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
      "name": "Spaghett",
@@ -644,7 +695,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 15
+     "rank": 16
     },
     {
      "name": "The Artisan's Palate",
@@ -675,33 +726,6 @@
        "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
        "date": "2026-03",
        "label": "The Infatuation"
-      }
-     ],
-     "rank": 16
-    },
-    {
-     "name": "Emmy Lou's",
-     "area": "Dilworth (Park Rd)",
-     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
-     "website": "https://emmylouswinebar.com/",
-     "price": "$$",
-     "cuisine": "Wine bar and small plates",
-     "why": "Its wine lead was a finalist for Unpretentious Palate's 2026 sommelier award; the list leans toward grower Champagne and Italian reds, so ask for a recommendation to go with the small plates.",
-     "score": 4,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
-       "date": "2026-11-16",
-       "label": "Unpretentious Palate"
       }
      ],
      "rank": 17
@@ -872,6 +896,27 @@
      "rank": 24
     },
     {
+     "name": "Steak 48",
+     "area": "SouthPark",
+     "address": "4425 Sharon Rd, Charlotte, NC 28211",
+     "website": "https://www.steak48.com/charlotte",
+     "price": "$$$$",
+     "cuisine": "Upscale steakhouse",
+     "why": "Splashy SouthPark steakhouse built for a big night out: bone-in ribeye, Chilean sea bass, lobster rolls and caviar cones, with valet out front. It stays open later than usual on Christmas Eve, which helps if you want a holiday dinner out.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 25
+    },
+    {
      "name": "The Asbury",
      "area": "Uptown (The Dunhill Hotel)",
      "address": "235 N Tryon St, Charlotte, NC 28202",
@@ -890,7 +935,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 25
+     "rank": 26
     },
     {
      "name": "Zamindar's Clubhouse",
@@ -911,7 +956,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 26
+     "rank": 27
     }
    ]
   },
@@ -1916,6 +1961,45 @@
      "rank": 5
     },
     {
+     "name": "Church and Union",
+     "area": "Uptown",
+     "address": "127 N Tryon St #8, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Southern American",
+     "why": "Big, handsome Uptown room for a Southern-leaning brunch or dinner. Through late December the bar becomes a holiday pop-up with decorations, seasonal cocktails and music.",
+     "score": 6,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
+       "date": "2026-09",
+       "label": "Charlotte's Got A Lot"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=154762",
+       "date": "unknown",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://timeout.com/charlotte/restaurants/best-brunch-in-charlotte",
+       "date": "2023-05",
+       "label": "Time Out"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 6
+    },
+    {
      "name": "Easy Like Sunday",
      "area": "Montford / Woodlawn",
      "address": "1600 E Woodlawn Rd #100, Charlotte, NC 28209",
@@ -1952,7 +2036,7 @@
        "label": "Time Out"
       }
      ],
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Lincoln Street Kitchen & Cocktails",
@@ -1985,7 +2069,7 @@
        "label": "Tasting Table"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "300 East",
@@ -2018,7 +2102,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "Leroy Fox",
@@ -2051,7 +2135,7 @@
        "label": "Time Out"
       }
      ],
-     "rank": 9
+     "rank": 10
     },
     {
      "name": "The Crunkleton",
@@ -2084,7 +2168,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "Uptown Yolk",
@@ -2115,39 +2199,6 @@
        "url": "https://www.charlottemagazine.com/?p=154762",
        "date": "unknown",
        "label": "Charlotte Magazine"
-      }
-     ],
-     "rank": 11
-    },
-    {
-     "name": "Church and Union",
-     "area": "Uptown",
-     "address": "127 N Tryon St #8, Charlotte, NC 28202",
-     "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC",
-     "price": "$$$",
-     "cuisine": "Southern-Asian",
-     "why": "Dramatic church-inspired room from a Top Chef alum, with souffle pancakes and a fried chicken biscuit.",
-     "score": 4,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
-       "date": "2026-09",
-       "label": "Charlotte's Got A Lot"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=154762",
-       "date": "unknown",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://timeout.com/charlotte/restaurants/best-brunch-in-charlotte",
-       "date": "2023-05",
-       "label": "Time Out"
       }
      ],
      "rank": 12
@@ -2220,21 +2271,27 @@
     },
     {
      "name": "Grey's Diner + Community Kitchen",
-     "area": "Plaza Midwood (The Plaza)",
+     "area": "Plaza Midwood",
      "address": "3100 The Plaza, Charlotte, NC 28205",
      "website": "https://greysdinerclt.com/",
      "price": "$$",
-     "cuisine": "Modern American diner",
-     "why": "Chef Sam Diminich (Restaurant Constance) revived the old Mattie's Diner car on The Plaza with a chef-driven take on diner breakfasts, lunches and dinners; a good bet for a relaxed weekend breakfast.",
-     "score": 2,
+     "cuisine": "Diner",
+     "why": "Sam Diminich's neighborhood diner, one of the city's favorite openings of 2026. For December it has taken on a Grinch theme, with holiday dishes, cocktails and zero-proof drinks; expect a waitlist.",
+     "score": 4,
      "threads": 0,
-     "guides": 1,
+     "guides": 2,
      "sources": [
       {
        "type": "article",
        "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
        "date": "2026-11-21",
        "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 15
@@ -2267,6 +2324,51 @@
    "name": "Patios & rooftops",
    "blurb": "Outdoor seating and views, with food worth staying for.",
    "places": [
+    {
+     "name": "Dilworth Tasting Room",
+     "area": "Dilworth (plus Plaza Midwood, SouthPark)",
+     "address": "300 E Tremont Ave, Charlotte, NC 28203",
+     "website": "https://www.google.com/maps/search/?api=1&query=Dilworth+Tasting+Room+Dilworth+NC",
+     "price": "$$",
+     "cuisine": "Wine bar, small plates",
+     "why": "Wine bar with a big, lively patio and several locations. In December it adds a holiday brunch, seasonal cocktails and Santa visits on select dates.",
+     "score": 10,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2023/03/09/best-patios-in-charlotte-nc",
+       "date": "2026-03",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottesgotalot.com/blog/things-to-do/charlottes-best-porches-patios-and-decks",
+       "date": "2026-03",
+       "label": "Charlotte's Got A Lot"
+      },
+      {
+       "type": "article",
+       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
+       "date": "2026-04",
+       "label": "offtheeatenpathblog.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/04/29/5-best-patios-for-happy-hour-in-charlotte/",
+       "date": "2026-04",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 1
+    },
     {
      "name": "Hello, Sailor",
      "area": "Cornelius (Lake Norman)",
@@ -2308,45 +2410,6 @@
        "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
        "date": "2026-10-22",
        "label": "WSOC"
-      }
-     ],
-     "rank": 1
-    },
-    {
-     "name": "Dilworth Tasting Room",
-     "area": "Dilworth",
-     "address": "300 E Tremont Ave, Charlotte, NC 28203",
-     "website": "https://www.google.com/maps/search/?api=1&query=Dilworth+Tasting+Room+Dilworth+NC",
-     "price": "$$",
-     "cuisine": "Wine bar, small plates",
-     "why": "Hidden garden patio with string lights and a koi pond; wine, cheese boards and now weekend brunch.",
-     "score": 8,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2023/03/09/best-patios-in-charlotte-nc",
-       "date": "2026-03",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/blog/things-to-do/charlottes-best-porches-patios-and-decks",
-       "date": "2026-03",
-       "label": "Charlotte's Got A Lot"
-      },
-      {
-       "type": "article",
-       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
-       "date": "2026-04",
-       "label": "offtheeatenpathblog.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/04/29/5-best-patios-for-happy-hour-in-charlotte/",
-       "date": "2026-04",
-       "label": "Scoop Charlotte"
       }
      ],
      "rank": 2
@@ -2484,6 +2547,39 @@
      "rank": 6
     },
     {
+     "name": "The Waterman Fish Bar",
+     "area": "LoSo",
+     "address": "",
+     "website": "https://www.google.com/maps/search/?api=1&query=The+Waterman+Fish+Bar+South+End+NC",
+     "price": "$$",
+     "cuisine": "Seafood",
+     "why": "Casual seafood spot whose rooftop bar, Topside, is a good open-air hangout. Until Dec. 23 the roof becomes a holiday bar with more than a dozen themed drinks, Wednesday through Sunday afternoons and evenings.",
+     "score": 6,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2023/05/11/best-rooftop-bars-in-charlotte-122690",
+       "date": "2026-04",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
+       "date": "2026-04",
+       "label": "offtheeatenpathblog.com"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 7
+    },
+    {
      "name": "Chapter 6",
      "area": "South End",
      "address": "",
@@ -2508,7 +2604,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Ru Ru's Tacos & Tequila",
@@ -2535,7 +2631,7 @@
        "label": "offtheeatenpathblog.com"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "State of Confusion",
@@ -2562,7 +2658,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 9
+     "rank": 10
     },
     {
      "name": "Suffolk Punch",
@@ -2589,7 +2685,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "The Artisan's Palate",
@@ -2616,7 +2712,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "The Fig Tree Restaurant",
@@ -2635,33 +2731,6 @@
        "url": "https://www.charlottesgotalot.com/blog/things-to-do/charlottes-best-porches-patios-and-decks",
        "date": "2026-03",
        "label": "Charlotte's Got A Lot"
-      },
-      {
-       "type": "article",
-       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
-       "date": "2026-04",
-       "label": "offtheeatenpathblog.com"
-      }
-     ],
-     "rank": 12
-    },
-    {
-     "name": "The Waterman Fish Bar",
-     "area": "South End",
-     "address": "",
-     "website": "https://www.google.com/maps/search/?api=1&query=The+Waterman+Fish+Bar+South+End+NC",
-     "price": "$$",
-     "cuisine": "Seafood",
-     "why": "Rooftop bar (Topside) with skyline views, oyster happy hour and weekend brunch.",
-     "score": 4,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2023/05/11/best-rooftop-bars-in-charlotte-122690",
-       "date": "2026-04",
-       "label": "Axios Charlotte"
       },
       {
        "type": "article",
@@ -3173,10 +3242,10 @@
      "website": "https://www.sweetlewsbbq.com/",
      "price": "$$",
      "cuisine": "Carolina barbecue",
-     "why": "Small counter-service joint praised for hickory-smoked chopped pork, brisket and ribs, plus specials like Midlands-style hash and rice. It also does barbecue and sides in bulk if you need to bring something to a holiday gathering.",
-     "score": 10.5,
+     "why": "Small counter-service joint known for hickory-smoked chopped pork, brisket and ribs. Through early January it sells brunch casseroles and party-size barbecue packages if you order two days ahead.",
+     "score": 12.5,
      "threads": 0,
-     "guides": 8,
+     "guides": 9,
      "sources": [
       {
        "type": "article",
@@ -3224,6 +3293,12 @@
        "type": "article",
        "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
        "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
        "label": "Unpretentious Palate"
       }
      ],
@@ -3594,6 +3669,39 @@
      "rank": 6
     },
     {
+     "name": "Taqueria Mal Pan",
+     "area": "SouthPark",
+     "address": "",
+     "website": "https://eatmalpan.com/",
+     "price": "$",
+     "cuisine": "Mexican taqueria",
+     "why": "Taqueria with a following for its tacos and house-made masa. For Christmas it takes tamale orders by the dozen, with butternut squash and chicken fillings, to pick up on Christmas Eve.",
+     "score": 4,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "n.d. (undated page, read 2026-10)",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=142954",
+       "date": "2023-04",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 7
+    },
+    {
      "name": "Paco's Tacos & Tequila",
      "area": "SouthPark (Morrison Blvd)",
      "address": "6401 Morrison Blvd, Charlotte, NC 28211",
@@ -3616,33 +3724,6 @@
        "url": "https://lr.ggtyler.dev/r/Charlotte/comments/oku6m6/folks_in_charlotte_from_other_countriesfood/h5birou/?context=3",
        "date": "2021-07",
        "label": "r/Charlotte thread"
-      }
-     ],
-     "rank": 7
-    },
-    {
-     "name": "Taqueria Mal Pan",
-     "area": "SouthPark (Piedmont Row)",
-     "address": "",
-     "website": "https://eatmalpan.com/",
-     "price": "$$",
-     "cuisine": "Modern Mexican tacos",
-     "why": "Chef-driven taqueria praised for fresh tortillas and cochinita pibil on blue corn.",
-     "score": 2,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "n.d. (undated page, read 2026-10)",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=142954",
-       "date": "2023-04",
-       "label": "Charlotte Magazine"
       }
      ],
      "rank": 8
@@ -5290,6 +5371,27 @@
      "rank": 13
     },
     {
+     "name": "Donut I Love U",
+     "area": "NoDa",
+     "address": "908 E 35th St, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Donut+I+Love+U+908+E+35th+St+Charlotte",
+     "price": "$",
+     "cuisine": "Gluten-free donuts and coffee",
+     "why": "Food truck turned NoDa storefront, making donuts to order in a kitchen that is entirely gluten-free, plus coffee drinks. It is a safe stop for anyone with celiac disease, and the rotating seasonal flavors draw everyone else.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/gluten-free-diners-have-options-in-noda-and-camp-north-end/",
+       "date": "2026-12-11",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 14
+    },
+    {
      "name": "Enderly Coffee Co.",
      "area": "Enderly Park (West Charlotte)",
      "address": "2620 Tuckaseegee Rd, Charlotte, NC 28208",
@@ -5308,7 +5410,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
      "name": "Brasserie Copain",
@@ -5329,7 +5431,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 15
+     "rank": 16
     }
    ]
   },

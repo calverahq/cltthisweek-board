@@ -1,0 +1,69 @@
+{
+ "categories": [
+  {"id": "date-night", "places": [
+   {"name": "Steak 48", "area": "SouthPark", "address": "4425 Sharon Rd, Charlotte, NC 28211", "website": "https://www.steak48.com/charlotte", "price": "$$$$", "cuisine": "Upscale steakhouse",
+    "why": "Splashy SouthPark steakhouse built for a big night out: bone-in ribeye, Chilean sea bass, lobster rolls and caviar cones, with valet out front. It stays open later than usual on Christmas Eve, which helps if you want a holiday dinner out.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 Christmas Eve hours; official location page live)"},
+   {"name": "Customshop", "area": "Elizabeth", "address": "1601 Elizabeth Ave, Charlotte, NC 28204", "website": "https://www.google.com/maps/search/?api=1&query=Customshop+1601+Elizabeth+Ave+Charlotte", "price": "$$$", "cuisine": "Seasonal New American",
+    "why": "Small, cozy Elizabeth dining room with a seasonal menu that leans on handmade pasta and simple seafood. It is one of the local picks for a quieter Christmas Eve dinner, with a menu of squash, croquetas, scallops, halibut and pork ragu.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 Christmas Eve menu)"},
+   {"name": "Supperland", "area": "Plaza Midwood", "address": "1212 The Plaza, Charlotte, NC 28205", "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte", "price": "$$$$", "cuisine": "Southern steakhouse",
+    "why": "Steakhouse in a converted 1950s church with a deep wine list. This season it runs a four-course holiday tasting built around dishes from around the world, each paired with a cocktail; dressing up is encouraged.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its current holiday tasting menu)"},
+   {"name": "La Belle Hélène", "area": "Uptown", "address": "300 S Tryon St, Ste 100, Charlotte, NC 28202", "website": "https://www.google.com/maps/search/?api=1&query=La+Belle+Helene+300+S+Tryon+St+Charlotte", "price": "$$$", "cuisine": "French brasserie",
+    "why": "Grand, Paris-style brasserie Uptown that works for both a dressy dinner and a long brunch. It serves its regular dinner plus holiday specials on Christmas Eve.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 Christmas Eve hours)"},
+   {"name": "Emmy Lou's", "area": "Dilworth (Park Rd)", "address": "2400 Park Rd Ste H, Charlotte, NC 28203", "website": "https://emmylouswinebar.com/", "price": "$$", "cuisine": "Wine bar, small plates",
+    "why": "Relaxed neighborhood wine bar for a low-key date, with snacky plates like wagyu tartare and baked feta. It opens daytime on Christmas Eve with a special menu.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 Christmas Eve menu)"}
+  ]},
+  {"id": "brunch", "places": [
+   {"name": "Grey's Diner + Community Kitchen", "area": "Plaza Midwood", "address": "3100 The Plaza, Charlotte, NC 28205", "website": "https://greysdinerclt.com/", "price": "$$", "cuisine": "Diner",
+    "why": "Sam Diminich's neighborhood diner, one of the city's favorite openings of 2026. For December it has taken on a Grinch theme, with holiday dishes, cocktails and zero-proof drinks; expect a waitlist.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its December 2026 pop-up and Santa brunch)"},
+   {"name": "Church and Union", "area": "Uptown", "address": "127 N Tryon St #8, Charlotte, NC 28202", "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC", "price": "$$$", "cuisine": "Southern American",
+    "why": "Big, handsome Uptown room for a Southern-leaning brunch or dinner. Through late December the bar becomes a holiday pop-up with decorations, seasonal cocktails and music.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its holiday pop-up running through Dec. 27)"}
+  ]},
+  {"id": "patios", "places": [
+   {"name": "Dilworth Tasting Room", "area": "Dilworth (plus Plaza Midwood, SouthPark)", "address": "300 E Tremont Ave, Charlotte, NC 28203", "website": "https://www.google.com/maps/search/?api=1&query=Dilworth+Tasting+Room+Dilworth+NC", "price": "$$", "cuisine": "Wine bar, small plates",
+    "why": "Wine bar with a big, lively patio and several locations. In December it adds a holiday brunch, seasonal cocktails and Santa visits on select dates.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its December 2026 holiday events)"},
+   {"name": "The Waterman Fish Bar", "area": "LoSo", "address": "", "website": "https://www.google.com/maps/search/?api=1&query=The+Waterman+Fish+Bar+South+End+NC", "price": "$$", "cuisine": "Seafood",
+    "why": "Casual seafood spot whose rooftop bar, Topside, is a good open-air hangout. Until Dec. 23 the roof becomes a holiday bar with more than a dozen themed drinks, Wednesday through Sunday afternoons and evenings.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its rooftop holiday pop-up through Dec. 23)"}
+  ]},
+  {"id": "bbq", "places": [
+   {"name": "Noble Smoke", "area": "Freedom Drive (West Charlotte), plus Optimist Hall", "address": "2216 Freedom Dr, Charlotte, NC 28208", "website": "https://www.toasttab.com/local/order/noble-smoke-bbq", "price": "$$", "cuisine": "Carolina barbecue",
+    "why": "Chef Jim Noble's barbecue hall in a converted bus depot just off I-77, smoking whole-hog-style pork, brisket and turkey, with a stall at Optimist Hall too. For the holidays it sells a family feast of smoked turkey breast, mac and cheese and stuffing for six to eight.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 holiday takeout; online ordering live)"},
+   {"name": "Sweet Lew's BBQ", "area": "Belmont (Charlotte)", "address": "923 Belmont Ave, Charlotte, NC 28205", "website": "https://www.sweetlewsbbq.com/", "price": "$$", "cuisine": "Carolina barbecue",
+    "why": "Small counter-service joint known for hickory-smoked chopped pork, brisket and ribs. Through early January it sells brunch casseroles and party-size barbecue packages if you order two days ahead.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists holiday catering through Jan. 5)"}
+  ]},
+  {"id": "tacos", "places": [
+   {"name": "Taqueria Mal Pan", "area": "SouthPark", "address": "", "website": "https://eatmalpan.com/", "price": "$", "cuisine": "Mexican taqueria",
+    "why": "Taqueria with a following for its tacos and house-made masa. For Christmas it takes tamale orders by the dozen, with butternut squash and chicken fillings, to pick up on Christmas Eve.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/", "date": "2026-12-08", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-08 lists its 2026 Christmas tamale orders)"}
+  ]},
+  {"id": "coffee", "places": [
+   {"name": "Donut I Love U", "area": "NoDa", "address": "908 E 35th St, Charlotte, NC 28205", "website": "https://www.google.com/maps/search/?api=1&query=Donut+I+Love+U+908+E+35th+St+Charlotte", "price": "$", "cuisine": "Gluten-free donuts and coffee",
+    "why": "Food truck turned NoDa storefront, making donuts to order in a kitchen that is entirely gluten-free, plus coffee drinks. It is a safe stop for anyone with celiac disease, and the rotating seasonal flavors draw everyone else.",
+    "sources": [{"type": "article", "url": "https://unpretentiouspalate.com/gluten-free-diners-have-options-in-noda-and-camp-north-end/", "date": "2026-12-11", "top": false, "snippet": false}],
+    "open_check": "open (Unpretentious Palate 2026-12-11 recommends its current flavors; WBTV QC Life June 2026 reported the NoDa storefront open)"}
+  ]}
+ ],
+ "closed": []
+}

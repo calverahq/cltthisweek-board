@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "source": "https://www.cabletv.com/nfl/carolina-panthers/schedule",
  "schedule": "https://www.panthers.com/schedule/",
  "games": [
@@ -73,7 +73,7 @@
    "opp": "New Orleans Saints",
    "home": true,
    "tv": "CBS",
-   "result": ""
+   "result": "W 52-35"
   },
   {
    "week": 15,

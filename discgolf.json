@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 31,
+   "players": 32,
    "cap": null,
    "regOpen": true
   },
@@ -28,7 +28,7 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 57,
+   "players": 61,
    "cap": 108,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 25,
+   "players": 27,
    "cap": 105,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 167,
+   "players": 168,
    "cap": 216,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 3,
+   "players": 4,
    "cap": null,
    "regOpen": true
   },
@@ -90,7 +90,7 @@
    "close": true,
    "players": null,
    "cap": null,
-   "regOpen": false
+   "regOpen": true
   },
   {
    "name": "6th Annual Hornets Nest Buzz Off",
