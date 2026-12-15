@@ -1,120 +1,7 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "https://foodtruckscharlotte.org/",
  "days": [
-  {
-   "date": "2026-12-14",
-   "stops": [
-    {
-     "truck": "Detour Coffeebar",
-     "cuisine": "Coffee, Breakfast, Smoothies",
-     "spot": "Teacher Appreciation",
-     "street": "3500 Latrobe Dr",
-     "city": "Charlotte",
-     "start": "7:15 AM",
-     "end": "11:15 AM",
-     "lat": 35.1972,
-     "lon": -80.79994,
-     "url": "https://foodtruckscharlotte.org/member/detourcoffeebar"
-    },
-    {
-     "truck": "XARAXPRESS",
-     "cuisine": "Middle Eastern, American, Mexican",
-     "spot": "3rd Phaze Body Oils",
-     "street": "3300 N Graham St",
-     "city": "Charlotte",
-     "start": "10:00 AM",
-     "end": "6:30 PM",
-     "lat": 35.26179,
-     "lon": -80.81863,
-     "url": "https://foodtruckscharlotte.org/member/xaraxpressclt"
-    },
-    {
-     "truck": "Joejohn’s Burgers & Soul",
-     "cuisine": "Armenian, Soul Food, Southern",
-     "spot": "Cascade",
-     "street": "2320 Cascade Pointe Boulevard",
-     "city": "Charlotte",
-     "start": "11:00 AM",
-     "end": "2:00 PM",
-     "lat": 35.19844,
-     "lon": -80.91567,
-     "url": "https://foodtruckscharlotte.org/member/JoeJohnsBurgers"
-    },
-    {
-     "truck": "On the Block Foods & Catering",
-     "cuisine": "American, Vegan",
-     "spot": "Innovation Park",
-     "street": "8505 IBM Dr",
-     "city": "Charlotte",
-     "start": "11:30 AM",
-     "end": "1:30 PM",
-     "lat": 35.30863,
-     "lon": -80.76825,
-     "url": "https://foodtruckscharlotte.org/member/ontheblockfoods"
-    },
-    {
-     "truck": "Deejai Food Truck",
-     "cuisine": "Thai, Asian Fusion",
-     "spot": "Hazel South Park",
-     "street": "4401 Barclay Downs Dr",
-     "city": "Charlotte",
-     "start": "5:00 PM",
-     "end": "8:00 PM",
-     "lat": 35.15317,
-     "lon": -80.83573,
-     "url": "https://foodtruckscharlotte.org/member/Deejai"
-    },
-    {
-     "truck": "Tacos Las Catrinas",
-     "cuisine": "Mexican",
-     "spot": "The Colony Charlotte",
-     "street": "4220 Colony Plz Dr",
-     "city": "Charlotte",
-     "start": "5:00 PM",
-     "end": "8:30 PM",
-     "lat": 35.15593,
-     "lon": -80.8268,
-     "url": "https://foodtruckscharlotte.org/member/tacoslascatrinas24"
-    },
-    {
-     "truck": "A Tana Empanada",
-     "cuisine": "Latin American, South American",
-     "spot": "Birdsong Brewery",
-     "street": "1016 N Davidson St",
-     "city": "Charlotte",
-     "start": "5:00 PM",
-     "end": "9:00 PM",
-     "lat": 35.23086,
-     "lon": -80.82658,
-     "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
-    },
-    {
-     "truck": "Maki Taco",
-     "cuisine": "Asian Fusion",
-     "spot": "Olde Georgetown",
-     "street": "7930 Whistlestop Rd",
-     "city": "Charlotte",
-     "start": "5:30 PM",
-     "end": "7:30 PM",
-     "lat": 35.12519,
-     "lon": -80.84835,
-     "url": "https://foodtruckscharlotte.org/member/makitacotruck"
-    },
-    {
-     "truck": "Queen City Cheesesteaks",
-     "cuisine": "Cheesesteaks, Wings, American",
-     "spot": "HIIVE Meeting",
-     "street": "200 S Tryon St #1600",
-     "city": "Charlotte",
-     "start": "6:30 PM",
-     "end": "8:30 PM",
-     "lat": 35.22651,
-     "lon": -80.8447,
-     "url": "https://foodtruckscharlotte.org/member/queencitycheesesteak"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "stops": [
@@ -215,8 +102,8 @@
      "url": "https://foodtruckscharlotte.org/member/durtythumbs"
     },
     {
-     "truck": "Maki Taco",
-     "cuisine": "Asian Fusion",
+     "truck": "Queen City Halal",
+     "cuisine": "Mediterranean, Mexican",
      "spot": "Innovation Park",
      "street": "8505 IBM Dr",
      "city": "Charlotte",
@@ -224,7 +111,7 @@
      "end": "1:30 PM",
      "lat": 35.30863,
      "lon": -80.76825,
-     "url": "https://foodtruckscharlotte.org/member/makitacotruck"
+     "url": "https://foodtruckscharlotte.org/member/QueenCityHalal"
     },
     {
      "truck": "Tigers Halal",
@@ -237,18 +124,6 @@
      "lat": 35.33656,
      "lon": -80.76557,
      "url": "https://foodtruckscharlotte.org/member/tigershalal"
-    },
-    {
-     "truck": "JRea Loaded Potato",
-     "cuisine": "Spanish",
-     "spot": "Towers at SouthPark",
-     "street": "6000 Fairview Rd",
-     "city": "Charlotte",
-     "start": "11:30 AM",
-     "end": "2:30 PM",
-     "lat": 35.15058,
-     "lon": -80.83899,
-     "url": "https://foodtruckscharlotte.org/member/JreaLoadedPotatoes"
     },
     {
      "truck": "Ma Cooker Mobile BBQ",
@@ -351,6 +226,18 @@
   {
    "date": "2026-12-16",
    "stops": [
+    {
+     "truck": "Big Homie Cooks",
+     "cuisine": "Burgers, Wings, Hot Dogs",
+     "spot": "Mint Street Parking Deck",
+     "street": "410 S Mint St",
+     "city": "Charlotte",
+     "start": "6:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.22673,
+     "lon": -80.84922,
+     "url": "https://foodtruckscharlotte.org/member/bighomiecooks"
+    },
     {
      "truck": "Travelin' Tom's Coffee of Gaston Co",
      "cuisine": "Coffee",
@@ -484,18 +371,6 @@
      "url": "https://foodtruckscharlotte.org/member/macookerbbq"
     },
     {
-     "truck": "BoBo's Kitchen",
-     "cuisine": "American",
-     "spot": "4101 Glenloch Cir",
-     "street": "4101 Glenloch Cir",
-     "city": "Matthews",
-     "start": "1:00 PM",
-     "end": "3:00 PM",
-     "lat": 35.11483,
-     "lon": -80.6906,
-     "url": "https://foodtruckscharlotte.org/member/BoBosKitchen"
-    },
-    {
      "truck": "Worth the Weight",
      "cuisine": "Burgers, Wings, Seafood",
      "spot": "Abberly Woods",
@@ -596,6 +471,18 @@
   {
    "date": "2026-12-17",
    "stops": [
+    {
+     "truck": "Big Homie Cooks",
+     "cuisine": "Burgers, Wings, Hot Dogs",
+     "spot": "Mint Street Parking Deck",
+     "street": "410 S Mint St",
+     "city": "Charlotte",
+     "start": "6:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.22673,
+     "lon": -80.84922,
+     "url": "https://foodtruckscharlotte.org/member/bighomiecooks"
+    },
     {
      "truck": "Detour Coffeebar",
      "cuisine": "Coffee, Breakfast, Smoothies",
@@ -1147,18 +1034,6 @@
      "url": "https://foodtruckscharlotte.org/member/DonutNVNortheastCLT"
     },
     {
-     "truck": "Queen City Cheesesteaks",
-     "cuisine": "Cheesesteaks, Wings, American",
-     "spot": "Cross Connections Christmas Celebration",
-     "street": "1105 Pryor St",
-     "city": "Charlotte",
-     "start": "2:00 PM",
-     "end": "4:00 PM",
-     "lat": 35.24004,
-     "lon": -80.87528,
-     "url": "https://foodtruckscharlotte.org/member/queencitycheesesteak"
-    },
-    {
      "truck": "TACO GREEN-GO!",
      "cuisine": "Mexican, Caribbean, Southern",
      "spot": "L - franks beer shop",
@@ -1426,6 +1301,119 @@
      "lat": 35.25867,
      "lon": -81.07683,
      "url": "https://foodtruckscharlotte.org/member/BunnsHotDogs"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "stops": [
+    {
+     "truck": "XARAXPRESS",
+     "cuisine": "Middle Eastern, American, Mexican",
+     "spot": "3rd Phaze Body Oils",
+     "street": "3300 N Graham St",
+     "city": "Charlotte",
+     "start": "10:00 AM",
+     "end": "6:30 PM",
+     "lat": 35.26179,
+     "lon": -80.81863,
+     "url": "https://foodtruckscharlotte.org/member/xaraxpressclt"
+    },
+    {
+     "truck": "Joejohn’s Burgers & Soul",
+     "cuisine": "Armenian, Soul Food, Southern",
+     "spot": "Cascade",
+     "street": "2320 Cascade Pointe Boulevard",
+     "city": "Charlotte",
+     "start": "11:00 AM",
+     "end": "2:00 PM",
+     "lat": 35.19844,
+     "lon": -80.91567,
+     "url": "https://foodtruckscharlotte.org/member/JoeJohnsBurgers"
+    },
+    {
+     "truck": "Durty Thumbs",
+     "cuisine": "Caribbean, American, Vegetarian",
+     "spot": "Innovation Park",
+     "street": "8505 IBM Dr",
+     "city": "Charlotte",
+     "start": "11:30 AM",
+     "end": "1:30 PM",
+     "lat": 35.30863,
+     "lon": -80.76825,
+     "url": "https://foodtruckscharlotte.org/member/durtythumbs"
+    },
+    {
+     "truck": "ITOT",
+     "cuisine": "Tacos, Mexican, Latin American",
+     "spot": "Carolina Holiday Light Spectacular",
+     "street": "Ballantyne's Backyard",
+     "city": "11611 N Community House Rd, Charlotte",
+     "start": "4:30 PM",
+     "end": "10:00 PM",
+     "lat": 35.06049,
+     "lon": -80.84096,
+     "url": "https://foodtruckscharlotte.org/member/ITOFTACOS"
+    },
+    {
+     "truck": "Deejai Food Truck",
+     "cuisine": "Thai, Asian Fusion",
+     "spot": "The Encore SouthPark",
+     "street": "6205 Carnegie Blvd",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "8:00 PM",
+     "lat": 35.15689,
+     "lon": -80.83513,
+     "url": "https://foodtruckscharlotte.org/member/Deejai"
+    },
+    {
+     "truck": "Nacho Business Food Truck",
+     "cuisine": "Mediterranean, Asian Fusion, Mexican",
+     "spot": "Daniel Stowe Botanical Garden",
+     "street": "6500 S New Hope Rd",
+     "city": "Belmont",
+     "start": "5:00 PM",
+     "end": "9:00 PM",
+     "lat": 35.17037,
+     "lon": -81.05267,
+     "url": "https://foodtruckscharlotte.org/member/NachoBusinessTruck"
+    },
+    {
+     "truck": "A Tana Empanada",
+     "cuisine": "Latin American, South American",
+     "spot": "Birdsong Brewery",
+     "street": "1016 N Davidson St",
+     "city": "Charlotte",
+     "start": "5:00 PM",
+     "end": "9:00 PM",
+     "lat": 35.23086,
+     "lon": -80.82658,
+     "url": "https://foodtruckscharlotte.org/member/atanafoodtruck"
+    },
+    {
+     "truck": "Bunn's Hot Dogs",
+     "cuisine": "Hot Dogs",
+     "spot": "Mcadenville lights",
+     "street": "115 Main St",
+     "city": "McAdenville",
+     "start": "5:30 PM",
+     "end": "8:00 PM",
+     "lat": 35.25867,
+     "lon": -81.07683,
+     "url": "https://foodtruckscharlotte.org/member/BunnsHotDogs"
+    },
+    {
+     "truck": "A Little Taste of Chicago",
+     "cuisine": "American, Comfort Food",
+     "spot": "Carolina Holiday Light Spectacular",
+     "street": "11611 N Community House Rd",
+     "city": "Charlotte",
+     "start": "5:30 PM",
+     "end": "10:00 PM",
+     "lat": 35.06028,
+     "lon": -80.83908,
+     "url": "https://foodtruckscharlotte.org/member/alittletasteofchi"
     }
    ]
   }

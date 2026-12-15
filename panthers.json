@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "https://www.cabletv.com/nfl/carolina-panthers/schedule",
  "schedule": "https://www.panthers.com/schedule/",
  "games": [
@@ -86,11 +86,11 @@
   },
   {
    "week": 16,
-   "date": "",
-   "time": "TBD",
+   "date": "2026-12-27",
+   "time": "1:00 PM",
    "opp": "Pittsburgh Steelers",
    "home": false,
-   "tv": "TBD",
+   "tv": "FOX",
    "result": ""
   },
   {
