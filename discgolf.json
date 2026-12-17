@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 50,
+   "players": 63,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 31,
+   "players": 33,
    "cap": 105,
    "regOpen": true
   },
@@ -58,8 +58,8 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 206,
-   "cap": 228,
+   "players": 211,
+   "cap": null,
    "regOpen": true
   },
   {
@@ -73,7 +73,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 7,
+   "players": 8,
    "cap": null,
    "regOpen": true
   },
@@ -88,7 +88,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 5,
+   "players": 7,
    "cap": null,
    "regOpen": true
   },
