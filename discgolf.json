@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 76,
+   "players": 96,
    "cap": null,
    "regOpen": true
   },
@@ -28,7 +28,7 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 68,
+   "players": 71,
    "cap": 108,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 214,
+   "players": 216,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 12,
+   "players": 14,
    "cap": null,
    "regOpen": true
   },
@@ -105,7 +105,7 @@
    "close": true,
    "players": null,
    "cap": null,
-   "regOpen": false
+   "regOpen": true
   },
   {
    "name": "2027 Double Down Dubs Run Kickoff (USDGC Dubs Qualifier)",
