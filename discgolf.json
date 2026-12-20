@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "The Charlotte Charity Classic",
-   "url": "https://www.discgolfscene.com/tournaments/The_Charlotte_Charity_Classic_2026",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Elon Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 96,
-   "cap": null,
-   "regOpen": true
-  },
   {
    "name": "2026 Charlotte Disc Golf Club Championship",
    "url": "https://www.discgolfscene.com/tournaments/2026_Charlotte_Disc_Golf_Club_Championship",
@@ -28,9 +13,9 @@
    "city": "Matthews",
    "state": "NC",
    "close": true,
-   "players": 71,
+   "players": 70,
    "cap": 108,
-   "regOpen": true
+   "regOpen": false
   },
   {
    "name": "The Magic Of Christmas 2026",
@@ -43,7 +28,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 33,
+   "players": 36,
    "cap": 105,
    "regOpen": true
   },
@@ -73,7 +58,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 14,
+   "players": 15,
    "cap": null,
    "regOpen": true
   },
@@ -118,9 +103,9 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": null,
-   "cap": null,
-   "regOpen": false
+   "players": 2,
+   "cap": 124,
+   "regOpen": true
   },
   {
    "name": "The Horse Course USDGC Doubles Qualifier",
@@ -133,9 +118,9 @@
    "city": "Indian Trail",
    "state": "NC",
    "close": false,
-   "players": null,
-   "cap": null,
-   "regOpen": false
+   "players": 2,
+   "cap": 124,
+   "regOpen": true
   },
   {
    "name": "5th Annual Bradford Sundown Showdown (USDGC DOUBLES QUALIFIER) Driven by Innova",
