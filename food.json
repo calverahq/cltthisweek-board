@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "method": "(one entry per thread or article, never per comment):\n  Reddit or forum thread from locals ... 3 points, +2 if it was a top-voted pick or named by 3+ commenters\n  Local guide or article ............... 2 points if from the last ~2 years, 1.5 if 2-3 years old, 1 if older or undated\n  Seen only in a search snippet ........ half points\n  Sources more than 3 years old count half (threads too).\nTies go to the place with more independent sources. Places not confirmed open are held back, unless someone recommended them in the last 12 months.",
  "categories": [
   {
@@ -7,6 +7,69 @@
    "name": "Date night",
    "blurb": "Special-occasion and romantic spots locals keep recommending.",
    "places": [
+    {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "Steakhouse in a converted 1950s church. For New Year's Eve it seats a multi-course dinner at the bar while the main room serves the regular menu plus chef specials, so you can go all-in or keep it simple.",
+     "score": 16,
+     "threads": 0,
+     "guides": 8,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 1
+    },
     {
      "name": "Customshop",
      "area": "Elizabeth",
@@ -59,63 +122,6 @@
        "type": "article",
        "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
        "date": "2026-11-09",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
-       "date": "2026-12-08",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 1
-    },
-    {
-     "name": "Supperland",
-     "area": "Plaza Midwood",
-     "address": "1212 The Plaza, Charlotte, NC 28205",
-     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
-     "price": "$$$$",
-     "cuisine": "Southern steakhouse",
-     "why": "Steakhouse in a converted 1950s church with a deep wine list. This season it runs a four-course holiday tasting built around dishes from around the world, each paired with a cocktail; dressing up is encouraged.",
-     "score": 14,
-     "threads": 0,
-     "guides": 7,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/perfect-for/date-night",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
-       "date": "2026-11-16",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
-       "date": "2026-12-03",
        "label": "Unpretentious Palate"
       },
       {
@@ -410,6 +416,90 @@
      "rank": 8
     },
     {
+     "name": "Emmy Lou's",
+     "area": "Dilworth (Park Rd)",
+     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
+     "website": "https://emmylouswinebar.com/",
+     "price": "$$",
+     "cuisine": "Wine bar, small plates",
+     "why": "Relaxed Park Road wine bar with a chef-driven small-plates menu that just turned one. Chef de cuisine Adriana Cavazos, who came from the pastry side at Customshop, was named a chef to watch this year, and the staff will steer you through the bottle list.",
+     "score": 8,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
+       "date": "2026-11-16",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://qclife.wbtv.com/2026/12/17/chef-dre-shares-holiday-treat-celebrates-emmy-lous-anniversary/",
+       "date": "2026-12-17",
+       "label": "WBTV"
+      }
+     ],
+     "rank": 9
+    },
+    {
+     "name": "McNinch House Restaurant",
+     "area": "Uptown (Fourth Ward)",
+     "address": "511 N Church St, Charlotte, NC 28202",
+     "website": "https://mcninchhouserestaurant.com",
+     "price": "$$$$",
+     "cuisine": "French-American tasting menu",
+     "why": "Formal dinner inside a restored Victorian house in Fourth Ward, which makes it a classic pick for an anniversary or proposal. It runs two New Year's Eve seatings of a three-course menu.",
+     "score": 7,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=151361",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=152859",
+       "date": "undated (>=2024; lists Hestia Rooftop)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=133416",
+       "date": "undated (c.2019-2020)",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottesgotalot.com/articles/things-to-do/charlotte-for-couples",
+       "date": "2026-10",
+       "label": "Charlotte's Got A Lot"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 10
+    },
+    {
      "name": "Beef 'N Bottle Steakhouse",
      "area": "LoSo (South Blvd)",
      "address": "4538 South Blvd, Charlotte, NC 28209",
@@ -446,7 +536,46 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 9
+     "rank": 11
+    },
+    {
+     "name": "Spaghett",
+     "area": "Uptown (Fourth Ward)",
+     "address": "224 W 10th St, Charlotte, NC 28202",
+     "website": "http://restaurantspaghett.com/",
+     "price": "$$",
+     "cuisine": "Italian, handmade pasta",
+     "why": "Small Fourth Ward pasta spot from the Counter- team, with a Michelin Bib Gourmand. Over New Year's it serves a five-course winter menu that costs far less than most of the city's holiday tastings.",
+     "score": 7.0,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/10/22/north-carolina-michelin-stars-bib-gourmand-restaurants",
+       "date": "2026-10-22",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 12
     },
     {
      "name": "Sea Level NC",
@@ -485,7 +614,7 @@
        "label": "stacker.com"
       }
      ],
-     "rank": 10
+     "rank": 13
     },
     {
      "name": "Yunta Nikkei",
@@ -518,40 +647,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 11
-    },
-    {
-     "name": "Emmy Lou's",
-     "area": "Dilworth (Park Rd)",
-     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
-     "website": "https://emmylouswinebar.com/",
-     "price": "$$",
-     "cuisine": "Wine bar, small plates",
-     "why": "Relaxed neighborhood wine bar for a low-key date, with snacky plates like wagyu tartare and baked feta. It opens daytime on Christmas Eve with a special menu.",
-     "score": 6,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/uppy-sommeliers-pick-your-thanksgiving-wines-and-sake/",
-       "date": "2026-11-16",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
-       "date": "2026-12-08",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 12
+     "rank": 14
     },
     {
      "name": "L'Ostrica",
@@ -584,7 +680,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Mariposa",
@@ -621,78 +717,6 @@
        "url": "https://www.scoopcharlotte.com/2026/11/17/6-ways-to-indulge-in-the-holiday-magic-of-uptown/",
        "date": "2026-11-17",
        "label": "Scoop Charlotte"
-      }
-     ],
-     "rank": 14
-    },
-    {
-     "name": "McNinch House Restaurant",
-     "area": "Uptown (Fourth Ward)",
-     "address": "511 N Church St, Charlotte, NC 28202",
-     "website": "https://mcninchhouserestaurant.com",
-     "price": "$$$$",
-     "cuisine": "French-American tasting menu",
-     "why": "Multicourse tasting menu with wine pairings in a restored Victorian house; the city's go-to proposal and anniversary spot.",
-     "score": 5,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=151361",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=152859",
-       "date": "undated (>=2024; lists Hestia Rooftop)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=133416",
-       "date": "undated (c.2019-2020)",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/articles/things-to-do/charlotte-for-couples",
-       "date": "2026-10",
-       "label": "Charlotte's Got A Lot"
-      }
-     ],
-     "rank": 15
-    },
-    {
-     "name": "Spaghett",
-     "area": "Uptown (Fourth Ward)",
-     "address": "224 W 10th St, Charlotte, NC 28202",
-     "website": "http://restaurantspaghett.com/",
-     "price": "$$",
-     "cuisine": "Italian, handmade pasta",
-     "why": "Sam Hart's (Counter-) pasta and cocktail house in a historic Fourth Ward home; newly added to Michelin's recommended list this fall, and pastas stay relatively affordable.",
-     "score": 5.0,
-     "threads": 0,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2026/10/22/north-carolina-michelin-stars-bib-gourmand-restaurants",
-       "date": "2026-10-22",
-       "label": "Axios Charlotte"
       }
      ],
      "rank": 16
@@ -785,6 +809,33 @@
      "rank": 19
     },
     {
+     "name": "Zamindar's Clubhouse",
+     "area": "South End",
+     "address": "155 New Bern St, Charlotte, NC 28203",
+     "website": "https://zamindarsclubhouse.com/",
+     "price": "$$$",
+     "cuisine": "Upscale Indian, cocktail lounge",
+     "why": "Modern, fine-dining take on Indian food with a cocktail lounge attached. It opened in early 2026 and quickly became one of the hardest South End tables to book; Axios put it on its list of the year's best new restaurants.",
+     "score": 3.0,
+     "threads": 0,
+     "guides": 2,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 20
+    },
+    {
      "name": "Aqua e Vino",
      "area": "Providence Rd (Myers Park area)",
      "address": "4219 Providence Rd, Charlotte, NC 28211",
@@ -809,7 +860,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 20
+     "rank": 21
     },
     {
      "name": "Angeline's",
@@ -830,7 +881,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Deepwell",
@@ -851,7 +902,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Dressler's",
@@ -872,7 +923,28 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 23
+     "rank": 24
+    },
+    {
+     "name": "Ever Andalo",
+     "area": "NoDa",
+     "address": "3116 N Davidson St, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ever+Andalo+3116+N+Davidson+St+Charlotte",
+     "price": "$$$",
+     "cuisine": "Italian (Northern Italian, house pasta)",
+     "why": "Intimate NoDa Italian restaurant with handmade pasta and a strong wine list, recognized by the Michelin Guide. On New Year's Eve it serves a five-course dinner with optional wine pairings.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 25
     },
     {
      "name": "Guard & Grace",
@@ -893,7 +965,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Steak 48",
@@ -914,7 +986,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 25
+     "rank": 27
     },
     {
      "name": "The Asbury",
@@ -935,28 +1007,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 26
-    },
-    {
-     "name": "Zamindar's Clubhouse",
-     "area": "South End",
-     "address": "155 New Bern St, Charlotte, NC 28203",
-     "website": "https://zamindarsclubhouse.com/",
-     "price": "$$$",
-     "cuisine": "Upscale Indian, cocktail lounge",
-     "why": "Dressed-up South End Indian dining room styled after old-world estate clubs, from a chef whose New York restaurant holds a Bib Gourmand; go for the chaat and seafood curries and pair them with spice-forward cocktails. Dinner only, closed Mondays.",
-     "score": 2,
-     "threads": 0,
-     "guides": 1,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      }
-     ],
-     "rank": 27
+     "rank": 28
     }
    ]
   },
@@ -1760,6 +1811,96 @@
    "blurb": "Weekend brunch spots people actually wait in line for.",
    "places": [
     {
+     "name": "El Puro Cuban Restaurant",
+     "area": "Madison Park",
+     "address": "5033 South Blvd, Charlotte, NC 28217",
+     "website": "https://www.google.com/maps/search/?api=1&query=El+Puro+Cuban+Restaurant+Madison+Park+NC",
+     "price": "$$",
+     "cuisine": "Cuban",
+     "why": "Lively Cuban spot on South Boulevard that does a popular weekend brunch. On New Year's Eve it turns into a dinner-and-dance night with Cuban music and dancers, with a small cover and an a la carte menu.",
+     "score": 9,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2023/04/14/brunch-charlotte-nc-132274",
+       "date": "2026-03",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
+       "date": "2026-09",
+       "label": "Charlotte's Got A Lot"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=154762",
+       "date": "unknown",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://www.tastingtable.com/2084760/charlotte-brunch-restaurants-local-favorites",
+       "date": "2026-02",
+       "label": "Tasting Table"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "name": "Church and Union",
+     "area": "Uptown",
+     "address": "127 N Tryon St #8, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Southern American",
+     "why": "Big, stylish Uptown dining room known for its weekend brunch. For New Year's Eve it does a three-course dinner with champagne, plus a late-night open bar and buffet add-on.",
+     "score": 8,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
+       "date": "2026-09",
+       "label": "Charlotte's Got A Lot"
+      },
+      {
+       "type": "article",
+       "url": "https://www.charlottemagazine.com/?p=154762",
+       "date": "unknown",
+       "label": "Charlotte Magazine"
+      },
+      {
+       "type": "article",
+       "url": "https://timeout.com/charlotte/restaurants/best-brunch-in-charlotte",
+       "date": "2023-05",
+       "label": "Time Out"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 2
+    },
+    {
      "name": "Haberdish",
      "area": "NoDa",
      "address": "3106 N Davidson St, Charlotte, NC 28205",
@@ -1802,7 +1943,7 @@
        "label": "Time Out"
       }
      ],
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Café Monte",
@@ -1841,7 +1982,7 @@
        "label": "Tasting Table"
       }
      ],
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Eddie's Place",
@@ -1880,46 +2021,7 @@
        "label": "Tasting Table"
       }
      ],
-     "rank": 3
-    },
-    {
-     "name": "El Puro Cuban Restaurant",
-     "area": "Madison Park",
-     "address": "5033 South Blvd, Charlotte, NC 28217",
-     "website": "https://www.google.com/maps/search/?api=1&query=El+Puro+Cuban+Restaurant+Madison+Park+NC",
-     "price": "$$",
-     "cuisine": "Cuban",
-     "why": "Lively retro-Havana room with tres leches pancakes, empanadas and Cuban coffee, sometimes with live music.",
-     "score": 7,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2023/04/14/brunch-charlotte-nc-132274",
-       "date": "2026-03",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
-       "date": "2026-09",
-       "label": "Charlotte's Got A Lot"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=154762",
-       "date": "unknown",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://www.tastingtable.com/2084760/charlotte-brunch-restaurants-local-favorites",
-       "date": "2026-02",
-       "label": "Tasting Table"
-      }
-     ],
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Supperland",
@@ -1956,45 +2058,6 @@
        "url": "https://www.tastingtable.com/2084760/charlotte-brunch-restaurants-local-favorites",
        "date": "2026-02",
        "label": "Tasting Table"
-      }
-     ],
-     "rank": 5
-    },
-    {
-     "name": "Church and Union",
-     "area": "Uptown",
-     "address": "127 N Tryon St #8, Charlotte, NC 28202",
-     "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC",
-     "price": "$$$",
-     "cuisine": "Southern American",
-     "why": "Big, handsome Uptown room for a Southern-leaning brunch or dinner. Through late December the bar becomes a holiday pop-up with decorations, seasonal cocktails and music.",
-     "score": 6,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/articles/eat-drink/charlottes-best-brunch-spots",
-       "date": "2026-09",
-       "label": "Charlotte's Got A Lot"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottemagazine.com/?p=154762",
-       "date": "unknown",
-       "label": "Charlotte Magazine"
-      },
-      {
-       "type": "article",
-       "url": "https://timeout.com/charlotte/restaurants/best-brunch-in-charlotte",
-       "date": "2023-05",
-       "label": "Time Out"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
-       "date": "2026-12-08",
-       "label": "Unpretentious Palate"
       }
      ],
      "rank": 6
@@ -2105,6 +2168,39 @@
      "rank": 9
     },
     {
+     "name": "Grey's Diner + Community Kitchen",
+     "area": "Plaza Midwood",
+     "address": "3100 The Plaza, Charlotte, NC 28205",
+     "website": "https://greysdinerclt.com/",
+     "price": "$$",
+     "cuisine": "Diner",
+     "why": "Restaurant Constance chef Sam Diminich's reboot of an old-school diner: comfort food made with local ingredients in a 1940s-style room. Axios named it one of the best new restaurants of 2026.",
+     "score": 5.0,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
+       "date": "2026-12-08",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 10
+    },
+    {
      "name": "Leroy Fox",
      "area": "South End / Cotswold",
      "address": "1616 Camden Rd Suite 150, Charlotte, NC 28203",
@@ -2135,7 +2231,7 @@
        "label": "Time Out"
       }
      ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "The Crunkleton",
@@ -2168,7 +2264,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Uptown Yolk",
@@ -2201,7 +2297,7 @@
        "label": "Charlotte Magazine"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Ruby Sunshine",
@@ -2234,7 +2330,7 @@
        "label": "Time Out"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "The Asbury",
@@ -2267,34 +2363,28 @@
        "label": "Time Out"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
-     "name": "Grey's Diner + Community Kitchen",
-     "area": "Plaza Midwood",
-     "address": "3100 The Plaza, Charlotte, NC 28205",
-     "website": "https://greysdinerclt.com/",
+     "name": "Hello, Sailor",
+     "area": "Cornelius (Lake Norman)",
+     "address": "20210 Henderson Rd, Cornelius, NC 28031",
+     "website": "https://www.google.com/maps/search/?api=1&query=Hello%2C+Sailor+Cornelius+%28Lake+Norman%29+NC",
      "price": "$$",
-     "cuisine": "Diner",
-     "why": "Sam Diminich's neighborhood diner, one of the city's favorite openings of 2026. For December it has taken on a Grinch theme, with holiday dishes, cocktails and zero-proof drinks; expect a waitlist.",
-     "score": 4,
+     "cuisine": "Seafood, tiki",
+     "why": "Retro lakeside seafood and tiki spot on Lake Norman. It runs a New Year's Day brunch buffet with Southern and Caribbean-leaning dishes and a cheaper kids' price, a good way to start the year with a view.",
+     "score": 2,
      "threads": 0,
-     "guides": 2,
+     "guides": 1,
      "sources": [
       {
        "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
-       "date": "2026-12-08",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 15
+     "rank": 16
     },
     {
      "name": "Mariposa",
@@ -2315,7 +2405,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 16
+     "rank": 17
     }
    ]
   },
@@ -2415,6 +2505,45 @@
      "rank": 2
     },
     {
+     "name": "Fahrenheit",
+     "area": "Uptown",
+     "address": "222 S Caldwell St, 21st Floor, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=Fahrenheit+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Upscale American",
+     "why": "Rooftop restaurant 21 floors up with some of the best skyline views in town. This New Year's Eve it pairs a black-tie, spy-themed dinner with a separate rooftop party at midnight.",
+     "score": 8,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2023/05/11/best-rooftop-bars-in-charlotte-122690",
+       "date": "2026-04",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://qcitymetro.com/2025/07/10/charlotte-rooftop-bars",
+       "date": "2025-07",
+       "label": "QCity Metro"
+      },
+      {
+       "type": "article",
+       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
+       "date": "2026-04",
+       "label": "offtheeatenpathblog.com"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 3
+    },
+    {
      "name": "Charlotte Beer Garden",
      "area": "South End",
      "address": "1300 S Tryon St, Charlotte, NC 28203",
@@ -2445,40 +2574,40 @@
        "label": "QCity Metro"
       }
      ],
-     "rank": 3
+     "rank": 4
     },
     {
-     "name": "Fahrenheit",
-     "area": "Uptown",
-     "address": "222 S Caldwell St, 21st Floor, Charlotte, NC 28202",
-     "website": "https://www.google.com/maps/search/?api=1&query=Fahrenheit+Uptown+NC",
-     "price": "$$$",
-     "cuisine": "Upscale American",
-     "why": "21st-floor wraparound terrace with fireplaces and panoramic skyline views; a special-occasion pick.",
+     "name": "Suffolk Punch",
+     "area": "South End / SouthPark",
+     "address": "4400 Sharon Rd, Charlotte, NC 28211",
+     "website": "https://www.google.com/maps/search/?api=1&query=Suffolk+Punch+South+End+%2F+SouthPark+NC",
+     "price": "$$",
+     "cuisine": "Brewpub, cafe",
+     "why": "Brewery and cafe with roomy indoor-outdoor seating. The South End location throws its annual New Year's Eve party with an open bar and a midnight toast, now in its eighth year.",
      "score": 6,
      "threads": 0,
      "guides": 3,
      "sources": [
       {
        "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2023/05/11/best-rooftop-bars-in-charlotte-122690",
-       "date": "2026-04",
+       "url": "https://www.axios.com/local/charlotte/2023/03/09/best-patios-in-charlotte-nc",
+       "date": "2026-03",
        "label": "Axios Charlotte"
       },
       {
        "type": "article",
-       "url": "https://qcitymetro.com/2025/07/10/charlotte-rooftop-bars",
-       "date": "2025-07",
-       "label": "QCity Metro"
+       "url": "https://www.charlottesgotalot.com/blog/things-to-do/charlottes-best-porches-patios-and-decks",
+       "date": "2026-03",
+       "label": "Charlotte's Got A Lot"
       },
       {
        "type": "article",
-       "url": "https://www.offtheeatenpathblog.com/charlottes-best-patios/",
-       "date": "2026-04",
-       "label": "offtheeatenpathblog.com"
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
       }
      ],
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "The Goodyear House",
@@ -2511,7 +2640,7 @@
        "label": "offtheeatenpathblog.com"
       }
      ],
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "The Olde Mecklenburg Brewery",
@@ -2544,7 +2673,7 @@
        "label": "offtheeatenpathblog.com"
       }
      ],
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "The Waterman Fish Bar",
@@ -2577,7 +2706,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Chapter 6",
@@ -2604,7 +2733,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "Ru Ru's Tacos & Tequila",
@@ -2631,7 +2760,7 @@
        "label": "offtheeatenpathblog.com"
       }
      ],
-     "rank": 9
+     "rank": 10
     },
     {
      "name": "State of Confusion",
@@ -2656,33 +2785,6 @@
        "url": "https://www.axios.com/local/charlotte/2023/05/11/best-rooftop-bars-in-charlotte-122690",
        "date": "2026-04",
        "label": "Axios Charlotte"
-      }
-     ],
-     "rank": 10
-    },
-    {
-     "name": "Suffolk Punch",
-     "area": "South End / SouthPark",
-     "address": "4400 Sharon Rd, Charlotte, NC 28211",
-     "website": "https://www.google.com/maps/search/?api=1&query=Suffolk+Punch+South+End+%2F+SouthPark+NC",
-     "price": "$$",
-     "cuisine": "Brewpub, cafe",
-     "why": "Brewery-cafe with big patios at both locations; the SouthPark one sits next to the mall playground.",
-     "score": 4,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2023/03/09/best-patios-in-charlotte-nc",
-       "date": "2026-03",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.charlottesgotalot.com/blog/things-to-do/charlottes-best-porches-patios-and-decks",
-       "date": "2026-03",
-       "label": "Charlotte's Got A Lot"
       }
      ],
      "rank": 11
@@ -3179,73 +3281,16 @@
    "blurb": "Barbecue, fried chicken, meat-and-threes and soul food.",
    "places": [
     {
-     "name": "Midwood Smokehouse",
-     "area": "Plaza Midwood (plus Park Rd, Ballantyne, other locations)",
-     "address": "1401 Central Ave, Charlotte, NC 28205",
-     "website": "https://midwoodsmokehouse.com/",
-     "price": "$$",
-     "cuisine": "Barbecue, Tex-Mex leaning",
-     "why": "The sit-down barbecue spot locals send visitors to, known for brisket, ribs, queso and brisket tacos. It is also an easy way to cover a holiday potluck: order meats and sides by the tray from any location.",
-     "score": 13.0,
-     "threads": 1,
-     "guides": 6,
-     "sources": [
-      {
-       "type": "reddit",
-       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
-       "date": "2025-06",
-       "label": "r/Charlotte thread"
-      },
-      {
-       "type": "article",
-       "url": "https://cardinalpine.com/community/bbq-charlotte-reddit/",
-       "date": "2024-09",
-       "label": "cardinalpine.com"
-      },
-      {
-       "type": "article",
-       "url": "https://barbecuebros.co/category/best-of-charlotte-barbecue/",
-       "date": "2024-11",
-       "label": "barbecuebros.co"
-      },
-      {
-       "type": "article",
-       "url": "https://timeout.com/charlotte/restaurants/best-bbq-in-charlotte",
-       "date": "2023-05",
-       "label": "Time Out"
-      },
-      {
-       "type": "article",
-       "url": "https://www.aol.com/articles/north-carolinas-5-best-affordable-120000318.html",
-       "date": "n.d. (undated page, read 2026-10)",
-       "label": "aol.com"
-      },
-      {
-       "type": "article",
-       "url": "https://barbecuebros.co/rankings/charlotte-rankings/",
-       "date": "2023-11",
-       "label": "barbecuebros.co"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
-       "date": "2026-12-03",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 1
-    },
-    {
      "name": "Sweet Lew's BBQ",
      "area": "Belmont (Charlotte)",
      "address": "923 Belmont Ave, Charlotte, NC 28205",
      "website": "https://www.sweetlewsbbq.com/",
      "price": "$$",
      "cuisine": "Carolina barbecue",
-     "why": "Small counter-service joint known for hickory-smoked chopped pork, brisket and ribs. Through early January it sells brunch casseroles and party-size barbecue packages if you order two days ahead.",
-     "score": 12.5,
+     "why": "Belmont barbecue joint in an old gas station, known for whole-hog pork and classic sides. On New Year's Day it sells whole-hog plates for a local charity and takes pig-pickin' orders with two days' notice.",
+     "score": 14.5,
      "threads": 0,
-     "guides": 9,
+     "guides": 10,
      "sources": [
       {
        "type": "article",
@@ -3300,6 +3345,69 @@
        "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
        "date": "2026-12-08",
        "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "name": "Midwood Smokehouse",
+     "area": "Plaza Midwood (plus Park Rd, Ballantyne, other locations)",
+     "address": "1401 Central Ave, Charlotte, NC 28205",
+     "website": "https://midwoodsmokehouse.com/",
+     "price": "$$",
+     "cuisine": "Barbecue, Tex-Mex leaning",
+     "why": "The sit-down barbecue spot locals send visitors to, known for brisket, ribs, queso and brisket tacos. It is also an easy way to cover a holiday potluck: order meats and sides by the tray from any location.",
+     "score": 13.0,
+     "threads": 1,
+     "guides": 6,
+     "sources": [
+      {
+       "type": "reddit",
+       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
+       "date": "2025-06",
+       "label": "r/Charlotte thread"
+      },
+      {
+       "type": "article",
+       "url": "https://cardinalpine.com/community/bbq-charlotte-reddit/",
+       "date": "2024-09",
+       "label": "cardinalpine.com"
+      },
+      {
+       "type": "article",
+       "url": "https://barbecuebros.co/category/best-of-charlotte-barbecue/",
+       "date": "2024-11",
+       "label": "barbecuebros.co"
+      },
+      {
+       "type": "article",
+       "url": "https://timeout.com/charlotte/restaurants/best-bbq-in-charlotte",
+       "date": "2023-05",
+       "label": "Time Out"
+      },
+      {
+       "type": "article",
+       "url": "https://www.aol.com/articles/north-carolinas-5-best-affordable-120000318.html",
+       "date": "n.d. (undated page, read 2026-10)",
+       "label": "aol.com"
+      },
+      {
+       "type": "article",
+       "url": "https://barbecuebros.co/rankings/charlotte-rankings/",
+       "date": "2023-11",
+       "label": "barbecuebros.co"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 2
@@ -3311,10 +3419,10 @@
      "website": "http://haberdish.com/",
      "price": "$$",
      "cuisine": "Southern comfort",
-     "why": "Southern kitchen that remained Michelin-recommended in the 2026 guide.",
-     "score": 7,
+     "why": "NoDa's go-to for fried chicken and Southern sides in a mill-town setting. It keeps its regular menu on New Year's Eve and adds holiday small plates, entrees, desserts and cocktails.",
+     "score": 9,
      "threads": 0,
-     "guides": 5,
+     "guides": 6,
      "sources": [
       {
        "type": "article",
@@ -3345,6 +3453,12 @@
        "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
        "date": "2026-10-22",
        "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "label": "Unpretentious Palate"
       }
      ],
      "rank": 3
@@ -3510,6 +3624,51 @@
      "rank": 1
     },
     {
+     "name": "The Story of Mi Cariño",
+     "area": "South End",
+     "address": "1440 S Tryon St Ste 100, Charlotte, NC 28203",
+     "website": "https://www.google.com/maps/search/?api=1&query=The%20Story%20of%20Mi%20Cari%C3%B1o%20Charlotte",
+     "price": "$$",
+     "cuisine": "Mexican and Latin American gastro cantina, mezcaleria",
+     "why": "Modern Mexican cantina and mezcal bar in South End. It picked up a Michelin Bib Gourmand this fall, its chef won the young chef award, and Axios put it on its best new restaurants of 2026 list.",
+     "score": 8.0,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/10/22/north-carolina-michelin-stars-bib-gourmand-restaurants",
+       "date": "2026-10-22",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 2
+    },
+    {
      "name": "Azul Tacos and Beer",
      "area": "Thrift Rd / Wesley Heights area",
      "address": "2122 Thrift Rd, Charlotte, NC 28208",
@@ -3538,45 +3697,6 @@
        "url": "https://www.axios.com/local/charlotte/2023/05/04/best-mexican-restaurants-in-charlotte-nc",
        "date": "2024-05",
        "label": "Axios Charlotte"
-      }
-     ],
-     "rank": 2
-    },
-    {
-     "name": "The Story of Mi Cariño",
-     "area": "South End",
-     "address": "1440 S Tryon St Ste 100, Charlotte, NC 28203",
-     "website": "https://www.google.com/maps/search/?api=1&query=The%20Story%20of%20Mi%20Cari%C3%B1o%20Charlotte",
-     "price": "$$",
-     "cuisine": "Mexican and Latin American gastro cantina, mezcaleria",
-     "why": "South End cantina and mezcal bar from the Vinyl team that opened in January 2026 and earned a Bib Gourmand on its first try; the crispy fish tacos and rajas con crema are standout orders.",
-     "score": 7.0,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2026/10/22/north-carolina-michelin-stars-bib-gourmand-restaurants",
-       "date": "2026-10-22",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
       }
      ],
      "rank": 3
@@ -5005,6 +5125,27 @@
       }
      ],
      "rank": 18
+    },
+    {
+     "name": "12 Masala",
+     "area": "East Charlotte (W.T. Harris Blvd)",
+     "address": "8829 E W.T. Harris Blvd #107, Charlotte, NC 28227",
+     "website": "https://www.google.com/maps/search/?api=1&query=12+Masala+8829+E+WT+Harris+Blvd+Charlotte",
+     "price": "$$",
+     "cuisine": "Nepali, Indian",
+     "why": "Casual 45-seat Nepali kitchen in the old east Charlotte Curry Gate space, run by some of Curry Gate's original founders. Go for homestyle momos, thukpa noodle soup and chow mein. Axios named it one of the best new restaurants of 2026.",
+     "score": 1.0,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 19
     }
    ]
   },

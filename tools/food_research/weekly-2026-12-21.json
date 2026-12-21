@@ -1,0 +1,339 @@
+{
+ "categories": [
+  {
+   "id": "date-night",
+   "places": [
+    {
+     "name": "Supperland",
+     "area": "Plaza Midwood",
+     "address": "1212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Supperland+1212+The+Plaza+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Southern steakhouse",
+     "why": "Steakhouse in a converted 1950s church. For New Year's Eve it seats a multi-course dinner at the bar while the main room serves the regular menu plus chef specials, so you can go all-in or keep it simple.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve menu)"
+    },
+    {
+     "name": "Spaghett",
+     "area": "Uptown (Fourth Ward)",
+     "address": "224 W 10th St, Charlotte, NC 28202",
+     "website": "http://restaurantspaghett.com/",
+     "price": "$$",
+     "cuisine": "Italian, handmade pasta",
+     "why": "Small Fourth Ward pasta spot from the Counter- team, with a Michelin Bib Gourmand. Over New Year's it serves a five-course winter menu that costs far less than most of the city's holiday tastings.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve winter menu)"
+    },
+    {
+     "name": "McNinch House Restaurant",
+     "area": "Uptown (Fourth Ward)",
+     "address": "511 N Church St, Charlotte, NC 28202",
+     "website": "https://mcninchhouserestaurant.com",
+     "price": "$$$$",
+     "cuisine": "French-American tasting menu",
+     "why": "Formal dinner inside a restored Victorian house in Fourth Ward, which makes it a classic pick for an anniversary or proposal. It runs two New Year's Eve seatings of a three-course menu.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve seatings)"
+    },
+    {
+     "name": "Emmy Lou's",
+     "area": "Dilworth (Park Rd)",
+     "address": "2400 Park Rd Ste H, Charlotte, NC 28203",
+     "website": "https://emmylouswinebar.com/",
+     "price": "$$",
+     "cuisine": "Wine bar, small plates",
+     "why": "Relaxed Park Road wine bar with a chef-driven small-plates menu that just turned one. Chef de cuisine Adriana Cavazos, who came from the pastry side at Customshop, was named a chef to watch this year, and the staff will steer you through the bottle list.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://qclife.wbtv.com/2026/12/17/chef-dre-shares-holiday-treat-celebrates-emmy-lous-anniversary/",
+       "date": "2026-12-17",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (QC Life 2026-12-17 covered its first-anniversary event on Dec. 19)"
+    },
+    {
+     "name": "Zamindar's Clubhouse",
+     "area": "South End",
+     "address": "155 New Bern St, Charlotte, NC 28203",
+     "website": "https://zamindarsclubhouse.com/",
+     "price": "$$$",
+     "cuisine": "Upscale Indian, cocktail lounge",
+     "why": "Modern, fine-dining take on Indian food with a cocktail lounge attached. It opened in early 2026 and quickly became one of the hardest South End tables to book; Axios put it on its list of the year's best new restaurants.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios 2026-12-18 best new restaurants list)"
+    },
+    {
+     "name": "Ever Andalo",
+     "area": "NoDa",
+     "address": "3116 N Davidson St, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ever+Andalo+3116+N+Davidson+St+Charlotte",
+     "price": "$$$",
+     "cuisine": "Italian (Northern Italian, house pasta)",
+     "why": "Intimate NoDa Italian restaurant with handmade pasta and a strong wine list, recognized by the Michelin Guide. On New Year's Eve it serves a five-course dinner with optional wine pairings.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve dinner; Michelin Guide listing)"
+    }
+   ]
+  },
+  {
+   "id": "brunch",
+   "places": [
+    {
+     "name": "Church and Union",
+     "area": "Uptown",
+     "address": "127 N Tryon St #8, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=Church+and+Union+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Southern American",
+     "why": "Big, stylish Uptown dining room known for its weekend brunch. For New Year's Eve it does a three-course dinner with champagne, plus a late-night open bar and buffet add-on.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve dinner)"
+    },
+    {
+     "name": "El Puro Cuban Restaurant",
+     "area": "Madison Park",
+     "address": "5033 South Blvd, Charlotte, NC 28217",
+     "website": "https://www.google.com/maps/search/?api=1&query=El+Puro+Cuban+Restaurant+Madison+Park+NC",
+     "price": "$$",
+     "cuisine": "Cuban",
+     "why": "Lively Cuban spot on South Boulevard that does a popular weekend brunch. On New Year's Eve it turns into a dinner-and-dance night with Cuban music and dancers, with a small cover and an a la carte menu.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve event)"
+    },
+    {
+     "name": "Hello, Sailor",
+     "area": "Cornelius (Lake Norman)",
+     "address": "20210 Henderson Rd, Cornelius, NC 28031",
+     "website": "https://www.google.com/maps/search/?api=1&query=Hello%2C+Sailor+Cornelius+%28Lake+Norman%29+NC",
+     "price": "$$",
+     "cuisine": "Seafood, tiki",
+     "why": "Retro lakeside seafood and tiki spot on Lake Norman. It runs a New Year's Day brunch buffet with Southern and Caribbean-leaning dishes and a cheaper kids' price, a good way to start the year with a view.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2027 New Year's Day brunch)"
+    },
+    {
+     "name": "Grey's Diner + Community Kitchen",
+     "area": "Plaza Midwood",
+     "address": "3100 The Plaza, Charlotte, NC 28205",
+     "website": "https://greysdinerclt.com/",
+     "price": "$$",
+     "cuisine": "Diner",
+     "why": "Restaurant Constance chef Sam Diminich's reboot of an old-school diner: comfort food made with local ingredients in a 1940s-style room. Axios named it one of the best new restaurants of 2026.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios 2026-12-18 best new restaurants list)"
+    }
+   ]
+  },
+  {
+   "id": "patios",
+   "places": [
+    {
+     "name": "Fahrenheit",
+     "area": "Uptown",
+     "address": "222 S Caldwell St, 21st Floor, Charlotte, NC 28202",
+     "website": "https://www.google.com/maps/search/?api=1&query=Fahrenheit+Uptown+NC",
+     "price": "$$$",
+     "cuisine": "Upscale American",
+     "why": "Rooftop restaurant 21 floors up with some of the best skyline views in town. This New Year's Eve it pairs a black-tie, spy-themed dinner with a separate rooftop party at midnight.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve dinner and rooftop party)"
+    },
+    {
+     "name": "Suffolk Punch",
+     "area": "South End / SouthPark",
+     "address": "4400 Sharon Rd, Charlotte, NC 28211",
+     "website": "https://www.google.com/maps/search/?api=1&query=Suffolk+Punch+South+End+%2F+SouthPark+NC",
+     "price": "$$",
+     "cuisine": "Brewpub, cafe",
+     "why": "Brewery and cafe with roomy indoor-outdoor seating. The South End location throws its annual New Year's Eve party with an open bar and a midnight toast, now in its eighth year.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve party)"
+    }
+   ]
+  },
+  {
+   "id": "bbq",
+   "places": [
+    {
+     "name": "Sweet Lew's BBQ",
+     "area": "Belmont (Charlotte)",
+     "address": "923 Belmont Ave, Charlotte, NC 28205",
+     "website": "https://www.sweetlewsbbq.com/",
+     "price": "$$",
+     "cuisine": "Carolina barbecue",
+     "why": "Belmont barbecue joint in an old gas station, known for whole-hog pork and classic sides. On New Year's Day it sells whole-hog plates for a local charity and takes pig-pickin' orders with two days' notice.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2027 New Year's Day whole-hog plates)"
+    },
+    {
+     "name": "Haberdish",
+     "area": "NoDa",
+     "address": "3106 N Davidson St, Charlotte, NC 28205",
+     "website": "http://haberdish.com/",
+     "price": "$$",
+     "cuisine": "Southern comfort",
+     "why": "NoDa's go-to for fried chicken and Southern sides in a mill-town setting. It keeps its regular menu on New Year's Eve and adds holiday small plates, entrees, desserts and cocktails.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
+       "date": "2026-12-15",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Unpretentious Palate 2026-12-15 lists its 2026 New Year's Eve specials)"
+    }
+   ]
+  },
+  {
+   "id": "tacos",
+   "places": [
+    {
+     "name": "The Story of Mi Cariño",
+     "area": "South End",
+     "address": "1440 S Tryon St Ste 100, Charlotte, NC 28203",
+     "website": "https://www.google.com/maps/search/?api=1&query=The%20Story%20of%20Mi%20Cari%C3%B1o%20Charlotte",
+     "price": "$$",
+     "cuisine": "Mexican and Latin American gastro cantina, mezcaleria",
+     "why": "Modern Mexican cantina and mezcal bar in South End. It picked up a Michelin Bib Gourmand this fall, its chef won the young chef award, and Axios put it on its best new restaurants of 2026 list.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios 2026-12-18 best new restaurants list)"
+    }
+   ]
+  },
+  {
+   "id": "asian",
+   "places": [
+    {
+     "name": "12 Masala",
+     "area": "East Charlotte (W.T. Harris Blvd)",
+     "address": "8829 E W.T. Harris Blvd #107, Charlotte, NC 28227",
+     "website": "https://www.google.com/maps/search/?api=1&query=12+Masala+8829+E+WT+Harris+Blvd+Charlotte",
+     "price": "$$",
+     "cuisine": "Nepali, Indian",
+     "why": "Casual 45-seat Nepali kitchen in the old east Charlotte Curry Gate space, run by some of Curry Gate's original founders. Go for homestyle momos, thukpa noodle soup and chow mein. Axios named it one of the best new restaurants of 2026.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios 2026-12-18 best new restaurants list; Axios 2026-08-28 reported it open Tue-Sun)"
+    }
+   ]
+  }
+ ],
+ "closed": []
+}
