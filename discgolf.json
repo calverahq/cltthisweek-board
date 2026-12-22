@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 39,
+   "players": 42,
    "cap": 105,
    "regOpen": true
   },
@@ -28,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 218,
+   "players": 217,
    "cap": null,
    "regOpen": true
   },
@@ -37,13 +37,13 @@
    "url": "https://www.discgolfscene.com/tournaments/Chain_Reactions_Winter_Series_2_Y6_atStumpy_Creek_2027",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "tier": "",
+   "tier": "PDGA Flex C-tier",
    "format": "Flex start",
    "course": "Stumpy Creek",
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 17,
+   "players": 22,
    "cap": null,
    "regOpen": true
   },
@@ -73,8 +73,8 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": null,
-   "cap": null,
+   "players": 2,
+   "cap": 100,
    "regOpen": true
   },
   {
@@ -88,7 +88,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 2,
+   "players": 4,
    "cap": 124,
    "regOpen": true
   },
