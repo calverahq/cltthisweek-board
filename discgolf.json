@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,8 +13,23 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 42,
+   "players": 48,
    "cap": 105,
+   "regOpen": true
+  },
+  {
+   "name": "Charlotte Roar Warmup Flex Powered by MVP Disc Sports & GMT",
+   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "tier": "PDGA C-tier",
+   "format": "",
+   "course": "Robert L. Smith Park",
+   "city": "Charlotte",
+   "state": "NC",
+   "close": true,
+   "players": 2,
+   "cap": 84,
    "regOpen": true
   },
   {
@@ -28,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 217,
+   "players": 224,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +58,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 22,
+   "players": 23,
    "cap": null,
    "regOpen": true
   },
