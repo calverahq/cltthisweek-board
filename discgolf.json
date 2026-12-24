@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,9 +13,9 @@
    "city": "Cornelius",
    "state": "NC",
    "close": false,
-   "players": 48,
+   "players": 54,
    "cap": 105,
-   "regOpen": true
+   "regOpen": false
   },
   {
    "name": "Charlotte Roar Warmup Flex Powered by MVP Disc Sports & GMT",
@@ -28,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 2,
+   "players": 5,
    "cap": 84,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 224,
+   "players": 223,
    "cap": null,
    "regOpen": true
   },
@@ -144,13 +144,28 @@
    "end": "2027-02-20",
    "tier": "",
    "format": "",
-   "course": "Eastway Park",
+   "course": "Kilborne District Park",
    "city": "Charlotte",
    "state": "NC",
    "close": true,
    "players": 15,
    "cap": null,
-   "regOpen": false
+   "regOpen": true
+  },
+  {
+   "name": "June Bug's Winter Classic",
+   "url": "https://www.discgolfscene.com/tournaments/June_Bug_Winter_Classic_2027",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "tier": "",
+   "format": "Doubles",
+   "course": "Boyd Hill",
+   "city": "Rock Hill",
+   "state": "SC",
+   "close": false,
+   "players": 2,
+   "cap": null,
+   "regOpen": true
   }
  ],
  "leagues": [
