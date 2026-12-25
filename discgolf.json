@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "The Magic Of Christmas 2026",
-   "url": "https://www.discgolfscene.com/tournaments/The_Magic_Of_Christmas_2026",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Bailey Road Park",
-   "city": "Cornelius",
-   "state": "NC",
-   "close": false,
-   "players": 54,
-   "cap": 105,
-   "regOpen": false
-  },
   {
    "name": "Charlotte Roar Warmup Flex Powered by MVP Disc Sports & GMT",
    "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
@@ -28,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 5,
+   "players": 6,
    "cap": 84,
    "regOpen": true
   },
@@ -58,7 +43,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 23,
+   "players": 29,
    "cap": null,
    "regOpen": true
   },
@@ -88,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 2,
+   "players": 3,
    "cap": 100,
    "regOpen": true
   },

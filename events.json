@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "weekOf": "2026-12-24",
   "coverage": "2026-12-24 to 2027-01-31",
   "featured": {
@@ -67,54 +67,36 @@
   ],
   "forecast": [
    {
-    "date": "2026-12-24",
-    "hi": 63,
-    "lo": 27,
-    "sky": "Showers",
-    "rain": 100,
-    "wind": "SW 10 to 13 mph",
-    "gust": 28,
-    "detail": "Showers, mainly after 3pm.  Patchy fog before 9am. Temperature falling to around 52 by 5pm. Southwest wind 10 to 13 mph, with gusts as high as 28 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible.",
-    "night": "Showers before 10pm (80%), low 27°"
-   },
-   {
     "date": "2026-12-25",
     "hi": 43,
-    "lo": 24,
+    "lo": 23,
     "sky": "Sunny",
     "wind": "W 9 to 13 mph",
     "gust": 24,
     "detail": "Sunny, with a high near 43. West wind 9 to 13 mph, with gusts as high as 24 mph.",
-    "night": "Clear, low 24°"
+    "night": "Clear, low 23°"
    },
    {
     "date": "2026-12-26",
-    "hi": 50,
-    "lo": 27,
-    "sky": "Mostly sunny",
-    "wind": "SSW 5 mph",
-    "detail": "Mostly sunny, with a high near 50. Calm wind becoming south southwest around 5 mph in the afternoon.",
-    "night": "Mostly cloudy, low 27°"
+    "hi": 49,
+    "lo": 31,
+    "sky": "Increasing clouds",
+    "wind": "S 5 mph",
+    "detail": "Increasing clouds, with a high near 49. Calm wind becoming south around 5 mph in the afternoon.",
+    "night": "Increasing clouds, low 31°"
    },
    {
     "date": "2026-12-27",
     "hi": 48,
-    "lo": 31,
-    "sky": "Rain likely",
-    "rain": 70,
-    "detail": "Rain likely, mainly after 3pm.  Mostly cloudy, with a high near 48. Chance of precipitation is 70%.",
-    "night": "30% chance of rain before 7pm, low 31°"
+    "lo": 30,
+    "sky": "Rain",
+    "rain": 80,
+    "wind": "W 5 to 7 mph",
+    "detail": "Rain, mainly after 11am.  High near 48. Calm wind becoming west 5 to 7 mph in the afternoon.  Chance of precipitation is 80%.",
+    "night": "Rain before 7pm (30%), then mostly clear, low 30°"
    },
    {
     "date": "2026-12-28",
-    "hi": 53,
-    "lo": 28,
-    "sky": "Sunny",
-    "detail": "Sunny, with a high near 53.",
-    "night": "Mostly clear, low 28°"
-   },
-   {
-    "date": "2026-12-29",
     "hi": 52,
     "lo": 26,
     "sky": "Sunny",
@@ -122,10 +104,26 @@
     "night": "Mostly clear, low 26°"
    },
    {
+    "date": "2026-12-29",
+    "hi": 50,
+    "lo": 26,
+    "sky": "Mostly sunny",
+    "detail": "Mostly sunny, with a high near 50.",
+    "night": "Mostly clear, low 26°"
+   },
+   {
     "date": "2026-12-30",
-    "hi": 49,
+    "hi": 50,
+    "lo": 26,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 49."
+    "detail": "Sunny, with a high near 50.",
+    "night": "Partly cloudy, low 26°"
+   },
+   {
+    "date": "2026-12-31",
+    "hi": 50,
+    "sky": "Mostly sunny",
+    "detail": "Mostly sunny, with a high near 50."
    }
   ],
   "forecastSource": "https://forecast.weather.gov/MapClick.php?lat=35.2271&lon=-80.8431",
@@ -6438,27 +6436,6 @@
   },
   {
    "kind": "dated",
-   "checked": "2026-12-24",
-   "start": "2026-12-24",
-   "time": "1:00 PM",
-   "endTime": "5:00 PM",
-   "title": "Christmas Eve Party at Primal Brewery",
-   "venue": "Primal Brewery Huntersville",
-   "area": "Huntersville",
-   "zone": "nearby",
-   "cat": "festival",
-   "tag": "Holiday Party",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "season": "holidays",
-   "note": "Free Christmas Eve afternoon party at the brewery.",
-   "url": "https://www.charlotteonthecheap.com/events/view-date/12-24-2026/",
-   "end": "2026-12-24",
-   "id": "e268"
-  },
-  {
-   "kind": "dated",
    "start": "2026-12-25",
    "end": "2026-12-25",
    "time": "10:00 AM",
@@ -10226,27 +10203,6 @@
    "end": "2027-01-31",
    "checked": "2026-12-21",
    "id": "e443"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "time": "8:00 PM",
-   "title": "Christmas Eve Karaoke",
-   "venue": "Hattie's Tap & Tavern",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Karaoke",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Christmas Eve edition of the weekly karaoke night, starting an hour earlier than usual.",
-   "url": "https://www.charlotteonthecheap.com/hatties-tap-tavern/",
-   "checked": "2026-12-24",
-   "season": "holidays",
-   "kids": false,
-   "id": "e444"
   },
   {
    "kind": "weekly",
