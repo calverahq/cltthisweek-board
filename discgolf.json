@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -28,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 223,
+   "players": 224,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 29,
+   "players": 31,
    "cap": null,
    "regOpen": true
   },
