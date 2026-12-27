@@ -1,14 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "weekOf": "2026-12-24",
   "coverage": "2026-12-24 to 2027-01-31",
   "featured": {
    "2026-12": [
-    {
-     "id": "e261",
-     "why": "Christmas Town USA lights up McAdenville through Dec 26; free to walk or drive through"
-    },
     {
      "id": "e243",
      "why": "Julia Child exhibit at Discovery Place Science, a grown-up museum pick before it closes Jan 17"
@@ -59,71 +55,70 @@
   },
   "nextUpdate": "Monday, Dec 28",
   "picks": [
-   "e274",
-   "e261",
    "e288",
    "e290",
    "e282"
   ],
   "forecast": [
    {
-    "date": "2026-12-26",
-    "hi": 50,
-    "lo": 30,
-    "sky": "Sunny",
-    "wind": "Light and variable",
-    "detail": "Sunny, with a high near 50. Light and variable wind.",
-    "night": "Increasing clouds, low 30°"
-   },
-   {
     "date": "2026-12-27",
-    "hi": 45,
-    "lo": 31,
+    "hi": 46,
+    "lo": 34,
     "sky": "Rain",
-    "rain": 90,
-    "wind": "NNW 5 mph",
-    "detail": "A slight chance of rain before 11am, then rain after noon.  High near 45. Calm wind becoming north northwest around 5 mph in the afternoon.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible.",
-    "night": "Slight chance of rain early, then clearing, low 31°"
+    "rain": 100,
+    "wind": "N 5 to 9 mph",
+    "gust": 18,
+    "detail": "Rain, mainly after noon.  Patchy fog after 4pm. High near 46. Calm wind becoming north 5 to 9 mph in the morning. Winds could gust as high as 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible.",
+    "night": "Rain likely, possibly mixing with snow after midnight, then clearing, low 34°"
    },
    {
     "date": "2026-12-28",
     "hi": 52,
-    "lo": 26,
+    "lo": 28,
     "sky": "Sunny",
-    "wind": "NW 6 to 10 mph",
-    "gust": 20,
-    "detail": "Sunny, with a high near 52. Northwest wind 6 to 10 mph, with gusts as high as 20 mph.",
-    "night": "Mostly clear, low 26°"
+    "wind": "NW 9 to 13 mph",
+    "gust": 23,
+    "detail": "Sunny, with a high near 52. Northwest wind 9 to 13 mph, with gusts as high as 23 mph.",
+    "night": "Mostly clear, low 28°"
    },
    {
     "date": "2026-12-29",
     "hi": 50,
     "lo": 27,
     "sky": "Mostly sunny",
-    "detail": "Mostly sunny, with a high near 50.",
+    "wind": "WNW 5 to 9 mph",
+    "detail": "Mostly sunny, with a high near 50. Calm wind becoming west northwest 5 to 9 mph in the afternoon.",
     "night": "Mostly clear, low 27°"
    },
    {
     "date": "2026-12-30",
-    "hi": 51,
-    "lo": 28,
+    "hi": 52,
+    "lo": 29,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 51.",
-    "night": "Partly cloudy, low 28°"
+    "detail": "Sunny, with a high near 52.",
+    "night": "Partly cloudy, low 29°"
    },
    {
     "date": "2026-12-31",
-    "hi": 52,
+    "hi": 53,
     "lo": 30,
     "sky": "Mostly sunny",
-    "detail": "Mostly sunny, with a high near 52.",
+    "detail": "Mostly sunny, with a high near 53.",
     "night": "Mostly clear, low 30°"
    },
    {
     "date": "2027-01-01",
     "hi": 54,
+    "lo": 32,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 54."
+    "detail": "Sunny, with a high near 54.",
+    "night": "Partly cloudy, low 32°"
+   },
+   {
+    "date": "2027-01-02",
+    "hi": 54,
+    "sky": "Mostly sunny",
+    "detail": "Mostly sunny, with a high near 54."
    }
   ],
   "forecastSource": "https://forecast.weather.gov/MapClick.php?lat=35.2271&lon=-80.8431",
@@ -5836,33 +5831,6 @@
   },
   {
    "kind": "dated",
-   "start": "2026-11-07",
-   "end": "2026-12-26",
-   "onDays": [
-    "Sat"
-   ],
-   "time": "6:00 PM",
-   "times": [
-    "6:00 PM",
-    "8:00 PM"
-   ],
-   "title": "Charlotte Comedy Theater Improv Show",
-   "venue": "VAPA Center",
-   "area": "Uptown",
-   "zone": "charlotte",
-   "cat": "arts",
-   "tag": "Comedy",
-   "price": "Ticketed",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Saturday improv from the Charlotte Comedy Theater cast, 6 PM and 8 PM (Dec 19 & 26 remain). Free parking, BYO, concessions. 16+.",
-   "ages": "16+",
-   "url": "https://www.uptowncharlotte.com/do/sat-8-pm-comedy-show-1",
-   "checked": "2026-12-14",
-   "id": "e244"
-  },
-  {
-   "kind": "dated",
    "start": "2026-11-09",
    "end": "2026-12-28",
    "onDays": [
@@ -6258,29 +6226,6 @@
   },
   {
    "kind": "dated",
-   "start": "2026-12-01",
-   "end": "2026-12-26",
-   "time": "5:30 PM",
-   "title": "Christmas Town USA",
-   "venue": "Downtown McAdenville",
-   "area": "McAdenville",
-   "zone": "region",
-   "cat": "festival",
-   "tag": "Holiday Lights",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Walk or drive through; lights 5:30-10 PM nightly. Tree lighting Dec 1 at 5:30 PM at Dynamo 31",
-   "url": "https://townofmcadenville.org/visitors/christmas-town-usa/",
-   "checked": "2026-12-14",
-   "endTime": "10:00 PM",
-   "outdoor": true,
-   "kids": true,
-   "season": "holidays",
-   "id": "e261"
-  },
-  {
-   "kind": "dated",
    "start": "2026-12-11",
    "end": "2027-01-29",
    "onDays": [
@@ -6303,29 +6248,6 @@
    "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
    "checked": "2026-12-14",
    "id": "e262"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-13",
-   "end": "2026-12-26",
-   "time": "9:00 AM",
-   "title": "Gingerbread Lane at The Ballantyne",
-   "venue": "The Ballantyne Hotel",
-   "area": "Ballantyne",
-   "zone": "charlotte",
-   "cat": "arts",
-   "tag": "Holiday Display",
-   "price": "Free to view ($1 votes benefit Levine Children's)",
-   "free": true,
-   "priceTier": "free",
-   "note": "Professional, amateur and child gingerbread creations on display in the Carolina Room, 9 AM–6 PM daily; closed Christmas Day. A $1 vote (benefits Levine Children's) validates parking.",
-   "url": "https://www.charlotteonthecheap.com/gingerbread-lane-at-ballantyne-hotel/",
-   "checked": "2026-12-24",
-   "endTime": "6:00 PM",
-   "season": "holidays",
-   "kids": true,
-   "ongoing": true,
-   "id": "e263"
   },
   {
    "kind": "dated",
@@ -6437,49 +6359,6 @@
   {
    "kind": "dated",
    "start": "2026-12-26",
-   "end": "2026-12-26",
-   "time": "11:00 AM",
-   "title": "Duke's Mayo Bowl FanFest",
-   "venue": "Bank of America Stadium",
-   "area": "Uptown",
-   "zone": "charlotte",
-   "cat": "festival",
-   "tag": "Fan Fest",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Free pregame fest 11 AM–3 PM outside the stadium (Mint St; listings also say Graham or Stonewall St): live music, games, sponsor activations. No game ticket needed. Kickoff (Illinois vs. UNC) 3:30 PM.",
-   "url": "https://charlottesports.org/event/dukes-mayo-bowl/game-day/#fan-fest",
-   "checked": "2026-12-24",
-   "endTime": "3:00 PM",
-   "kids": true,
-   "outdoor": true,
-   "season": "holidays",
-   "id": "e274"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "time": "3:30 PM",
-   "title": "Duke's Mayo Bowl: Illinois vs. North Carolina",
-   "venue": "Bank of America Stadium",
-   "area": "Uptown",
-   "zone": "charlotte",
-   "cat": "sports",
-   "tag": "College Football",
-   "price": "Tickets",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Big Ten vs. ACC bowl game; kickoff 3:30 PM",
-   "url": "https://charlottesports.org/events/dukes-mayo-bowl",
-   "checked": "2026-12-24",
-   "season": "holidays",
-   "id": "e275"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-26",
    "end": "2027-01-01",
    "time": "6:00 PM",
    "title": "Kwanzaa Charlotte Community Celebrations",
@@ -6501,46 +6380,6 @@
   },
   {
    "kind": "dated",
-   "zone": "charlotte",
-   "free": false,
-   "priceTier": "ticketed",
-   "price": "From $103.27",
-   "checked": "2026-12-14",
-   "note": "Jazz vocalist",
-   "start": "2026-12-26",
-   "time": "8:00 PM",
-   "title": "Nicole Henry",
-   "venue": "Booth Playhouse, Blumenthal",
-   "area": "Uptown",
-   "cat": "music",
-   "tag": "Concert",
-   "url": "https://www.blumenthalarts.org/events/detail/nicole-henry",
-   "end": "2026-12-26",
-   "id": "e277"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "time": "9:00 PM",
-   "title": "Off the Wall: Best of the 80s + New Jack Swing",
-   "venue": "Snug Harbor",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Dance Party",
-   "price": "See site",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Best of The 80s V.21 + New Jack Swing V.3 dance night. Doors 8 PM (venue default times). 21+.",
-   "url": "https://www.snugrock.com/",
-   "checked": "2026-12-14",
-   "ages": "21+",
-   "kids": false,
-   "id": "e278"
-  },
-  {
-   "kind": "dated",
    "start": "2026-12-27",
    "end": "2026-12-27",
    "time": "5:00 PM",
@@ -6555,7 +6394,7 @@
    "priceTier": "ticketed",
    "note": "Two shows: 5 PM (doors 4) and 7:45 PM (doors 7:15). 18+.",
    "url": "https://www.cltcomedyzone.com/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-27",
    "times": [
     "5:00 PM",
     "7:45 PM"
@@ -10137,7 +9976,7 @@
    "priceTier": "free",
    "note": "Free honky-tonk show.",
    "url": "https://www.charlotteonthecheap.com/thirsty-beaver/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "id": "e446"
   },
   {
