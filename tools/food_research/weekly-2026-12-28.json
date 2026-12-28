@@ -1,0 +1,332 @@
+{
+ "categories": [
+  {
+   "id": "date-night",
+   "places": [
+    {
+     "name": "PostScript",
+     "area": "Plaza Shamrock (East Charlotte)",
+     "address": "2121 Shamrock Dr, Charlotte, NC 28205",
+     "website": "https://www.postscriptrestaurant.com/",
+     "price": "$$$",
+     "cuisine": "European-leaning comfort food",
+     "why": "Small husband-and-wife restaurant in the old Letty's space with a short seasonal menu, mains in the mid-$20s to low-$30s. A reader singled out the steak frites and Caesar, and it made Axios's best-new list for 2026. Book ahead; it does tarot nights on the 21st.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.diningandcooking.com/2931743/charlottes-italian-seafood-spots-stand-out-in-readers-best-meals-of-2026/",
+       "date": "2026-12-22",
+       "top": false,
+       "snippet": false
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (own website lists it open at 2121 Shamrock Dr; Observer reader picks 2026-12-22)"
+    },
+    {
+     "name": "Guard and Grace",
+     "area": "South End",
+     "address": "111 E Carson Blvd Ste 100, Charlotte, NC 28203",
+     "website": "https://www.google.com/maps/search/?api=1&query=Guard+and+Grace+111+E+Carson+Blvd+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Modern steakhouse",
+     "why": "Polished steakhouse in the Queensbridge Collective tower. An Observer editor's meal of the year was the black cod in yuzu butter, and the big chocolate chip cookies are the dessert to split.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Charlotte Observer staff meal in 2026, listed 2026-12-12)"
+    },
+    {
+     "name": "The Belly of the Whale",
+     "area": "Cotswold",
+     "address": "4422 Colwick Rd, Charlotte, NC 28211",
+     "website": "https://www.google.com/maps/search/?api=1&query=The+Belly+of+the+Whale+4422+Colwick+Rd+Charlotte",
+     "price": "$$$",
+     "cuisine": "North Carolina coastal seafood",
+     "why": "Seafood spot in the former Pizza Peel space that sources almost entirely from the North Carolina coast. A reader named the blue crab cake and Carolina gold barbecue shrimp among the best things she ate this year.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.diningandcooking.com/2931743/charlottes-italian-seafood-spots-stand-out-in-readers-best-meals-of-2026/",
+       "date": "2026-12-22",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Observer reader picks 2026-12-22 say it opened in July)"
+    },
+    {
+     "name": "Albertine",
+     "area": "Uptown",
+     "address": "525 S Tryon St, Charlotte, NC 28202",
+     "website": "",
+     "price": "$$$$",
+     "cuisine": "Mediterranean, wood-fired",
+     "why": "Observer's editor picked the meze platter and wood-grilled steelhead trout as his top meal of the year, praising the service.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    },
+    {
+     "name": "Zamindar's Clubhouse",
+     "area": "South End",
+     "address": "155 New Bern St, Charlotte, NC 28203",
+     "website": "",
+     "price": "$$$",
+     "cuisine": "Modern Indian",
+     "why": "Another Observer staffer's best dish of the year was the charred Kasauli lemon chicken from the shared plates.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  },
+  {
+   "id": "cheap-eats",
+   "places": [
+    {
+     "name": "Mezzo Market",
+     "area": "Plaza Midwood",
+     "address": "2212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Mezzo+Market+2212+The+Plaza+Charlotte",
+     "price": "$",
+     "cuisine": "Mediterranean market and cafe",
+     "why": "Neighborhood market counter whose lentil, kale and vegetable soup runs about $8 and is good enough that it sells out.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Charlotte Observer staff picks 2026-12-12)"
+    },
+    {
+     "name": "Common Market",
+     "area": "Plaza Midwood / South End / Oakwold",
+     "address": "",
+     "website": "",
+     "price": "$",
+     "cuisine": "Deli and bottle shop",
+     "why": "An Observer reporter's pick: the $12 Bull Durham banh mi, best ordered at lunch.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    },
+    {
+     "name": "Lang Van",
+     "area": "East Charlotte",
+     "address": "3019 Shamrock Dr, Charlotte, NC 28215",
+     "website": "",
+     "price": "$",
+     "cuisine": "Vietnamese",
+     "why": "Bib Gourmand Vietnamese stalwart; an Observer reporter's cold-day go-to is the sweet potato curry soup.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  },
+  {
+   "id": "bbq",
+   "places": [
+    {
+     "name": "Ken Cooks",
+     "area": "West Charlotte",
+     "address": "430 Old Little Rock Rd, Charlotte, NC 28214",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ken+Cooks+430+Old+Little+Rock+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Fried chicken and soul food sides",
+     "why": "The Observer food reporter's meal of the year: a crisp two-piece fried chicken plate with three sides for under $20, with the mac and cheese the standout and a friendly owner.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Charlotte Observer staff picks 2026-12-12)"
+    },
+    {
+     "name": "Midwood Smokehouse",
+     "area": "Plaza Midwood",
+     "address": "1401 Central Ave, Charlotte, NC 28205",
+     "website": "",
+     "price": "$$",
+     "cuisine": "Barbecue",
+     "why": "Observer pick for brisket burnt ends in a cola barbecue sauce with bacon-wrapped jalapenos on the side.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  },
+  {
+   "id": "tacos",
+   "places": [
+    {
+     "name": "Sabores de Oaxaca",
+     "area": "East Charlotte (Central Ave)",
+     "address": "3654 Central Ave, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Sabores+de+Oaxaca+3654+Central+Ave+Charlotte",
+     "price": "$",
+     "cuisine": "Oaxacan, fast casual",
+     "why": "Counter-service spot from the Tacos El Nevado family that cooks only Oaxacan dishes, opened in May; it shows up on Axios's best new restaurants of 2026.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios best new restaurants list 2026-12-18; Axios reported it open May 2026)"
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "places": [
+    {
+     "name": "Luigi's Pizza",
+     "area": "Steele Creek",
+     "address": "13551 Steelecroft Pkwy, Charlotte, NC 28278",
+     "website": "https://www.google.com/maps/search/?api=1&query=Luigi's+Pizza+13551+Steelecroft+Pkwy+Charlotte",
+     "price": "$$",
+     "cuisine": "New York-style pizza and subs",
+     "why": "Longtime Steele Creek pizzeria an Observer reporter keeps going back to for New York-style pepperoni pies, a chef salad, Italian subs and cannoli; about $50 feeds two with leftovers.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  },
+  {
+   "id": "asian",
+   "places": [
+    {
+     "name": "Juicy Dumpling",
+     "area": "University City",
+     "address": "8933 J M Keynes Dr Ste 1, Charlotte, NC 28262",
+     "website": "https://www.google.com/maps/search/?api=1&query=Juicy+Dumpling+8933+J+M+Keynes+Dr+Charlotte",
+     "price": "$",
+     "cuisine": "Dumplings, Chinese comfort food",
+     "why": "Handmade dumpling shop near UNC Charlotte with pork soup dumplings and spicy chicken wontons around $13, plus chocolate dumplings for dessert. Axios named it one of the best openings of 2026.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "top": false,
+       "snippet": true
+      }
+     ],
+     "open_check": "open (Axios best new restaurants list 2026-12-18)"
+    },
+    {
+     "name": "Lang Van",
+     "area": "East Charlotte",
+     "address": "3019 Shamrock Dr, Charlotte, NC 28215",
+     "website": "",
+     "price": "$",
+     "cuisine": "Vietnamese",
+     "why": "Bib Gourmand Vietnamese stalwart; an Observer reporter's cold-day go-to is the sweet potato curry soup.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  },
+  {
+   "id": "hidden-gems",
+   "places": [
+    {
+     "name": "Ken Cooks",
+     "area": "West Charlotte",
+     "address": "430 Old Little Rock Rd, Charlotte, NC 28214",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ken+Cooks+430+Old+Little+Rock+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Fried chicken and soul food sides",
+     "why": "Little-known west side kitchen that the Observer's food reporter picked over every big-name spot as his best meal of 2026.",
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "top": false,
+       "snippet": false
+      }
+     ],
+     "open_check": "likely open (Charlotte Observer staff picks 2026-12-12)"
+    }
+   ]
+  }
+ ],
+ "closed": []
+}

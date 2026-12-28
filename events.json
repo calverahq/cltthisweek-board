@@ -1,121 +1,123 @@
 {
  "meta": {
-  "updated": "2026-12-27",
-  "weekOf": "2026-12-24",
-  "coverage": "2026-12-24 to 2027-01-31",
+  "updated": "2026-12-28",
+  "weekOf": "2026-12-28",
+  "coverage": "2026-12-28 to 2027-01-31",
   "featured": {
    "2026-12": [
     {
-     "id": "e243",
+     "id": "e250",
      "why": "Julia Child exhibit at Discovery Place Science, a grown-up museum pick before it closes Jan 17"
     },
     {
-     "id": "e288",
+     "id": "e281",
      "why": "The Hip Hop Nutcracker at the Knight Theater Dec 29–Jan 3, with special guest MC Kurtis Blow"
     },
     {
-     "id": "e257",
+     "id": "e263",
      "why": "Walk through the Carolina Holiday Light Spectacular at Ballantyne's Backyard through Dec 30"
     },
     {
-     "id": "e296",
+     "id": "e290",
      "why": "Uptown's New Year's Eve party with midnight fireworks; it has sold out in past years"
     },
     {
-     "id": "e325",
+     "id": "e328",
      "why": "Free guided Year's End Hike at Reedy Creek Nature Center on Dec 31 afternoon"
     }
    ],
    "2027-01": [
     {
-     "id": "e392",
+     "id": "e416",
      "why": "Charlotte's MLK parade up North Tryon Street Sat, Jan 16; free"
     },
     {
-     "id": "e335",
+     "id": "e342",
      "why": "Free museum admission for Bank of America cardholders Jan 2–3."
     },
     {
-     "id": "e437",
+     "id": "e470",
      "why": "Winter trail race plus an icy plunge at the Whitewater Center."
     },
     {
-     "id": "e429",
+     "id": "e459",
      "why": "Andrea Bocelli at Spectrum Center Jan 29; buy early."
     },
     {
-     "id": "e409",
+     "id": "e436",
      "why": "Queen's Feast restaurant week Jan 22–31: prix-fixe menus all over town; book tables early"
     },
     {
-     "id": "e431",
+     "id": "e462",
      "why": "New Henry Ossawa Tanner show opens at the Gantt Jan 29 with a free opening party"
     }
    ]
   },
-  "nextUpdate": "Monday, Dec 28",
+  "nextUpdate": "Thursday, Dec 31",
   "picks": [
-   "e288",
    "e290",
-   "e282"
+   "e281",
+   "e328",
+   "e337",
+   "e342",
+   "e347"
   ],
   "forecast": [
    {
-    "date": "2026-12-27",
-    "hi": 46,
-    "lo": 34,
-    "sky": "Rain",
-    "rain": 100,
-    "wind": "N 5 to 9 mph",
-    "gust": 18,
-    "detail": "Rain, mainly after noon.  Patchy fog after 4pm. High near 46. Calm wind becoming north 5 to 9 mph in the morning. Winds could gust as high as 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible.",
-    "night": "Rain likely, possibly mixing with snow after midnight, then clearing, low 34°"
-   },
-   {
     "date": "2026-12-28",
-    "hi": 52,
-    "lo": 28,
+    "hi": 54,
+    "lo": 31,
     "sky": "Sunny",
-    "wind": "NW 9 to 13 mph",
-    "gust": 23,
-    "detail": "Sunny, with a high near 52. Northwest wind 9 to 13 mph, with gusts as high as 23 mph.",
-    "night": "Mostly clear, low 28°"
+    "wind": "NW 10 to 13 mph",
+    "gust": 28,
+    "detail": "Sunny, with a high near 54. Northwest wind 10 to 13 mph, with gusts as high as 28 mph.",
+    "night": "Mostly clear, low 31°"
    },
    {
     "date": "2026-12-29",
-    "hi": 50,
-    "lo": 27,
-    "sky": "Mostly sunny",
-    "wind": "WNW 5 to 9 mph",
-    "detail": "Mostly sunny, with a high near 50. Calm wind becoming west northwest 5 to 9 mph in the afternoon.",
-    "night": "Mostly clear, low 27°"
+    "hi": 51,
+    "lo": 30,
+    "sky": "Increasing clouds",
+    "wind": "W 5 to 9 mph",
+    "gust": 20,
+    "detail": "Patchy fog before 8am.  Otherwise, increasing clouds, with a high near 51. Calm wind becoming west 5 to 9 mph in the afternoon. Winds could gust as high as 20 mph.",
+    "night": "Mostly clear, low 30°"
    },
    {
     "date": "2026-12-30",
-    "hi": 52,
-    "lo": 29,
+    "hi": 53,
+    "lo": 28,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 52.",
-    "night": "Partly cloudy, low 29°"
+    "wind": "NW 3 to 6 mph",
+    "detail": "Sunny, with a high near 53. Northwest wind 3 to 6 mph.",
+    "night": "Partly cloudy, low 28°"
    },
    {
     "date": "2026-12-31",
     "hi": 53,
     "lo": 30,
-    "sky": "Mostly sunny",
-    "detail": "Mostly sunny, with a high near 53.",
+    "sky": "Sunny",
+    "detail": "Sunny, with a high near 53.",
     "night": "Mostly clear, low 30°"
    },
    {
     "date": "2027-01-01",
-    "hi": 54,
-    "lo": 32,
-    "sky": "Sunny",
-    "detail": "Sunny, with a high near 54.",
-    "night": "Partly cloudy, low 32°"
+    "hi": 55,
+    "lo": 34,
+    "sky": "Mostly sunny",
+    "detail": "Mostly sunny, with a high near 55.",
+    "night": "Partly cloudy, low 34°"
    },
    {
     "date": "2027-01-02",
+    "hi": 54,
+    "lo": 31,
+    "sky": "Sunny",
+    "detail": "Sunny, with a high near 54.",
+    "night": "Mostly clear, low 31°"
+   },
+   {
+    "date": "2027-01-03",
     "hi": 54,
     "sky": "Mostly sunny",
     "detail": "Mostly sunny, with a high near 54."
@@ -123,10 +125,10 @@
   ],
   "forecastSource": "https://forecast.weather.gov/MapClick.php?lat=35.2271&lon=-80.8431",
   "season": {
-   "id": "holidays",
-   "title": "Holidays in CLT",
-   "intro": "Thanksgiving Eve parade and turkey trots, then the lights, markets, Nutcrackers and New Year's Eve parties that fill Charlotte through December.",
-   "until": "2026-12-31"
+   "id": "winter",
+   "title": "Winter in CLT",
+   "intro": "New Year's Eve parties and Noon Year's countdowns, First Day hikes, ice rinks, winter trail races and the cozy brewery nights that carry Charlotte through January.",
+   "until": "2027-02-28"
   },
   "sources": {
    "kidsFriendly": "https://southcharlotte.macaronikid.com/articles/5c813516ba150d3e72f0c152/8-kid-friendly-brewery-in-charlotte",
@@ -678,6 +680,26 @@
   {
    "kind": "weekly",
    "days": [
+    "Mon"
+   ],
+   "time": "7:30 PM",
+   "title": "Bill Hanna Legacy Jazz Session",
+   "venue": "Petra's",
+   "area": "Plaza Midwood",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Jazz",
+   "price": "$7 advance, $10 door",
+   "free": false,
+   "priceTier": "under20",
+   "note": "Weekly jazz session; doors at 7 PM.",
+   "url": "https://www.charlotteonthecheap.com/petras/",
+   "checked": "2026-12-24",
+   "id": "e022"
+  },
+  {
+   "kind": "weekly",
+   "days": [
     "Thu"
    ],
    "time": "6:30 PM",
@@ -695,7 +717,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e022"
+   "id": "e023"
   },
   {
    "kind": "weekly",
@@ -710,12 +732,12 @@
    "tag": "Game Night",
    "price": "Free",
    "free": true,
-   "note": "Game night hosted by Making Friends Is Hard every other Thursday (brewery listing via HopCLT). $8 draft cocktails.",
+   "note": "Every other Thursday; hosted by Making Friends Is Hard. Free ping pong, pool and shuffleboard.",
    "url": "https://www.charlotteonthecheap.com/hi-wire-brewing/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e023"
+   "id": "e024"
   },
   {
    "kind": "weekly",
@@ -735,7 +757,7 @@
    "note": "Weekly yoga in the brewhouse, listed Dec 16 and Dec 23.",
    "url": "https://www.charlotteonthecheap.com/events/view-date/12-16-2026/",
    "checked": "2026-12-14",
-   "id": "e024"
+   "id": "e025"
   },
   {
    "kind": "weekly",
@@ -756,26 +778,6 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e025"
-  },
-  {
-   "kind": "weekly",
-   "checked": "2026-12-14",
-   "days": [
-    "Tue"
-   ],
-   "time": "6:30 PM",
-   "title": "CLT Yoga Club",
-   "venue": "Triple C Brewing",
-   "area": "South End",
-   "zone": "charlotte",
-   "cat": "outdoors",
-   "tag": "Brewery Yoga",
-   "price": "$5+ donation",
-   "free": false,
-   "priceTier": "under20",
-   "note": "Donation-based flow yoga ($5+, to a rotating monthly nonprofit). Calendar lists 6:30–7:30 PM. Dec 15 session is listed at The Barrel Room but the taproom is closed that night for a staff party; check before going.",
-   "url": "https://triplecbrewing.com/live-music-events",
    "id": "e026"
   },
   {
@@ -872,6 +874,28 @@
   },
   {
    "kind": "weekly",
+   "time": "6:00 PM",
+   "title": "Chess for ALL!",
+   "venue": "West Boulevard Library",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "Chess",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Families and friends of all ages and skill levels learn and play chess together.",
+   "url": "https://cmlibrary.bibliocommons.com/v2/events/6a9323dcbcd6690f682a8331",
+   "checked": "2026-12-07",
+   "kids": true,
+   "days": [
+    "Tue"
+   ],
+   "endTime": "7:30 PM",
+   "id": "e031"
+  },
+  {
+   "kind": "weekly",
    "time": "4:00 PM",
    "title": "Chess Free Play",
    "venue": "Mountain Island Library",
@@ -892,29 +916,27 @@
    ],
    "endTime": "4:45 PM",
    "ages": "5–12",
-   "id": "e031"
+   "id": "e032"
   },
   {
    "kind": "weekly",
-   "time": "6:00 PM",
-   "title": "Chess for ALL!",
-   "venue": "West Boulevard Library",
-   "area": "West Charlotte",
-   "zone": "charlotte",
-   "cat": "family",
-   "tag": "Chess",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Families and friends of all ages and skill levels learn and play chess together.",
-   "url": "https://cmlibrary.bibliocommons.com/v2/events/6a9323dcbcd6690f682a8331",
-   "checked": "2026-12-07",
-   "kids": true,
+   "checked": "2026-12-14",
    "days": [
     "Tue"
    ],
-   "endTime": "7:30 PM",
-   "id": "e032"
+   "time": "6:30 PM",
+   "title": "CLT Yoga Club",
+   "venue": "Triple C Brewing",
+   "area": "South End",
+   "zone": "charlotte",
+   "cat": "outdoors",
+   "tag": "Brewery Yoga",
+   "price": "$5+ donation",
+   "free": false,
+   "priceTier": "under20",
+   "note": "Donation-based flow yoga ($5+, to a rotating monthly nonprofit). Calendar lists 6:30–7:30 PM. Dec 15 session is listed at The Barrel Room but the taproom is closed that night for a staff party; check before going.",
+   "url": "https://triplecbrewing.com/live-music-events",
+   "id": "e033"
   },
   {
    "kind": "weekly",
@@ -935,7 +957,7 @@
    "note": "Meets in the cul-de-sac on Bent Oak Drive.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e033"
+   "id": "e034"
   },
   {
    "kind": "weekly",
@@ -952,14 +974,14 @@
    "free": true,
    "note": "Teams of all sizes welcome; prizes. Host: Dave.",
    "url": "https://gilde1546.com/charlotte-lower-south-end-gilde-brewery-events",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "id": "e034"
+   "id": "e035"
   },
   {
    "kind": "weekly",
@@ -982,7 +1004,7 @@
    "kids": true,
    "kidsOnly": true,
    "ages": "5–12",
-   "id": "e035"
+   "id": "e036"
   },
   {
    "kind": "weekly",
@@ -1006,7 +1028,7 @@
    "kidsOnly": true,
    "endTime": "12:00 PM",
    "ages": "0–5",
-   "id": "e036"
+   "id": "e037"
   },
   {
    "kind": "weekly",
@@ -1030,7 +1052,7 @@
    "kidsOnly": true,
    "endTime": "12:00 PM",
    "ages": "0–5",
-   "id": "e037"
+   "id": "e038"
   },
   {
    "kind": "weekly",
@@ -1054,7 +1076,7 @@
    "gameKind": "Spelling Bee",
    "hostSrc": "https://suffolkpunchbrewing.com/event/drunken-spelling-bee-birkdale-7/",
    "host": "@shice.mrtalkofdatown",
-   "id": "e038"
+   "id": "e039"
   },
   {
    "kind": "weekly",
@@ -1095,7 +1117,7 @@
      "9:30 AM"
     ]
    },
-   "id": "e039"
+   "id": "e040"
   },
   {
    "kind": "weekly",
@@ -1134,7 +1156,7 @@
     "10:30 AM"
    ],
    "endTime": "10:00 AM",
-   "id": "e040"
+   "id": "e041"
   },
   {
    "kind": "weekly",
@@ -1175,7 +1197,7 @@
      "10:00 AM"
     ]
    },
-   "id": "e041"
+   "id": "e042"
   },
   {
    "kind": "weekly",
@@ -1200,7 +1222,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8c52cc57c264087ad35450",
    "checked": "2026-12-14",
    "endTime": "10:45 AM",
-   "id": "e042"
+   "id": "e043"
   },
   {
    "kind": "weekly",
@@ -1229,7 +1251,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a90318e69166f088b953a59",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e043"
+   "id": "e044"
   },
   {
    "kind": "weekly",
@@ -1253,7 +1275,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a7ce5be60ccaf01c01dd307",
    "checked": "2026-12-14",
    "endTime": "11:30 AM",
-   "id": "e044"
+   "id": "e045"
   },
   {
    "kind": "weekly",
@@ -1286,7 +1308,7 @@
      "9:30 AM"
     ]
    },
-   "id": "e045"
+   "id": "e046"
   },
   {
    "kind": "weekly",
@@ -1311,7 +1333,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a4fc1411006a63d0021351f",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e046"
+   "id": "e047"
   },
   {
    "kind": "weekly",
@@ -1339,7 +1361,7 @@
      "10:30 AM"
     ]
    },
-   "id": "e047"
+   "id": "e048"
   },
   {
    "kind": "weekly",
@@ -1363,7 +1385,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8f314b660e510bf440170a",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e048"
+   "id": "e049"
   },
   {
    "kind": "weekly",
@@ -1388,7 +1410,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/69274d62e80c50300038e370",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e049"
+   "id": "e050"
   },
   {
    "kind": "weekly",
@@ -1420,7 +1442,7 @@
      "9:30 AM"
     ]
    },
-   "id": "e050"
+   "id": "e051"
   },
   {
    "kind": "weekly",
@@ -1446,7 +1468,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/693c787c6724c63d00e6a955",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e051"
+   "id": "e052"
   },
   {
    "kind": "weekly",
@@ -1469,7 +1491,7 @@
    "kids": true,
    "kidsOnly": true,
    "note": "Library calendar shows no sessions after Sat Dec 19 for now (winter break; January dates not yet posted).",
-   "id": "e052"
+   "id": "e053"
   },
   {
    "kind": "weekly",
@@ -1493,7 +1515,7 @@
    "note": "Library calendar shows no sessions after Tue Dec 22 for now (winter break; January dates not yet posted).",
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a74b3160d65ac360044d409",
    "checked": "2026-12-14",
-   "id": "e053"
+   "id": "e054"
   },
   {
    "kind": "weekly",
@@ -1513,7 +1535,7 @@
    "note": "Weekly open mic for original tunes. Tickets on Eventbrite (about $8.25). Dec 14 features Dru Billions.",
    "url": "https://www.eveningmuse.com/",
    "checked": "2026-12-14",
-   "id": "e054"
+   "id": "e055"
   },
   {
    "kind": "weekly",
@@ -1533,7 +1555,7 @@
    "note": "Weekly drop-in figure drawing session at 2320 N. Davidson St.",
    "url": "https://www.charlotteonthecheap.com/free-events-free-range-brewing/",
    "checked": "2026-12-24",
-   "id": "e055"
+   "id": "e056"
   },
   {
    "kind": "weekly",
@@ -1566,7 +1588,7 @@
    "note": "Guided tour of the city's circular-economy and sustainability hub at 932 Seigle Ave. Tue & Sat 1 PM, Fri 11 AM; the 2026 schedule runs through Sat Dec 19. Eventbrite registration required; 20-person cap; some dates skipped.",
    "url": "https://www.charlotteonthecheap.com/innovation-barn/",
    "checked": "2026-12-14",
-   "id": "e056"
+   "id": "e057"
   },
   {
    "kind": "weekly",
@@ -1588,7 +1610,7 @@
    "checked": "2026-12-07",
    "endTime": "9:00 PM",
    "outdoor": true,
-   "id": "e057"
+   "id": "e058"
   },
   {
    "kind": "weekly",
@@ -1608,7 +1630,7 @@
    "checked": "2026-12-14",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e058"
+   "id": "e059"
   },
   {
    "kind": "weekly",
@@ -1628,7 +1650,7 @@
    "checked": "2026-12-14",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e059"
+   "id": "e060"
   },
   {
    "kind": "weekly",
@@ -1648,7 +1670,7 @@
    "checked": "2026-12-14",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e060"
+   "id": "e061"
   },
   {
    "kind": "weekly",
@@ -1668,7 +1690,7 @@
    "checked": "2026-12-14",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e061"
+   "id": "e062"
   },
   {
    "kind": "weekly",
@@ -1684,12 +1706,33 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "note": "100+ tabletop games, pinball and Switch setups, plus The Gaming Lounge video-game pop-up",
+   "note": "The Gaming Lounge pop-up, 6–10 PM (Dec 30, Jan 6).",
    "url": "https://divinebarrel.com/dbb-events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "endTime": "10:00 PM",
-   "id": "e062"
+   "id": "e063"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Mon"
+   ],
+   "time": "6:30 PM",
+   "endTime": "9:30 PM",
+   "title": "Game Night",
+   "venue": "Urban District Market",
+   "area": "Villa Heights",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Game Night",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Free weekly game night at the North Davidson food hall.",
+   "url": "https://www.charlotteonthecheap.com/urban-district-market/",
+   "checked": "2026-12-24",
+   "id": "e064"
   },
   {
    "kind": "weekly",
@@ -1709,8 +1752,8 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "checked": "2026-12-21",
-   "id": "e063"
+   "checked": "2026-12-28",
+   "id": "e065"
   },
   {
    "kind": "weekly",
@@ -1731,7 +1774,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e064"
+   "id": "e066"
   },
   {
    "kind": "weekly",
@@ -1754,7 +1797,7 @@
    "gameKind": "Spelling Bee",
    "endTime": "9:00 PM",
    "host": "Tapestry Entertainment",
-   "id": "e065"
+   "id": "e067"
   },
   {
    "kind": "weekly",
@@ -1775,7 +1818,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e066"
+   "id": "e068"
   },
   {
    "kind": "weekly",
@@ -1796,7 +1839,49 @@
    "url": "https://www.charlotteonthecheap.com/hop-fly-brewing/",
    "outdoor": true,
    "checked": "2026-12-24",
-   "id": "e067"
+   "id": "e069"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Wed"
+   ],
+   "time": "7:00 PM",
+   "title": "Jeopardy-Style Trivia (Official Jeopardy Bar League)",
+   "venue": "Free Range Brewing",
+   "area": "Optimist Park",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Trivia",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://hopclt.com/trivia-nights-charlotte",
+   "checked": "2026-12-28",
+   "host": "Official Jeopardy Bar League",
+   "hostSrc": "https://hopclt.com/trivia-nights-charlotte",
+   "id": "e070",
+   "note": ""
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Thu"
+   ],
+   "time": "9:00 PM",
+   "title": "Karaoke Thursdays",
+   "venue": "Hattie's Tap & Tavern",
+   "area": "Plaza Midwood",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Karaoke",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Weekly karaoke at the neighborhood dive on The Plaza.",
+   "url": "https://www.charlotteonthecheap.com/hatties-tap-tavern/",
+   "checked": "2026-12-24",
+   "id": "e071"
   },
   {
    "kind": "weekly",
@@ -1820,77 +1905,8 @@
    "kidsOnly": true,
    "kids": true,
    "checked": "2026-12-14",
-   "id": "e068",
+   "id": "e072",
    "unconfirmedTime": false
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Mon"
-   ],
-   "time": "4:00 PM",
-   "endTime": "4:45 PM",
-   "title": "LEGO Club",
-   "venue": "Independence Regional Library",
-   "area": "East Charlotte",
-   "zone": "charlotte",
-   "cat": "family",
-   "tag": "STEAM",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8765f63b6c71003e5a3d66",
-   "checked": "2026-12-14",
-   "kids": true,
-   "kidsOnly": true,
-   "id": "e069"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Mon"
-   ],
-   "time": "4:00 PM",
-   "endTime": "4:45 PM",
-   "title": "LEGO Club",
-   "venue": "University City Regional Library",
-   "area": "University City",
-   "zone": "charlotte",
-   "cat": "family",
-   "tag": "STEAM",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "url": "https://cmlibrary.bibliocommons.com/v2/events/6aecad2696ec3a003adf87b1",
-   "checked": "2026-12-14",
-   "kids": true,
-   "kidsOnly": true,
-   "note": "Library calendar shows no sessions after Mon Dec 14 for now (winter break; January dates not yet posted).",
-   "id": "e070"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Sat"
-   ],
-   "time": "2:00 PM",
-   "title": "LEGO Lounge",
-   "venue": "Hickory Grove Library",
-   "area": "Hickory Grove",
-   "zone": "charlotte",
-   "cat": "family",
-   "tag": "STEAM",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "On winter break: no December sessions; resumes Sat Jan 2, 2027.",
-   "url": "https://cmlibrary.bibliocommons.com/v2/events/69ff913ef6bd012f0066dba7",
-   "checked": "2026-12-14",
-   "kids": true,
-   "kidsOnly": true,
-   "endTime": "3:00 PM",
-   "ages": "Grades K–5",
-   "id": "e071"
   },
   {
    "kind": "weekly",
@@ -1914,7 +1930,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a2b0ef07550c8bf9f5ca2eb",
    "checked": "2026-12-14",
    "endTime": "10:45 AM",
-   "id": "e072"
+   "id": "e073"
   },
   {
    "kind": "weekly",
@@ -1935,7 +1951,77 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e073"
+   "id": "e074"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Mon"
+   ],
+   "time": "4:00 PM",
+   "endTime": "4:45 PM",
+   "title": "LEGO Club",
+   "venue": "Independence Regional Library",
+   "area": "East Charlotte",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "STEAM",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8765f63b6c71003e5a3d66",
+   "checked": "2026-12-14",
+   "kids": true,
+   "kidsOnly": true,
+   "id": "e075",
+   "note": ""
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Mon"
+   ],
+   "time": "4:00 PM",
+   "endTime": "4:45 PM",
+   "title": "LEGO Club",
+   "venue": "University City Regional Library",
+   "area": "University City",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "STEAM",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://cmlibrary.bibliocommons.com/v2/events/6aecad2696ec3a003adf87b1",
+   "checked": "2026-12-14",
+   "kids": true,
+   "kidsOnly": true,
+   "note": "Library calendar shows no sessions after Mon Dec 14 for now (winter break; January dates not yet posted).",
+   "id": "e076"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Sat"
+   ],
+   "time": "2:00 PM",
+   "title": "LEGO Lounge",
+   "venue": "Hickory Grove Library",
+   "area": "Hickory Grove",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "STEAM",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "On winter break: no December sessions; resumes Sat Jan 2, 2027.",
+   "url": "https://cmlibrary.bibliocommons.com/v2/events/69ff913ef6bd012f0066dba7",
+   "checked": "2026-12-14",
+   "kids": true,
+   "kidsOnly": true,
+   "endTime": "3:00 PM",
+   "ages": "Grades K–5",
+   "id": "e077"
   },
   {
    "kind": "weekly",
@@ -1950,14 +2036,14 @@
    "tag": "Line Dancing",
    "price": "$5",
    "free": false,
-   "note": "Modern line dancing in the Barrel Room, $5: beginner lesson 6–7 PM, then open dancing with an all-request DJ. Listed Dec 14; not on Triple C's calendar for Dec 21.",
+   "note": "Modern line dancing in the Barrel Room, 6–10 PM; beginner hour 6–7 PM; $5. Dec 28 is the Dance With Me One Year Party.",
    "url": "https://triplecbrewing.com/live-music-events",
    "dogs": true,
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "under20",
    "zone": "charlotte",
    "endTime": "10:00 PM",
-   "id": "e074"
+   "id": "e078"
   },
   {
    "kind": "weekly",
@@ -1981,7 +2067,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a7dc1d460ccaf01c01df3a3",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e075"
+   "id": "e079"
   },
   {
    "kind": "weekly",
@@ -2003,10 +2089,10 @@
    "kidsOnly": true,
    "kids": true,
    "outdoor": true,
-   "note": "Outdoor story, nature walk and activities with a caregiver; free, pre-registration required each week (Dec 14, Dec 21 listed). Runs every Monday through May 17, 2027.",
+   "note": "Outdoor story, nature walk and activities with a caregiver; free, pre-registration required each week (Dec 14, Dec 21 listed). Runs every Monday through May 17, 2027. No session Mon, Dec 28 (county rec centers closed Dec 24–28)",
    "url": "https://anc.apm.activecommunities.com/mecklenburgparks/activity/search/detail/182370?onlineSiteId=0&from_original_cui=true",
    "checked": "2026-12-14",
-   "id": "e076"
+   "id": "e080"
   },
   {
    "kind": "weekly",
@@ -2027,7 +2113,7 @@
    "note": "Free timed 5K every Saturday; starts at the Sharon Road West section of the greenway.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e077"
+   "id": "e081"
   },
   {
    "kind": "weekly",
@@ -2048,7 +2134,7 @@
    "note": "Free live music. Dec 19: Crystal Fountains; Dec 26: Matt Walsh & The Movers. Also a free Christmas Eve party Thu Dec 24, 1-5 PM, with live music.",
    "url": "https://www.charlotteonthecheap.com/primal-brewery-huntersville/",
    "checked": "2026-12-24",
-   "id": "e078"
+   "id": "e082"
   },
   {
    "kind": "weekly",
@@ -2069,55 +2155,7 @@
    "note": "Free afternoon sets, 3-5 PM. Dec 20: Crystal Fountains. Later dates not yet posted; check the brewery's event listing.",
    "url": "https://www.freerangebrewing.com/event-listing",
    "checked": "2026-12-24",
-   "id": "e079"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Thu"
-   ],
-   "time": "7:00 PM",
-   "endTime": "9:00 PM",
-   "title": "MOR+ Music Bingo",
-   "venue": "Middle James Brewing Pineville",
-   "area": "Pineville",
-   "zone": "nearby",
-   "tag": "Music Bingo",
-   "gameKind": "Music Bingo",
-   "host": "MOR+ Events & Entertainment",
-   "hostSrc": "https://www.eventbrite.com/e/mor-music-bingo-middle-james-brewing-pineville-tickets-1979495903534",
-   "note": "Throwback hits to current favorites. Eventbrite's next listed session is Thu Jan 7 (no Dec 17–31 dates).",
-   "url": "https://www.eventbrite.com/e/mor-music-bingo-middle-james-brewing-pineville-tickets-1979495903534",
-   "cat": "games",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "checked": "2026-12-21",
-   "id": "e080"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Tue"
-   ],
-   "time": "7:00 PM",
-   "endTime": "9:00 PM",
-   "title": "MOR+ Trivia",
-   "venue": "Middle James Brewing Pineville",
-   "area": "Pineville",
-   "zone": "nearby",
-   "tag": "Trivia",
-   "gameKind": "General knowledge",
-   "host": "MOR+ Events & Entertainment",
-   "hostSrc": "https://www.eventbrite.com/e/mor-trivia-middle-james-brewing-pineville-tickets-1979483361019",
-   "note": "Teams up to 6; top 3 teams win prizes. Weekly food specials. Dec 22 is a National Lampoon's Christmas Vacation themed night (separate listing); Eventbrite's next regular session is Tue Dec 29.",
-   "url": "https://www.eventbrite.com/e/mor-trivia-middle-james-brewing-pineville-tickets-1979483361019",
-   "cat": "games",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "checked": "2026-12-21",
-   "id": "e081"
+   "id": "e083"
   },
   {
    "kind": "weekly",
@@ -2139,7 +2177,7 @@
    "zone": "nearby",
    "outdoor": true,
    "endTime": "11:00 AM",
-   "id": "e082"
+   "id": "e084"
   },
   {
    "kind": "weekly",
@@ -2160,7 +2198,7 @@
    "note": "Weekly evening run starting at the Matthews Chamber of Commerce.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e083"
+   "id": "e085"
   },
   {
    "kind": "weekly",
@@ -2181,7 +2219,7 @@
    "note": "Weekly evening run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e084"
+   "id": "e086"
   },
   {
    "kind": "weekly",
@@ -2206,7 +2244,31 @@
    "checked": "2026-12-17",
    "outdoor": true,
    "kids": true,
-   "id": "e085"
+   "id": "e087"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Thu"
+   ],
+   "time": "7:00 PM",
+   "endTime": "9:00 PM",
+   "title": "MOR+ Music Bingo",
+   "venue": "Middle James Brewing Pineville",
+   "area": "Pineville",
+   "zone": "nearby",
+   "tag": "Music Bingo",
+   "gameKind": "Music Bingo",
+   "host": "MOR+ Events & Entertainment",
+   "hostSrc": "https://www.eventbrite.com/e/mor-music-bingo-middle-james-brewing-pineville-tickets-1979495903534",
+   "note": "Throwback hits to current favorites. Eventbrite's next listed session is Thu Jan 7 (no Dec 17–31 dates).",
+   "url": "https://www.eventbrite.com/e/mor-music-bingo-middle-james-brewing-pineville-tickets-1979495903534",
+   "cat": "games",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "checked": "2026-12-21",
+   "id": "e088"
   },
   {
    "kind": "weekly",
@@ -2214,22 +2276,23 @@
     "Tue"
    ],
    "time": "7:00 PM",
-   "title": "Mixtape Music Trivia",
-   "venue": "Blackfinn Ameripub Ballantyne",
-   "area": "Ballantyne",
-   "cat": "games",
+   "endTime": "9:00 PM",
+   "title": "MOR+ Trivia",
+   "venue": "Middle James Brewing Pineville",
+   "area": "Pineville",
+   "zone": "nearby",
    "tag": "Trivia",
+   "gameKind": "General knowledge",
+   "host": "MOR+ Events & Entertainment",
+   "hostSrc": "https://www.eventbrite.com/e/mor-trivia-middle-james-brewing-pineville-tickets-1979483361019",
+   "note": "Teams up to 6; top 3 teams win prizes. Weekly food specials. Dec 22 is a National Lampoon's Christmas Vacation themed night (separate listing); Eventbrite's next regular session is Tue Dec 29.",
+   "url": "https://www.eventbrite.com/e/mor-trivia-middle-james-brewing-pineville-tickets-1979483361019",
+   "cat": "games",
    "price": "Free",
    "free": true,
-   "note": "Host: Bluz.",
-   "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
    "priceTier": "free",
-   "zone": "charlotte",
-   "gameKind": "Mixtape Music Trivia",
-   "host": "Mindless Minutia",
-   "id": "e086",
-   "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
+   "checked": "2026-12-21",
+   "id": "e089"
   },
   {
    "kind": "weekly",
@@ -2250,7 +2313,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e087"
+   "id": "e090"
   },
   {
    "kind": "weekly",
@@ -2271,7 +2334,7 @@
    "note": "Early-morning women's run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e088"
+   "id": "e091"
   },
   {
    "kind": "weekly",
@@ -2289,13 +2352,13 @@
    "priceTier": "free",
    "note": "At the store bar; lots of winners and prizes",
    "url": "https://www.eventbrite.com/e/monday-music-bingo-at-harris-teeter-riverbend-village-tickets-1980089463889",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "endTime": "8:00 PM",
    "gameKind": "Music Bingo",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/monday-music-bingo-at-harris-teeter-riverbend-village-tickets-1980089463889",
-   "id": "e089"
+   "id": "e092"
   },
   {
    "kind": "weekly",
@@ -2312,12 +2375,12 @@
    "free": true,
    "note": "Host: Born.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
-   "id": "e090",
+   "id": "e093",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -2335,12 +2398,12 @@
    "free": true,
    "note": "Host: Bluz.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
-   "id": "e091",
+   "id": "e094",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -2358,12 +2421,12 @@
    "free": true,
    "note": "Host: Hallie.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
-   "id": "e092",
+   "id": "e095",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -2381,12 +2444,12 @@
    "free": true,
    "note": "Host: Daniel.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
-   "id": "e093",
+   "id": "e096",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -2404,13 +2467,13 @@
    "free": true,
    "note": "Music bingo with DeeJay.",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "9:00 PM",
    "gameKind": "Music Bingo",
    "host": "DeeJay",
-   "id": "e094"
+   "id": "e097"
   },
   {
    "kind": "weekly",
@@ -2427,11 +2490,11 @@
    "free": true,
    "note": "Prizes for every bingo",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
-   "id": "e095"
+   "id": "e098"
   },
   {
    "kind": "weekly",
@@ -2446,17 +2509,17 @@
    "tag": "Music Bingo",
    "price": "Free",
    "free": true,
-   "note": "Hosted by Cappitoff Entertainment. Prizes each round. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates).",
+   "note": "Hosted by Cappitoff Entertainment. Prizes each round. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates). No Dec 31 session shown: organizer's Eventbrite page lists the next date as Thu Jan 7.",
    "url": "https://www.eventbrite.com/e/thursday-music-bingo-at-percent-tap-house-tickets-1980342487690",
    "kids": true,
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "nearby",
    "endTime": "9:00 PM",
    "gameKind": "Music Bingo",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/thursday-music-bingo-at-percent-tap-house-tickets-1980342487690",
-   "id": "e096"
+   "id": "e099"
   },
   {
    "kind": "weekly",
@@ -2474,11 +2537,11 @@
    "priceTier": "free",
    "note": "",
    "url": "https://vaultedoakbrewing.com/charlotte-vaulted-oak-brewing-happy-hours-specials",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "endTime": "9:00 PM",
-   "id": "e097"
+   "id": "e100"
   },
   {
    "kind": "weekly",
@@ -2495,12 +2558,12 @@
    "free": true,
    "note": "",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
-   "id": "e098",
+   "id": "e101",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -2519,11 +2582,11 @@
    "free": true,
    "priceTier": "free",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "gameKind": "Music Bingo",
    "host": "Mindless Minutia",
    "note": "Host: Kirsten.",
-   "id": "e099"
+   "id": "e102"
   },
   {
    "kind": "weekly",
@@ -2539,15 +2602,15 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "note": "4 rounds of name-that-tune; gift cards for top 3 teams. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates).",
+   "note": "4 rounds of name-that-tune; gift cards for top 3 teams. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates). No Dec 31 session shown: organizer's Eventbrite page lists the next date as Thu Jan 7.",
    "url": "https://www.eventbrite.com/e/thursday-music-trivia-at-kilted-buffalo-birkdale-tickets-1980341013280",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "nearby",
    "endTime": "10:30 PM",
    "gameKind": "Music trivia",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/thursday-music-trivia-at-kilted-buffalo-birkdale-tickets-1980341013280",
-   "id": "e100"
+   "id": "e103"
   },
   {
    "kind": "weekly",
@@ -2569,7 +2632,7 @@
    "url": "https://suffolkpunchbrewing.com/event/birkdale-music-trivia-10-cold-brew-martinis-all-day-4/",
    "checked": "2026-12-14",
    "gameKind": "Music trivia",
-   "id": "e101"
+   "id": "e104"
   },
   {
    "kind": "weekly",
@@ -2590,11 +2653,11 @@
    "note": "Weekly brewery run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e102"
+   "id": "e105"
   },
   {
    "kind": "weekly",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "days": [
     "Mon"
    ],
@@ -2610,7 +2673,7 @@
    "priceTier": "free",
    "note": "Monday Nerd Night at Resident Culture's Plaza Midwood taproom, with free pizza.",
    "url": "https://residentculturebrewing.com/events/",
-   "id": "e103"
+   "id": "e106"
   },
   {
    "kind": "weekly",
@@ -2632,7 +2695,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e104"
+   "id": "e107"
   },
   {
    "kind": "weekly",
@@ -2654,7 +2717,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e105"
+   "id": "e108"
   },
   {
    "kind": "weekly",
@@ -2674,28 +2737,7 @@
    "priceTier": "free",
    "note": "Wooden Robot's NoDa run club leaves The Chamber on Wednesdays, with 1, 2 or 3-mile routes.",
    "url": "https://woodenrobotbrewery.com/events/",
-   "id": "e106"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Tue"
-   ],
-   "time": "6:30 PM",
-   "title": "OMB Run Club",
-   "venue": "Olde Mecklenburg Brewery",
-   "area": "Lower South End",
-   "cat": "outdoors",
-   "tag": "Run Club",
-   "price": "Free",
-   "free": true,
-   "note": "",
-   "url": "https://www.axios.com/local/charlotte/2026/08/21/charlotte-run-clubs-and-walking-groups-to-join",
-   "checked": "2026-12-07",
-   "priceTier": "free",
-   "zone": "charlotte",
-   "outdoor": true,
-   "id": "e107"
+   "id": "e109"
   },
   {
    "kind": "weekly",
@@ -2716,7 +2758,28 @@
    "url": "https://www.folksociety.org/",
    "checked": "2026-12-17",
    "endTime": "12:00 PM",
-   "id": "e108"
+   "id": "e110"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Tue"
+   ],
+   "time": "6:30 PM",
+   "title": "OMB Run Club",
+   "venue": "Olde Mecklenburg Brewery",
+   "area": "Lower South End",
+   "cat": "outdoors",
+   "tag": "Run Club",
+   "price": "Free",
+   "free": true,
+   "note": "",
+   "url": "https://www.axios.com/local/charlotte/2026/08/21/charlotte-run-clubs-and-walking-groups-to-join",
+   "checked": "2026-12-07",
+   "priceTier": "free",
+   "zone": "charlotte",
+   "outdoor": true,
+   "id": "e111"
   },
   {
    "kind": "weekly",
@@ -2737,7 +2800,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "9:30 PM",
-   "id": "e109"
+   "id": "e112"
   },
   {
    "kind": "weekly",
@@ -2759,7 +2822,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "8:30 PM",
-   "id": "e110"
+   "id": "e113"
   },
   {
    "kind": "weekly",
@@ -2783,7 +2846,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8db15336204e08fbb70ac5",
    "checked": "2026-12-14",
    "endTime": "7:00 PM",
-   "id": "e111"
+   "id": "e114"
   },
   {
    "kind": "weekly",
@@ -2807,7 +2870,7 @@
    "note": "Kids read aloud to a volunteer therapy dog.",
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a2b0e97caf9343600625d65",
    "checked": "2026-12-14",
-   "id": "e112"
+   "id": "e115"
   },
   {
    "kind": "weekly",
@@ -2831,7 +2894,7 @@
    ],
    "endTime": "6:00 PM",
    "ages": "5–11",
-   "id": "e113"
+   "id": "e116"
   },
   {
    "kind": "weekly",
@@ -2868,7 +2931,7 @@
      "10:30 AM"
     ]
    },
-   "id": "e114"
+   "id": "e117"
   },
   {
    "kind": "weekly",
@@ -2893,7 +2956,7 @@
    ],
    "endTime": "4:00 PM",
    "ages": "5–12",
-   "id": "e115"
+   "id": "e118"
   },
   {
    "kind": "weekly",
@@ -2917,7 +2980,7 @@
    ],
    "endTime": "7:30 PM",
    "ages": "K–5",
-   "id": "e116"
+   "id": "e119"
   },
   {
    "kind": "weekly",
@@ -2938,7 +3001,7 @@
    "note": "Weekly social run from Percent Tap House in Harrisburg.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e117"
+   "id": "e120"
   },
   {
    "kind": "weekly",
@@ -2959,7 +3022,7 @@
    "note": "Weekly evening run from Waterbean Coffee.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e118"
+   "id": "e121"
   },
   {
    "kind": "weekly",
@@ -2987,7 +3050,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a838c1236204e08fbb52479",
    "checked": "2026-12-14",
    "endTime": "3:00 PM",
-   "id": "e119"
+   "id": "e122"
   },
   {
    "kind": "weekly",
@@ -3008,7 +3071,7 @@
    "note": "Weekly evening run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e120"
+   "id": "e123"
   },
   {
    "kind": "weekly",
@@ -3032,7 +3095,7 @@
    ],
    "endTime": "2:45 PM",
    "ages": "3–5",
-   "id": "e121"
+   "id": "e124"
   },
   {
    "kind": "weekly",
@@ -3055,7 +3118,7 @@
    "kids": true,
    "kidsOnly": true,
    "endTime": "11:45 AM",
-   "id": "e122"
+   "id": "e125"
   },
   {
    "kind": "weekly",
@@ -3079,7 +3142,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/690b9bca0562322f002ec805",
    "checked": "2026-12-14",
    "endTime": "11:45 AM",
-   "id": "e123"
+   "id": "e126"
   },
   {
    "kind": "weekly",
@@ -3103,7 +3166,7 @@
    "kidsOnly": true,
    "endTime": "11:30 AM",
    "ages": "3–5",
-   "id": "e124"
+   "id": "e127"
   },
   {
    "kind": "weekly",
@@ -3127,7 +3190,7 @@
    "kidsOnly": true,
    "ages": "3–5",
    "note": "No session Dec 2.",
-   "id": "e125"
+   "id": "e128"
   },
   {
    "kind": "weekly",
@@ -3150,7 +3213,7 @@
    "kids": true,
    "kidsOnly": true,
    "ages": "3–5",
-   "id": "e126",
+   "id": "e129",
    "note": "Library calendar shows no sessions after Wed Dec 16 for now (winter break; January dates not yet posted)."
   },
   {
@@ -3176,7 +3239,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6aa8264156fe62004a2fb795",
    "checked": "2026-12-14",
    "endTime": "12:00 PM",
-   "id": "e127"
+   "id": "e130"
   },
   {
    "kind": "weekly",
@@ -3194,11 +3257,11 @@
    "priceTier": "free",
    "note": "General knowledge trivia game night",
    "url": "https://hopclt.com/trivia-nights-charlotte",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "nearby",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
-   "id": "e128"
+   "id": "e131"
   },
   {
    "kind": "weekly",
@@ -3219,7 +3282,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e129"
+   "id": "e132"
   },
   {
    "kind": "weekly",
@@ -3240,7 +3303,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e130"
+   "id": "e133"
   },
   {
    "kind": "weekly",
@@ -3261,7 +3324,7 @@
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
    "outdoor": true,
-   "id": "e131"
+   "id": "e134"
   },
   {
    "kind": "weekly",
@@ -3282,7 +3345,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e132"
+   "id": "e135"
   },
   {
    "kind": "weekly",
@@ -3303,7 +3366,7 @@
    "note": "Weekly brewery run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e133"
+   "id": "e136"
   },
   {
    "kind": "weekly",
@@ -3325,7 +3388,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e134"
+   "id": "e137"
   },
   {
    "kind": "weekly",
@@ -3346,7 +3409,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e135"
+   "id": "e138"
   },
   {
    "kind": "weekly",
@@ -3367,7 +3430,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e136"
+   "id": "e139"
   },
   {
    "kind": "weekly",
@@ -3388,7 +3451,7 @@
    "url": "https://lastminuteclt.com/events/rumbao-salsa-saturdays-viva",
    "checked": "2026-12-17",
    "endTime": "12:00 PM",
-   "id": "e137"
+   "id": "e140"
   },
   {
    "kind": "weekly",
@@ -3409,7 +3472,7 @@
    "note": "1-hour class; includes a 6 oz kombucha. Listed through Dec 20, so last session Sat Dec 19.",
    "url": "https://www.charlotteonthecheap.com/lenny-boy-brewing/",
    "checked": "2026-12-14",
-   "id": "e138"
+   "id": "e141"
   },
   {
    "kind": "weekly",
@@ -3435,7 +3498,7 @@
    "kids": true,
    "kidsOnly": true,
    "ages": "5–12",
-   "id": "e139"
+   "id": "e142"
   },
   {
    "kind": "weekly",
@@ -3459,7 +3522,7 @@
    "kids": true,
    "kidsOnly": true,
    "ages": "5–12",
-   "id": "e140"
+   "id": "e143"
   },
   {
    "kind": "weekly",
@@ -3486,11 +3549,11 @@
    "note": "Bring a book and read quietly together; listed daily.",
    "url": "https://www.charlotteonthecheap.com/edge-city-brewery/",
    "checked": "2026-12-07",
-   "id": "e141"
+   "id": "e144"
   },
   {
    "cat": "games",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "kind": "weekly",
    "days": [
     "Wed"
@@ -3508,7 +3571,7 @@
    "gameKind": "Music Bingo",
    "free": false,
    "priceTier": "varies",
-   "id": "e142"
+   "id": "e145"
   },
   {
    "kind": "weekly",
@@ -3529,7 +3592,7 @@
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e143"
+   "id": "e146"
   },
   {
    "kind": "weekly",
@@ -3547,11 +3610,11 @@
    "free": true,
    "note": "4–8 rotating trucks in the lot next to Hi-Wire, 340 W. Tremont Ave. Year-round. The week's lineup goes up on Instagram @southendfoodtruckfriday.",
    "url": "https://www.cltbucketlist.com/events/south-end-food-truck-friday",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "outdoor": true,
-   "id": "e144"
+   "id": "e147"
   },
   {
    "kind": "weekly",
@@ -3573,7 +3636,7 @@
    "zone": "charlotte",
    "outdoor": true,
    "endTime": "1:00 PM",
-   "id": "e145"
+   "id": "e148"
   },
   {
    "kind": "weekly",
@@ -3596,7 +3659,7 @@
    "kids": true,
    "kidsOnly": true,
    "endTime": "11:45 AM",
-   "id": "e146"
+   "id": "e149"
   },
   {
    "kind": "weekly",
@@ -3620,7 +3683,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a7369d6a5e5f025a9ce672e",
    "checked": "2026-12-14",
    "endTime": "11:30 AM",
-   "id": "e147"
+   "id": "e150"
   },
   {
    "kind": "weekly",
@@ -3641,7 +3704,7 @@
    "note": "Weekly brewery run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-24",
-   "id": "e148"
+   "id": "e151"
   },
   {
    "kind": "weekly",
@@ -3662,7 +3725,7 @@
    "url": "https://www.mariposaclt.com/",
    "checked": "2026-12-14",
    "endTime": "4:00 PM",
-   "id": "e149"
+   "id": "e152"
   },
   {
    "kind": "weekly",
@@ -3683,7 +3746,7 @@
    "note": "Sunday-morning social run.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-07",
-   "id": "e150"
+   "id": "e153"
   },
   {
    "kind": "weekly",
@@ -3700,12 +3763,12 @@
    "free": true,
    "note": "Host: Matthew.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e151",
+   "id": "e154",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3723,12 +3786,12 @@
    "free": true,
    "note": "Host: Swan.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "nearby",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e152",
+   "id": "e155",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3746,12 +3809,12 @@
    "free": true,
    "note": "Host: Kirsten.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "region",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e153",
+   "id": "e156",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3769,12 +3832,12 @@
    "free": true,
    "note": "Host: Kate.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e154",
+   "id": "e157",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3792,12 +3855,12 @@
    "free": true,
    "note": "Host: Domenic.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e155",
+   "id": "e158",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3815,12 +3878,12 @@
    "free": true,
    "note": "Host: Kristen.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e156",
+   "id": "e159",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3838,12 +3901,12 @@
    "free": true,
    "note": "Host: Leonie.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "region",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e157",
+   "id": "e160",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3861,12 +3924,12 @@
    "free": true,
    "note": "Host: Kristen.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Survey Says",
    "host": "Mindless Minutia",
-   "id": "e158",
+   "id": "e161",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -3885,13 +3948,13 @@
    "priceTier": "free",
    "note": "Free to play; prizes for top 3 teams.",
    "url": "https://www.eventbrite.com/e/wednesday-survey-showdown-at-kilted-buffalo-birkdale-tickets-1979929000940",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "nearby",
    "endTime": "10:30 PM",
    "gameKind": "Survey Says",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/wednesday-survey-showdown-at-kilted-buffalo-birkdale-tickets-1979929000940",
-   "id": "e159"
+   "id": "e162"
   },
   {
    "kind": "weekly",
@@ -3909,36 +3972,13 @@
    "free": true,
    "priceTier": "free",
    "url": "https://www.eventbrite.com/e/wednesday-survey-showdown-at-kilted-buffalo-plaza-midwood-tickets-1998303868664",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "9:00 PM",
    "gameKind": "Survey Says",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/wednesday-survey-showdown-at-kilted-buffalo-plaza-midwood-tickets-1998303868664",
    "note": "Family-Feud-style team game based on real survey answers; free to play, prizes for top 3 teams.",
-   "id": "e160"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Thu"
-   ],
-   "time": "7:00 PM",
-   "title": "TRINGO: Music Trivia + Music Bingo",
-   "venue": "Stooges Pub & Grill",
-   "area": "Mint Hill",
-   "cat": "games",
-   "tag": "Music Bingo",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "A music trivia round, then music bingo. 99-cent wings all night",
-   "url": "https://www.charlotteonthecheap.com/stooges-pub-grill/",
-   "checked": "2026-12-21",
-   "zone": "nearby",
-   "endTime": "10:00 PM",
-   "gameKind": "Music Bingo",
-   "host": "DJ D-Rock",
-   "id": "e161"
+   "id": "e163"
   },
   {
    "kind": "weekly",
@@ -3962,7 +4002,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/69f8ce8f5a8c322f03c70485",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e162"
+   "id": "e164"
   },
   {
    "kind": "weekly",
@@ -3984,7 +4024,7 @@
    "url": "https://jameskpolk.net/events.html",
    "checked": "2026-12-14",
    "kids": true,
-   "id": "e163"
+   "id": "e165"
   },
   {
    "kind": "weekly",
@@ -4001,12 +4041,12 @@
    "free": true,
    "note": "",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Themed",
    "host": "Mindless Minutia",
-   "id": "e164",
+   "id": "e166",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4024,12 +4064,12 @@
    "free": true,
    "note": "Host: Devin.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Themed",
    "host": "Mindless Minutia",
-   "id": "e165",
+   "id": "e167",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4047,13 +4087,35 @@
    "free": true,
    "note": "",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "Themed",
    "host": "Mindless Minutia",
-   "id": "e166",
+   "id": "e168",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Wed"
+   ],
+   "time": "7:00 PM",
+   "title": "Themed Trivia",
+   "venue": "Triple C Brewing",
+   "area": "Wesley Heights",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Trivia",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://triplecbrewing.com/live-music-events",
+   "checked": "2026-12-28",
+   "gameKind": "Themed",
+   "note": "Themes: Dec 30 Sabrina Carpenter; Jan 6 Friends. Free to play, 7–9 PM.",
+   "endTime": "9:00 PM",
+   "id": "e169"
   },
   {
    "kind": "weekly",
@@ -4073,7 +4135,7 @@
    "url": "https://www.charlotteonthecheap.com/lost-worlds-brewing-metropolitan/",
    "checked": "2026-12-21",
    "zone": "charlotte",
-   "id": "e167"
+   "id": "e170"
   },
   {
    "kind": "weekly",
@@ -4097,7 +4159,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a981836341bb11431ee7714",
    "checked": "2026-12-14",
    "endTime": "11:00 AM",
-   "id": "e168"
+   "id": "e171"
   },
   {
    "kind": "weekly",
@@ -4119,7 +4181,8 @@
    "checked": "2026-12-14",
    "kids": true,
    "kidsOnly": true,
-   "id": "e169"
+   "id": "e172",
+   "note": ""
   },
   {
    "kind": "weekly",
@@ -4142,7 +4205,7 @@
    "kids": true,
    "kidsOnly": true,
    "endTime": "10:00 AM",
-   "id": "e170"
+   "id": "e173"
   },
   {
    "kind": "weekly",
@@ -4167,7 +4230,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a837fd560ccaf01c01ee97d",
    "checked": "2026-12-14",
    "endTime": "12:00 PM",
-   "id": "e171"
+   "id": "e174"
   },
   {
    "kind": "weekly",
@@ -4184,14 +4247,14 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "ages": "2–3",
+   "ages": "19–36 months",
    "kidsOnly": true,
    "kids": true,
    "note": "On winter break: no December sessions on the library calendar; resumes Tue Jan 5, 2027.",
    "url": "https://cmlibrary.bibliocommons.com/v2/events/69ff8f5cf56bd86e00aea1c3",
    "checked": "2026-12-14",
    "endTime": "10:30 AM",
-   "id": "e172"
+   "id": "e175"
   },
   {
    "kind": "weekly",
@@ -4215,7 +4278,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6ad6481ae9f71840dd726a39",
    "checked": "2026-12-14",
    "endTime": "10:45 AM",
-   "id": "e173"
+   "id": "e176"
   },
   {
    "kind": "weekly",
@@ -4239,7 +4302,7 @@
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a71ff7088e9bf28003566e6",
    "checked": "2026-12-14",
    "endTime": "10:30 AM",
-   "id": "e174"
+   "id": "e177"
   },
   {
    "kind": "weekly",
@@ -4267,7 +4330,7 @@
     "10:30 AM"
    ],
    "endTime": "10:00 AM",
-   "id": "e175"
+   "id": "e178"
   },
   {
    "kind": "weekly",
@@ -4291,7 +4354,30 @@
    "kidsOnly": true,
    "endTime": "11:30 AM",
    "ages": "19–35 months",
-   "id": "e176"
+   "id": "e179"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Thu"
+   ],
+   "time": "7:00 PM",
+   "title": "TRINGO: Music Trivia + Music Bingo",
+   "venue": "Stooges Pub & Grill",
+   "area": "Mint Hill",
+   "cat": "games",
+   "tag": "Music Bingo",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "A music trivia round, then music bingo. 99-cent wings all night",
+   "url": "https://www.charlotteonthecheap.com/stooges-pub-grill/",
+   "checked": "2026-12-21",
+   "zone": "nearby",
+   "endTime": "10:00 PM",
+   "gameKind": "Music Bingo",
+   "host": "DJ D-Rock",
+   "id": "e180"
   },
   {
    "kind": "weekly",
@@ -4312,7 +4398,7 @@
    "note": "Thursday 6:30 PM run from the taproom. No run Dec 24 (closed Christmas Eve); NYE edition Thu Dec 31 at 4:30 PM.",
    "url": "https://www.charlotterunningclub.org/Run-Clubs",
    "checked": "2026-12-14",
-   "id": "e177"
+   "id": "e181"
   },
   {
    "kind": "weekly",
@@ -4330,13 +4416,13 @@
    "note": "General knowledge: 4 rounds of 11 questions (10 one-pointers plus a 2-point bonus). Beer, food, prizes. Host: George.",
    "url": "https://triplecbrewing.com/live-music-events",
    "dogs": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:00 PM",
-   "id": "e178",
+   "id": "e182",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4352,16 +4438,16 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "Mindless Minutia general knowledge trivia, 4 rounds starting at 7 PM sharp; top 3 teams win brewery prizes. Themed trivia on the last Monday of each month. Host: Shawn.",
+   "note": "Mindless Minutia general knowledge trivia, 4 rounds starting at 7 PM sharp; top 3 teams win brewery prizes. Themed trivia on the last Monday of each month. Host: Shawn. Hosted by Dave Chase.",
    "url": "https://divinebarrel.com/dbb-events/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "10:00 PM",
    "hostSrc": "https://divinebarrel.com/dbb-events/",
-   "id": "e179"
+   "id": "e183"
   },
   {
    "kind": "weekly",
@@ -4378,12 +4464,12 @@
    "free": true,
    "note": "Host: Matthew.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e180",
+   "id": "e184",
    "endTime": "9:00 PM",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
@@ -4403,12 +4489,12 @@
    "note": "Host: Madison.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
    "kids": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e181",
+   "id": "e185",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4426,14 +4512,14 @@
    "free": true,
    "note": "Prizes for winners.",
    "url": "https://www.eventbrite.com/e/monday-trivia-at-suffolk-punch-brewing-southend-tickets-1980088028596",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/monday-trivia-at-suffolk-punch-brewing-southend-tickets-1980088028596",
-   "id": "e182"
+   "id": "e186"
   },
   {
    "kind": "weekly",
@@ -4450,12 +4536,12 @@
    "free": true,
    "note": "Host: Kirsten.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "nearby",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e183",
+   "id": "e187",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4472,15 +4558,15 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "note": "4 rounds; prizes for top 3 teams.",
+   "note": "4 rounds; prizes for top 3 teams. No Dec 28 session shown: organizer's Eventbrite page lists the next date as Mon Jan 4.",
    "url": "https://www.eventbrite.com/e/monday-trivia-at-kilted-buffalo-plaza-midwood-tickets-1979509188269",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/monday-trivia-at-kilted-buffalo-plaza-midwood-tickets-1979509188269",
-   "id": "e184"
+   "id": "e188"
   },
   {
    "kind": "weekly",
@@ -4498,13 +4584,13 @@
    "free": true,
    "note": "Free to play, prizes for winners. Host: Jenna.",
    "url": "https://www.charlotteonthecheap.com/rhino-market/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "id": "e185"
+   "id": "e189"
   },
   {
    "kind": "weekly",
@@ -4525,8 +4611,8 @@
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "checked": "2026-12-24",
-   "id": "e186",
+   "checked": "2026-12-28",
+   "id": "e190",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4544,13 +4630,13 @@
    "free": true,
    "note": "Host: Gerardo.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:00 PM",
-   "id": "e187",
+   "id": "e191",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4568,12 +4654,12 @@
    "free": true,
    "note": "Prizes for winning teams Host: Carlos.",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e188",
+   "id": "e192",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4589,15 +4675,15 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "Mindless Minutia trivia every Tuesday. Host: Ryce.",
+   "note": "Mindless Minutia trivia every Tuesday. Host: Ryce. On break until Jan 12, 2027 (per HOP CLT).",
    "url": "https://hopclt.com/trivia-nights-charlotte",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:30 PM",
-   "id": "e189",
+   "id": "e193",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4615,13 +4701,13 @@
    "free": true,
    "note": "Top 3 teams win Hi-Wire gift cards. $5 pints. Host: Kelley.",
    "url": "https://www.charlotteonthecheap.com/hi-wire-brewing/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:00 PM",
-   "id": "e190",
+   "id": "e194",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4639,12 +4725,12 @@
    "free": true,
    "note": "",
    "url": "https://vaultedoakbrewing.com/charlotte-vaulted-oak-brewing-happy-hours-specials",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
-   "id": "e191"
+   "id": "e195"
   },
   {
    "kind": "weekly",
@@ -4661,12 +4747,12 @@
    "free": true,
    "note": "Host: Cal.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e192",
+   "id": "e196",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4684,12 +4770,12 @@
    "free": true,
    "note": "Host: Mackie.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e193",
+   "id": "e197",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4707,11 +4793,11 @@
    "free": true,
    "note": "Weekly Tuesday trivia at 7 PM; special themed trivia nights throughout the year.",
    "url": "https://woodenrobotbrewery.com/events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
-   "id": "e194",
+   "id": "e198",
    "endTime": "10:00 PM"
   },
   {
@@ -4729,12 +4815,12 @@
    "free": true,
    "note": "Host: Evan.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e195",
+   "id": "e199",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4753,11 +4839,11 @@
    "priceTier": "free",
    "note": "Host: Mike.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e196",
+   "id": "e200",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4776,13 +4862,13 @@
    "priceTier": "free",
    "note": "4 rounds; prizes for top 3 teams",
    "url": "https://www.eventbrite.com/e/tuesday-trivia-at-small-bar-matthews-tickets-1980089975419",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "nearby",
    "endTime": "9:00 PM",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/tuesday-trivia-at-small-bar-matthews-tickets-1980089975419",
-   "id": "e197"
+   "id": "e201"
   },
   {
    "kind": "weekly",
@@ -4803,8 +4889,8 @@
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "checked": "2026-12-24",
-   "id": "e198",
+   "checked": "2026-12-28",
+   "id": "e202",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4826,8 +4912,8 @@
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "checked": "2026-12-24",
-   "id": "e199",
+   "checked": "2026-12-28",
+   "id": "e203",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4845,12 +4931,12 @@
    "free": true,
    "note": "Host: Tyler.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e200",
+   "id": "e204",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4868,12 +4954,12 @@
    "free": true,
    "note": "Host: Carlos.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e201",
+   "id": "e205",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4892,13 +4978,13 @@
    "priceTier": "free",
    "note": "At the store bar; 4 rounds, prizes for winners",
    "url": "https://www.eventbrite.com/e/wednesday-trivia-at-harris-teeter-riverbend-village-tickets-1980090973404",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "endTime": "8:00 PM",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/wednesday-trivia-at-harris-teeter-riverbend-village-tickets-1980090973404",
-   "id": "e202"
+   "id": "e206"
   },
   {
    "kind": "weekly",
@@ -4915,12 +5001,12 @@
    "free": true,
    "note": "Host: Chad.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e203",
+   "id": "e207",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4938,11 +5024,11 @@
    "free": true,
    "note": "In the Canteen backroom",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "host": "Triple J",
-   "id": "e204"
+   "id": "e208"
   },
   {
    "kind": "weekly",
@@ -4959,13 +5045,13 @@
    "free": true,
    "note": "Host: Dave.",
    "url": "https://residentculturebrewing.com/events/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:00 PM",
-   "id": "e205",
+   "id": "e209",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -4983,12 +5069,12 @@
    "free": true,
    "note": "Host: Jenna.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e206",
+   "id": "e210",
    "endTime": "9:00 PM",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
@@ -5007,12 +5093,12 @@
    "free": true,
    "note": "Host: Matthew.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e207",
+   "id": "e211",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5030,12 +5116,12 @@
    "free": true,
    "note": "Host: Phil.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e208",
+   "id": "e212",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5053,12 +5139,12 @@
    "free": true,
    "note": "Host: Courtney.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e209",
+   "id": "e213",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5076,12 +5162,12 @@
    "free": true,
    "note": "Host: Swan.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e210",
+   "id": "e214",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5099,12 +5185,12 @@
    "free": true,
    "note": "Host: Nate.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e211",
+   "id": "e215",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5122,12 +5208,12 @@
    "free": true,
    "note": "Host: Chris.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e212",
+   "id": "e216",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5146,13 +5232,13 @@
    "note": "Trivia starts around 7:30 PM; half-off wine bottles from 4 PM. Host: Carlos.",
    "url": "https://www.charlotteonthecheap.com/town-brewing/",
    "kids": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:30 PM",
-   "id": "e213",
+   "id": "e217",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5170,12 +5256,12 @@
    "free": true,
    "note": "Host: Hailey.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e214",
+   "id": "e218",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5201,7 +5287,7 @@
    "hostSrc": "https://www.eventbrite.com/e/wednesday-trivia-at-suffolk-punch-brewing-birkdale-tickets-1980344531804",
    "endTime": "8:00 PM",
    "kids": true,
-   "id": "e215"
+   "id": "e219"
   },
   {
    "kind": "weekly",
@@ -5218,12 +5304,12 @@
    "free": true,
    "note": "Host: Emily.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e216",
+   "id": "e220",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5242,14 +5328,14 @@
    "priceTier": "free",
    "note": "General knowledge, 4 rounds; gift cards for top 3 teams ($25/$15/$10). Dogs welcome (dog bar). Eventbrite's next listed session is Thu Dec 31 (no Dec 24 date).",
    "url": "https://www.eventbrite.com/e/thursday-trivia-at-lucky-dog-bark-brew-charlotte-tickets-1980344380351",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "dogs": true,
    "hostSrc": "https://www.eventbrite.com/e/thursday-trivia-at-lucky-dog-bark-brew-charlotte-tickets-1980344380351",
    "endTime": "8:30 PM",
-   "id": "e217"
+   "id": "e221"
   },
   {
    "kind": "weekly",
@@ -5267,12 +5353,12 @@
    "note": "Host: George.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
    "kids": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e218",
+   "id": "e222",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5288,13 +5374,13 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "Taproom Trivia: 4 rounds, free to play; top 3 teams win prizes.",
+   "note": "Taproom Trivia: 4 rounds, free to play; top 3 teams win prizes. Taproom Trivia still on the calendar for Thu Dec 31.",
    "url": "https://sugarcreekbrewing.com/event-calendar/",
    "kids": true,
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
-   "id": "e219",
+   "id": "e223",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/thursday-trivia-at-sugar-creek-brewing-company-tickets-1988965000859",
@@ -5315,13 +5401,13 @@
    "free": true,
    "note": "Prizes 1st–4th, food truck, $6 Guinness. Host: Carlos.",
    "url": "https://hopclt.com/trivia-nights-charlotte",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "endTime": "9:00 PM",
-   "id": "e220",
+   "id": "e224",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5337,16 +5423,16 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "4 rounds; gift cards for top 3 teams. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates).",
+   "note": "4 rounds; gift cards for top 3 teams. Eventbrite's next listed session is Thu Jan 7 (no Dec 24 or Dec 31 dates). No Dec 31 session shown: organizer's Eventbrite page lists the next date as Thu Jan 7.",
    "url": "https://www.eventbrite.com/e/thursday-trivia-at-armored-cow-brewing-co-tickets-1980341371351",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Cappitoff Entertainment",
    "hostSrc": "https://www.eventbrite.com/e/thursday-trivia-at-armored-cow-brewing-co-tickets-1980341371351",
    "endTime": "9:00 PM",
-   "id": "e221"
+   "id": "e225"
   },
   {
    "kind": "weekly",
@@ -5363,12 +5449,12 @@
    "free": true,
    "note": "Host: Jacob.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e222",
+   "id": "e226",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5386,12 +5472,12 @@
    "free": true,
    "note": "Host: Matthew.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e223",
+   "id": "e227",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5409,11 +5495,11 @@
    "free": true,
    "note": "Weekly Thursday trivia at 7 PM in The Chamber; special themed trivia nights throughout the year.",
    "url": "https://woodenrobotbrewery.com/events/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
-   "id": "e224",
+   "id": "e228",
    "endTime": "10:00 PM"
   },
   {
@@ -5431,12 +5517,12 @@
    "free": true,
    "note": "Host: Shawn.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e225",
+   "id": "e229",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5454,12 +5540,12 @@
    "free": true,
    "note": "Host: Born.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e226",
+   "id": "e230",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5477,12 +5563,12 @@
    "free": true,
    "note": "Host: Tyler.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e227",
+   "id": "e231",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5500,12 +5586,12 @@
    "free": true,
    "note": "Host: Devin.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e228",
+   "id": "e232",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5525,10 +5611,10 @@
    "priceTier": "free",
    "note": "Host: Shawn.",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
-   "id": "e229",
+   "id": "e233",
    "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia"
   },
   {
@@ -5547,11 +5633,80 @@
    "free": true,
    "priceTier": "free",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "gameKind": "General knowledge",
    "host": "Mindless Minutia",
    "note": "Host: Tim O.",
-   "id": "e230"
+   "id": "e234"
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Tue"
+   ],
+   "time": "7:00 PM",
+   "title": "Trivia Night",
+   "venue": "Mother's Comfort Food & Cocktails",
+   "area": "Park Road",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Trivia",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "checked": "2026-12-28",
+   "gameKind": "General knowledge",
+   "host": "Mindless Minutia",
+   "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "id": "e235",
+   "note": ""
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Tue"
+   ],
+   "time": "8:00 PM",
+   "title": "Trivia Night",
+   "venue": "Small Bar Morehead",
+   "area": "Wesley Heights",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Trivia",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "checked": "2026-12-28",
+   "gameKind": "General knowledge",
+   "host": "Mindless Minutia",
+   "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "id": "e236",
+   "note": ""
+  },
+  {
+   "kind": "weekly",
+   "days": [
+    "Wed"
+   ],
+   "time": "8:00 PM",
+   "title": "Trivia Night",
+   "venue": "Small Bar NoDa",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "Trivia",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "checked": "2026-12-28",
+   "gameKind": "General knowledge",
+   "host": "Mindless Minutia",
+   "hostSrc": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
+   "id": "e237",
+   "note": ""
   },
   {
    "kind": "weekly",
@@ -5572,7 +5727,7 @@
    "note": "1.5- or 3-mile routes from outside the Overlook Barn, Nov 11–Mar 10. No runs Dec 23 or Dec 30. Six runs earn a free 5K/10K entry. Parking $13.",
    "url": "https://whitewater.org/winter-at-whitewater/",
    "checked": "2026-12-14",
-   "id": "e231"
+   "id": "e238"
   },
   {
    "kind": "weekly",
@@ -5593,7 +5748,7 @@
    "note": "All-levels vinyasa with SJ Jones, then a self-guided gallery visit. Bring your own mat.",
    "url": "https://ganttcenter.org/calendar/yoga-on-the-rooftop/",
    "checked": "2026-12-14",
-   "id": "e232"
+   "id": "e239"
   },
   {
    "kind": "weekly",
@@ -5616,7 +5771,7 @@
    "checked": "2026-12-14",
    "kids": true,
    "kidsOnly": true,
-   "id": "e233"
+   "id": "e240"
   },
   {
    "kind": "dated",
@@ -5637,7 +5792,7 @@
    "area": "Uptown",
    "note": "Free for ages 18 and under",
    "url": "https://mintmuseum.org/exhibitions",
-   "id": "e234"
+   "id": "e241"
   },
   {
    "kind": "dated",
@@ -5658,7 +5813,7 @@
    "area": "Myers Park",
    "note": "Free for ages 18 and under",
    "url": "https://mintmuseum.org/exhibitions",
-   "id": "e235"
+   "id": "e242"
   },
   {
    "kind": "dated",
@@ -5675,11 +5830,11 @@
    "note": "Closed Mondays",
    "url": "https://www.ganttcenter.org/exhibitions",
    "ongoing": true,
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "varies",
    "zone": "charlotte",
    "unconfirmedTime": true,
-   "id": "e236"
+   "id": "e243"
   },
   {
    "kind": "dated",
@@ -5700,7 +5855,7 @@
    "url": "https://mintmuseum.org/exhibitions",
    "ongoing": true,
    "unconfirmedTime": true,
-   "id": "e237"
+   "id": "e244"
   },
   {
    "kind": "dated",
@@ -5717,11 +5872,11 @@
    "note": "Closed Mondays",
    "url": "https://www.ganttcenter.org/exhibitions",
    "ongoing": true,
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "varies",
    "zone": "charlotte",
    "unconfirmedTime": true,
-   "id": "e238"
+   "id": "e245"
   },
   {
    "kind": "dated",
@@ -5738,11 +5893,11 @@
    "note": "Closed Mondays",
    "url": "https://www.ganttcenter.org/exhibitions",
    "ongoing": true,
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "varies",
    "zone": "charlotte",
    "unconfirmedTime": true,
-   "id": "e239"
+   "id": "e246"
   },
   {
    "kind": "dated",
@@ -5763,7 +5918,7 @@
    "url": "https://mintmuseum.org/exhibitions",
    "ongoing": true,
    "unconfirmedTime": true,
-   "id": "e240"
+   "id": "e247"
   },
   {
    "kind": "dated",
@@ -5784,7 +5939,7 @@
    "priceTier": "varies",
    "zone": "charlotte",
    "unconfirmedTime": true,
-   "id": "e241"
+   "id": "e248"
   },
   {
    "kind": "dated",
@@ -5805,7 +5960,7 @@
    "url": "https://mintmuseum.org/exhibitions",
    "ongoing": true,
    "unconfirmedTime": true,
-   "id": "e242"
+   "id": "e249"
   },
   {
    "kind": "dated",
@@ -5815,7 +5970,7 @@
    "free": false,
    "note": "Discovery Place's 45th-anniversary exhibit. Included with admission",
    "zone": "charlotte",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "varies",
    "start": "2026-10-24",
    "end": "2027-01-17",
@@ -5827,7 +5982,7 @@
    "ongoing": true,
    "kids": true,
    "unconfirmedTime": true,
-   "id": "e243"
+   "id": "e250"
   },
   {
    "kind": "dated",
@@ -5852,7 +6007,7 @@
    "checked": "2026-12-14",
    "kids": true,
    "kidsOnly": true,
-   "id": "e245"
+   "id": "e251"
   },
   {
    "kind": "dated",
@@ -5870,11 +6025,11 @@
    "priceTier": "free",
    "note": "250,000+ lights, free Santa visits nightly. 5:30–9 PM Sun–Thu, to 10 PM Fri–Sat; closed Thanksgiving, Christmas Eve and Christmas Day. Winterland Express train and carousel $3 each.",
    "url": "https://www.charlotteonthecheap.com/kannapolis-christmas/",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "outdoor": true,
    "kids": true,
    "season": "holidays",
-   "id": "e246"
+   "id": "e252"
   },
   {
    "kind": "dated",
@@ -5899,7 +6054,7 @@
    "checked": "2026-12-14",
    "kids": true,
    "kidsOnly": true,
-   "id": "e247"
+   "id": "e253"
   },
   {
    "kind": "dated",
@@ -5918,11 +6073,11 @@
    "priceTier": "ticketed",
    "note": "Outdoor rink (12–10 PM weekdays, 10 AM–10 PM weekends) plus the free illuminated Winter Trail (5:30–10 PM) and the Winter Market at the Overlook Barn (5–9 PM). Season runs mid-November to mid-February. Parking $13.",
    "url": "https://whitewater.org/winter-at-whitewater/",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "outdoor": true,
    "kids": true,
-   "season": "holidays",
-   "id": "e248"
+   "season": "winter",
+   "id": "e254"
   },
   {
    "kind": "dated",
@@ -5951,10 +6106,10 @@
    "kids": true,
    "ongoing": true,
    "season": "holidays",
-   "note": "Winter play: sock skating rink, indoor snowball area, ice block building, Arctic animals. Daily science shows (10 AM, 2 PM) and Wintersville storytime (11 AM, 3 PM). Closed Mondays except Dec 21 and Dec 28. Museum closes Jan 4, 2027 for renovation (reopens spring 2027).",
+   "note": "Winter play: sock skating rink, indoor snowball area, ice block building, Arctic animals. Daily science shows (10 AM, 2 PM) and Wintersville storytime (11 AM, 3 PM). Closed Mondays except Dec 21 and Dec 28. Museum closes Jan 4, 2027 for renovation (reopens spring 2027). Through Dec 30. Museum closed Mondays; closes Jan 4 for renovation (reopens spring 2027)",
    "url": "https://dpkidshuntersville.org/wintersville",
-   "checked": "2026-12-14",
-   "id": "e249"
+   "checked": "2026-12-28",
+   "id": "e255"
   },
   {
    "kind": "dated",
@@ -5975,7 +6130,7 @@
    "zone": "nearby",
    "season": "holidays",
    "outdoor": true,
-   "id": "e250"
+   "id": "e256"
   },
   {
    "kind": "dated",
@@ -5996,9 +6151,9 @@
    "kids": true,
    "note": "Outdoor rink on The Plaza at Birkdale Village, Nov 21–Jan 10. Book a session ahead; walk-ups not guaranteed.",
    "url": "https://www.charlotteonthecheap.com/outdoor-ice-skating/",
-   "season": "holidays",
+   "season": "winter",
    "checked": "2026-12-14",
-   "id": "e251"
+   "id": "e257"
   },
   {
    "kind": "dated",
@@ -6018,7 +6173,7 @@
    "url": "https://www.charlotteonthecheap.com/outdoor-ice-skating/",
    "checked": "2026-12-14",
    "unconfirmedTime": true,
-   "season": "holidays",
+   "season": "winter",
    "outdoor": true,
    "ongoing": true,
    "timesByDay": {
@@ -6044,7 +6199,7 @@
      "11:00 AM"
     ]
    },
-   "id": "e252"
+   "id": "e258"
   },
   {
    "kind": "dated",
@@ -6063,11 +6218,11 @@
    "checked": "2026-12-14",
    "priceTier": "ticketed",
    "zone": "charlotte",
-   "season": "holidays",
+   "season": "winter",
    "outdoor": true,
    "kids": true,
    "unconfirmedTime": true,
-   "id": "e253"
+   "id": "e259"
   },
   {
    "kind": "dated",
@@ -6088,11 +6243,11 @@
    "ongoing": true,
    "checked": "2026-12-14",
    "unconfirmedTime": true,
-   "id": "e254"
+   "id": "e260"
   },
   {
    "kind": "dated",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "start": "2026-11-21",
    "end": "2027-01-03",
    "time": "Museum hours",
@@ -6111,7 +6266,7 @@
    "ongoing": true,
    "kids": true,
    "season": "holidays",
-   "id": "e255"
+   "id": "e261"
   },
   {
    "kind": "dated",
@@ -6127,13 +6282,13 @@
    "free": false,
    "note": "Lights, an ice rink on the field, a 150-ft snow tubing hill, vendors and free Santa photos (through Christmas). Closed Dec 7–9, 14–16, 24 and 25; hours vary by day. No skate-only or tube-only tickets.",
    "url": "https://www.charlotteonthecheap.com/light-the-knights/",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "under20",
    "zone": "charlotte",
    "season": "holidays",
    "outdoor": true,
    "kids": true,
-   "id": "e256"
+   "id": "e262"
   },
   {
    "kind": "dated",
@@ -6149,12 +6304,12 @@
    "free": false,
    "note": "11611 N. Community House Rd. Closed Nov 30, Dec 1–2, 7–9, 25 and 31. Last ticket 9 PM (7:30 PM Dec 24). Santa nightly through Dec 23. Free parking. Kids 2 and under free",
    "url": "https://ncholidaylights.com/",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "priceTier": "ticketed",
    "zone": "charlotte",
    "outdoor": true,
    "season": "holidays",
-   "id": "e257"
+   "id": "e263"
   },
   {
    "kind": "dated",
@@ -6175,8 +6330,8 @@
    "priceTier": "ticketed",
    "zone": "charlotte",
    "outdoor": true,
-   "season": "holidays",
-   "id": "e258"
+   "season": "winter",
+   "id": "e264"
   },
   {
    "kind": "dated",
@@ -6198,7 +6353,7 @@
    "outdoor": true,
    "kids": true,
    "season": "holidays",
-   "id": "e259"
+   "id": "e265"
   },
   {
    "kind": "dated",
@@ -6216,13 +6371,34 @@
    "priceTier": "free",
    "note": "Decorated, lit trees on display daily in Stowe Park (24 S. Main St.)",
    "url": "https://www.charlotteonthecheap.com/christmas-belmont/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "unconfirmedTime": true,
    "ongoing": true,
    "outdoor": true,
    "kids": true,
    "season": "holidays",
-   "id": "e260"
+   "id": "e266"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-01",
+   "end": "2027-01-22",
+   "time": "Museum hours",
+   "title": "Forget Me Not",
+   "venue": "Harvey B. Gantt Center",
+   "area": "Uptown",
+   "zone": "charlotte",
+   "cat": "arts",
+   "tag": "Exhibit",
+   "price": "Admission",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Archival photos of everyday Black Americans, late 1800s–early 1900s, curated by Kimberly Annece Henderson (@emalineandthem). Main Corridor, 1st floor. Free Wednesdays 5–9 PM",
+   "url": "https://ganttcenter.org/exhibitions/forget-me-not/",
+   "checked": "2026-12-28",
+   "ongoing": true,
+   "unconfirmedTime": true,
+   "id": "e267"
   },
   {
    "kind": "dated",
@@ -6246,8 +6422,9 @@
    "kids": true,
    "note": "Drop in at the fire pit for s'mores, all ages. No program Dec 25 or Jan 1. Kids stay with an adult.",
    "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
-   "checked": "2026-12-14",
-   "id": "e262"
+   "checked": "2026-12-28",
+   "id": "e268",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -6265,7 +6442,7 @@
    "priceTier": "free",
    "note": "Vending machines where you buy gifts for charities. Open Sun–Fri 12–9 PM, Sat 10 AM–9 PM. Extras: Falalala Trio Dec 21 7 PM; Sherwin-Williams Christmas crafts Dec 22 11 AM; carolers Dec 22 6 PM; storytime with Mr. & Mrs. Claus Dec 23 6 PM; Griffin Family Sing-Along Dec 27 4 PM; 4 Walls Bluegrass Dec 28 5:30 PM.",
    "url": "https://www.charlotteonthecheap.com/light-the-world-giving-machine/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "endTime": "9:00 PM",
    "timesByDay": {
     "Sat": [
@@ -6274,7 +6451,7 @@
    },
    "kids": true,
    "season": "holidays",
-   "id": "e264"
+   "id": "e269"
   },
   {
    "kind": "dated",
@@ -6300,11 +6477,11 @@
    "ages": "5–12",
    "kidsOnly": true,
    "kids": true,
-   "season": "holidays",
-   "note": "Full-day CMS winter break camps at county rec centers (most 8 AM–5:30 PM; Eastway and Northern Regional from 7:30 AM) on Dec 21–23 and Dec 29–31. Pack lunch and two snacks. Several sites (Eastway, Marion Diehl, Ray's Splash Planet) are full; others like Berewick, Arbor Glen, Tuckaseegee, Second Ward and West Charlotte-area centers had space Dec 14. Register per day and site.",
+   "season": "winter",
+   "note": "Full-day CMS winter break camps at county rec centers (most 8 AM–5:30 PM; Eastway and Northern Regional from 7:30 AM) on Dec 21–23 and Dec 29–31. Pack lunch and two snacks. Several sites (Eastway, Marion Diehl, Ray's Splash Planet) are full; others like Berewick, Arbor Glen, Tuckaseegee, Second Ward and West Charlotte-area centers had space Dec 14. Register per day and site. Rec centers closed Dec 24–28; camps resume Dec 29–31 (centers close 6 PM Dec 31)",
    "url": "https://anc.apm.activecommunities.com/mecklenburgparks/activity/search?onlineSiteId=0&activity_keyword=school%20day%20out",
    "checked": "2026-12-14",
-   "id": "e265"
+   "id": "e270"
   },
   {
    "kind": "dated",
@@ -6320,9 +6497,9 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "note": "Dec 21, 22, 29 and 30 only, 10–11:30 AM. Geared to ages 4–6, open to all kids. Registration required; limited walk-in spots.",
+   "note": "Dec 21, 22, 29 and 30 only, 10–11:30 AM. Geared to ages 4–6, open to all kids. Registration required; limited walk-in spots. No session Mon, Dec 28 (county nature centers closed Dec 24–28); Dec 29 & 30 sessions 10–11:30 AM",
    "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "onDays": [
     "Mon",
     "Tue",
@@ -6333,7 +6510,7 @@
    "kidsOnly": true,
    "kids": true,
    "season": "holidays",
-   "id": "e266"
+   "id": "e271"
   },
   {
    "kind": "dated",
@@ -6354,7 +6531,8 @@
    "kids": true,
    "note": "Winter-break activities: build and design your own car, teamwork challenges. Dec 21–23 and 26–31 only (not Dec 24–25).",
    "url": "https://uptowncharlotte.com/do/winter-extravaganza",
-   "id": "e267"
+   "id": "e272",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -6372,74 +6550,11 @@
    "priceTier": "free",
    "note": "Free nightly programs 7–8:30 PM (ASL, wheelchair access), African Marketplace 6–7 PM and 8:30–9:15 PM Dec 26–31. Dec 26 (drumming procession 6:45 PM) and Jan 1 at Greenville Memorial AME Zion, 6116 Montieth Dr; Dec 27–31 at Movement School, 2701 Freedom Dr. No marketplace Jan 1.",
    "url": "https://www.charlotteonthecheap.com/kwanzaa-charlotte/",
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "unconfirmedTime": false,
    "season": "holidays",
-   "id": "e276",
+   "id": "e273",
    "endTime": "9:15 PM"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "5:00 PM",
-   "title": "Fortune Feimster: An Evening of Crowdwork",
-   "venue": "The Comedy Zone",
-   "area": "NoDa",
-   "zone": "charlotte",
-   "cat": "arts",
-   "tag": "Comedy",
-   "price": "Tickets",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Two shows: 5 PM (doors 4) and 7:45 PM (doors 7:15). 18+.",
-   "url": "https://www.cltcomedyzone.com/",
-   "checked": "2026-12-27",
-   "times": [
-    "5:00 PM",
-    "7:45 PM"
-   ],
-   "ages": "18+",
-   "id": "e279"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "7:00 PM",
-   "title": "Gary Owen: No Hard Feelings Tour",
-   "venue": "Ovens Auditorium",
-   "area": "East Charlotte",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Comedy",
-   "price": "Tickets",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "",
-   "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/ovens-auditorium/pages/0",
-   "checked": "2026-12-14",
-   "id": "e280"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "1:00 PM",
-   "title": "Sip & Stitch",
-   "venue": "Town Brewing",
-   "area": "Wesley Heights",
-   "zone": "charlotte",
-   "cat": "arts",
-   "tag": "Crafts",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Bring knitting, crochet or embroidery for a relaxed afternoon (last Sunday of the month).",
-   "url": "https://www.charlotteonthecheap.com/town-brewing/",
-   "checked": "2026-12-21",
-   "endTime": "3:00 PM",
-   "id": "e281"
   },
   {
    "kind": "dated",
@@ -6462,7 +6577,27 @@
    "kids": true,
    "outdoor": true,
    "season": "holidays",
-   "id": "e282"
+   "id": "e274"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "time": "6:30 PM",
+   "title": "Free Photo Booth Night",
+   "venue": "Vaulted Oak Brewing",
+   "area": "Oakhurst",
+   "zone": "charlotte",
+   "cat": "arts",
+   "tag": "Free Night",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Dalmi's Korean-style open-air photo booth: one free photo strip per group, plus digital copies.",
+   "url": "https://www.charlotteonthecheap.com/vaulted-oak-brewing/",
+   "checked": "2026-12-28",
+   "endTime": "8:00 PM",
+   "id": "e275"
   },
   {
    "kind": "dated",
@@ -6486,7 +6621,7 @@
    "kids": true,
    "outdoor": true,
    "season": "holidays",
-   "id": "e283"
+   "id": "e276"
   },
   {
    "kind": "dated",
@@ -6508,7 +6643,7 @@
    "endTime": "6:15 PM",
    "ages": "14+",
    "outdoor": true,
-   "id": "e284"
+   "id": "e277"
   },
   {
    "kind": "dated",
@@ -6526,8 +6661,8 @@
    "priceTier": "ticketed",
    "note": "",
    "url": "https://www.wsoctv.com/news/local/charlotte-hornets-release-2026-2027-season-schedule/UOMF7ZH6FFCL3HICLMG7FTMEKI/",
-   "checked": "2026-12-14",
-   "id": "e285"
+   "checked": "2026-12-28",
+   "id": "e278"
   },
   {
    "kind": "dated",
@@ -6547,7 +6682,7 @@
    "url": "https://www.cltcomedyzone.com/",
    "checked": "2026-12-21",
    "ages": "18+",
-   "id": "e286"
+   "id": "e279"
   },
   {
    "kind": "dated",
@@ -6565,8 +6700,8 @@
    "priceTier": "under20",
    "note": "Singer-songwriter show at the NoDa listening room.",
    "url": "https://www.charlotteonthecheap.com/sam-on-someday/",
-   "checked": "2026-12-21",
-   "id": "e287"
+   "checked": "2026-12-28",
+   "id": "e280"
   },
   {
    "kind": "dated",
@@ -6584,9 +6719,9 @@
    "priceTier": "ticketed",
    "note": "With special guest MC Kurtis Blow. Dec 29-30 7 PM; Dec 31 2 PM; no show Jan 1; Jan 2 2 & 7 PM; Jan 3 1:30 PM. From $40.",
    "url": "https://www.blumenthalarts.org/events/detail/hip-hop-nutcracker-2",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "season": "holidays",
-   "id": "e288",
+   "id": "e281",
    "timesByDay": {
     "Tue": [
      "7:00 PM"
@@ -6638,7 +6773,7 @@
      "6:00 PM"
     ]
    },
-   "id": "e289"
+   "id": "e282"
   },
   {
    "kind": "dated",
@@ -6646,7 +6781,7 @@
    "free": true,
    "priceTier": "free",
    "price": "Free",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "note": "Free Kwanzaa celebration at the Gantt; time not yet posted.",
    "start": "2026-12-30",
    "time": "6:00 PM",
@@ -6660,7 +6795,7 @@
    "kids": true,
    "season": "holidays",
    "end": "2026-12-30",
-   "id": "e290",
+   "id": "e283",
    "endTime": "9:00 PM"
   },
   {
@@ -6679,14 +6814,14 @@
    "priceTier": "varies",
    "note": "Drop-in New Year's craft plus meet the chickens, ages 1–5 with a caregiver, 10–11 AM in the Wildwoods. Free with a Wildwoods pass.",
    "url": "https://whitewater.org/little-learners/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "11:00 AM",
    "ages": "1–5",
    "kidsOnly": true,
    "kids": true,
    "outdoor": true,
    "season": "holidays",
-   "id": "e291"
+   "id": "e284"
   },
   {
    "kind": "dated",
@@ -6709,7 +6844,7 @@
    "ages": "4+",
    "kids": true,
    "season": "holidays",
-   "id": "e292"
+   "id": "e285"
   },
   {
    "kind": "dated",
@@ -6732,7 +6867,7 @@
    "ages": "8+",
    "kids": true,
    "outdoor": true,
-   "id": "e293"
+   "id": "e286"
   },
   {
    "kind": "dated",
@@ -6756,7 +6891,26 @@
    "kids": true,
    "kidsOnly": true,
    "season": "holidays",
-   "id": "e294"
+   "id": "e287"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "time": "1:00 PM",
+   "title": "Up All Night: Widespread Panic Pre-Party",
+   "venue": "Vaulted Oak Brewing",
+   "area": "Oakhurst",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Two-day daytime pre-party. Dec 30: Possums Playing Dead 1–4 PM, Greazy Keyz 4–7 PM, Frankenburger CLT truck. Dec 31 (1–8 PM): Crystal Fountains 1–3 PM, Josh Daniels 3–6 PM, Taco Green Go truck.",
+   "url": "https://www.charlotteonthecheap.com/vaulted-oak-brewing/",
+   "checked": "2026-12-28",
+   "id": "e288"
   },
   {
    "kind": "dated",
@@ -6775,7 +6929,7 @@
    "note": "Two nights, Dec 30 & 31",
    "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/bojangles-coliseum/pages/0",
    "checked": "2026-12-14",
-   "id": "e295"
+   "id": "e289"
   },
   {
    "kind": "dated",
@@ -6783,7 +6937,7 @@
    "free": false,
    "priceTier": "ticketed",
    "price": "$16 GA; $46 with skating + tubing",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "note": "Uptown's official NYE party at the ballpark: Light the Knights lights and market, music by Split Second Sound, midnight fireworks, complimentary champagne (21+) or cider at midnight.",
    "start": "2026-12-31",
    "time": "8:00 PM",
@@ -6796,9 +6950,9 @@
    "url": "https://uptowncharlotte.com/do/clt-nye-5",
    "outdoor": true,
    "kids": true,
-   "season": "holidays",
+   "season": "winter",
    "end": "2026-12-31",
-   "id": "e296"
+   "id": "e290"
   },
   {
    "kind": "dated",
@@ -6817,8 +6971,29 @@
    "note": "Doors 7:30 PM, show 8:30 PM. Mezzanine $50/$60.",
    "url": "https://amossouthend.com/event/the-dave-matthews-tribute-band-dangerous-hours-2026-nye-run/amos-southend/charlotte-north-carolina/",
    "checked": "2026-12-21",
-   "season": "holidays",
-   "id": "e297"
+   "season": "winter",
+   "id": "e291"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "6:00 PM",
+   "title": "Early New Year's Eve Party at Ames Street Marketplace",
+   "venue": "Ames Street Marketplace",
+   "area": "Matthews",
+   "zone": "nearby",
+   "cat": "festival",
+   "tag": "New Year's Eve",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Live music from Possum, Pilot Brewing cask tapping, free El Jarocho pizza, early 9 PM ball drop with free sparkling wine toast. (Listing also mentions Carolina Beer Temple-Matthews; confirm location.)",
+   "url": "https://www.charlotteonthecheap.com/new-years-eve-ames-street-marketplace/",
+   "checked": "2026-12-28",
+   "kids": true,
+   "id": "e292",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -6838,8 +7013,8 @@
    "url": "https://www.eventbrite.com/e/gatsby-new-years-eve-monday-night-brewing-garden-co-tickets-2003483035692",
    "checked": "2026-12-21",
    "endTime": "1:00 AM",
-   "season": "holidays",
-   "id": "e298"
+   "season": "winter",
+   "id": "e293"
   },
   {
    "kind": "dated",
@@ -6857,14 +7032,14 @@
    "priceTier": "under20",
    "note": "Live '90s/Y2K cover band. Doors 7 PM, open until 2 AM. Y2K Deluxe tickets $75.",
    "url": "https://www.goldiesclt.com/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "2:00 AM",
-   "season": "holidays",
-   "id": "e299"
+   "season": "winter",
+   "id": "e294"
   },
   {
    "cat": "games",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "kind": "dated",
    "start": "2026-12-31",
    "end": "2026-12-31",
@@ -6879,10 +7054,10 @@
    "note": "Free to play; RSVP required. Prizes for winning teams include Charlotte Checkers tickets and Pilot Brewing merch.",
    "url": "https://www.charlotteonthecheap.com/pilot-brewing/",
    "gameKind": "Spelling Bee",
-   "season": "holidays",
+   "season": "winter",
    "free": true,
    "priceTier": "free",
-   "id": "e300"
+   "id": "e295"
   },
   {
    "kind": "dated",
@@ -6900,8 +7075,8 @@
    "priceTier": "ticketed",
    "note": "New Year's Eve matinee",
    "url": "https://www.wsoctv.com/news/local/charlotte-hornets-release-2026-2027-season-schedule/UOMF7ZH6FFCL3HICLMG7FTMEKI/",
-   "checked": "2026-12-14",
-   "id": "e301"
+   "checked": "2026-12-28",
+   "id": "e296"
   },
   {
    "kind": "dated",
@@ -6921,9 +7096,9 @@
    "ages": "21+",
    "kids": false,
    "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/the-underground/pages/0",
-   "season": "holidays",
+   "season": "winter",
    "end": "2026-12-31",
-   "id": "e302"
+   "id": "e297"
   },
   {
    "kind": "dated",
@@ -6941,15 +7116,37 @@
    "priceTier": "free",
    "note": "Town's first NYE party at 760 CraftWorks and Holbrook Park: live music, games, photo booth, and a light show projected on Town Hall with a midnight countdown. Free admission and parking; bring lawn chairs. All ages, geared to adults and older teens.",
    "url": "https://www.huntersville.org/3520/Huntersville-NYE",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "11:59 PM",
    "outdoor": true,
-   "season": "holidays",
-   "id": "e303"
+   "season": "winter",
+   "id": "e298"
   },
   {
    "kind": "dated",
-   "checked": "2026-12-14",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "5:00 PM",
+   "title": "Irish New Year's Eve at The Lost Plot",
+   "venue": "The Lost Plot",
+   "area": "Plaza Midwood",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "New Year's Eve",
+   "price": "Free (reservations recommended)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Early countdown: 7 PM ball drop and toast timed to midnight in Dublin. Live music by Joshua Kendrick 6–9 PM, heated tent, face painting, hot chocolate bar.",
+   "url": "https://www.charlotteonthecheap.com/the-lost-plot/",
+   "checked": "2026-12-28",
+   "endTime": "9:00 PM",
+   "kids": true,
+   "id": "e299",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "checked": "2026-12-28",
    "start": "2026-12-31",
    "time": "12:00 PM",
    "endTime": "5:00 PM",
@@ -6962,116 +7159,11 @@
    "price": "Free",
    "free": true,
    "priceTier": "free",
-   "season": "holidays",
+   "season": "winter",
    "note": "Daytime NYE market (Widespread Panic NYE pre-party theme). Taproom open 12–8 PM; Beer Runners NYE run at 4:30 PM.",
    "url": "https://triplecbrewing.com/live-music-events",
    "end": "2026-12-31",
-   "id": "e304"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "9:00 PM",
-   "title": "NYE Neon Party at Seoul Food South End",
-   "venue": "Seoul Food Meat Co. South End",
-   "area": "South End",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "New Year's Eve",
-   "price": "Free entry",
-   "free": true,
-   "priceTier": "free",
-   "note": "House-music DJ, party favors, glow photo booth, midnight champagne toast. 9 PM–2 AM. 21+.",
-   "url": "https://www.charlotteonthecheap.com/new-years-eve-seoul-food-south-end/",
-   "checked": "2026-12-21",
-   "endTime": "2:00 AM",
-   "ages": "21+",
-   "season": "holidays",
-   "id": "e305"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "8:00 PM",
-   "title": "NYE Party at Canteen",
-   "venue": "Canteen at Camp North End",
-   "area": "Camp North End",
-   "zone": "charlotte",
-   "cat": "festival",
-   "tag": "New Year's Eve",
-   "price": "No cover",
-   "free": true,
-   "priceTier": "free",
-   "note": "DJ, photo backdrops, ball drop on the screens and a free champagne toast at midnight. 8 PM–1 AM.",
-   "url": "https://www.charlotteonthecheap.com/new-years-eve-canteen-camp-north-end/",
-   "checked": "2026-12-21",
-   "endTime": "1:00 AM",
-   "season": "holidays",
-   "id": "e306"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "7:00 PM",
-   "title": "NYE at Coyote Joe's",
-   "venue": "Coyote Joe's",
-   "area": "West Charlotte",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "New Year's Eve",
-   "price": "$15 + fees",
-   "free": false,
-   "priceTier": "under20",
-   "note": "Country dance hall NYE; doors 7 PM.",
-   "url": "https://www.etix.com/ticket/v/3556/coyote-joes",
-   "checked": "2026-12-21",
-   "season": "holidays",
-   "id": "e307"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "5:00 PM",
-   "title": "NYE at Super Abari Game Bar",
-   "venue": "Super Abari Game Bar",
-   "area": "Optimist Park",
-   "zone": "charlotte",
-   "cat": "games",
-   "tag": "New Year's Eve",
-   "price": "Free entry",
-   "free": true,
-   "priceTier": "free",
-   "note": "DJ Pucci Mane, El Venenot food for purchase, midnight PBR toast and a rooftop \"Mario Drop.\" 21+.",
-   "url": "https://www.charlotteonthecheap.com/new-years-eve-super-abari-game-bar/",
-   "checked": "2026-12-21",
-   "ages": "21+",
-   "season": "holidays",
-   "id": "e308"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "8:00 PM",
-   "title": "NYE: All That Glitters at Merchant & Trade",
-   "venue": "Merchant & Trade",
-   "area": "Uptown",
-   "zone": "charlotte",
-   "cat": "festival",
-   "tag": "New Year's Eve",
-   "price": "Tickets",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Rooftop party 8 PM–2 AM: champagne-and-caviar welcome, chef bites, cocktails, DJ, midnight toast above the city.",
-   "url": "https://uptowncharlotte.com/do/new-years-eve-all-that-glitters",
-   "checked": "2026-12-21",
-   "endTime": "2:00 AM",
-   "season": "holidays",
-   "id": "e309"
+   "id": "e300"
   },
   {
    "kind": "dated",
@@ -7089,31 +7181,10 @@
    "priceTier": "free",
    "note": "Early NYE: Leah Darling Band at 7 PM, champagne toast and ball drop at 9 PM \"Oakwold Time.\"",
    "url": "https://www.charlotteonthecheap.com/common-market-oakwold-nye/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "9:00 PM",
-   "season": "holidays",
-   "id": "e310"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "10:00 PM",
-   "title": "New Year's Eve Bash with Sophie Buddle",
-   "venue": "The Comedy Zone",
-   "area": "NoDa",
-   "zone": "charlotte",
-   "cat": "arts",
-   "tag": "Comedy",
-   "price": "$42.95 GA; $48.96 VIP",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "Doors 9:30 PM. Party favors and midnight champagne toast (21+ for champagne). Sophie Buddle also plays Jan 1–2 at 8:45 PM. 18+.",
-   "url": "https://www.cltcomedyzone.com/",
-   "checked": "2026-12-21",
-   "ages": "18+",
-   "season": "holidays",
-   "id": "e311"
+   "season": "winter",
+   "id": "e301"
   },
   {
    "kind": "dated",
@@ -7134,9 +7205,9 @@
    "url": "https://www.sixflags.com/carowinds/events/new-years-eve-at-winterfest",
    "outdoor": true,
    "kids": true,
-   "season": "holidays",
+   "season": "winter",
    "end": "2026-12-31",
-   "id": "e312"
+   "id": "e302"
   },
   {
    "kind": "dated",
@@ -7156,8 +7227,55 @@
    "url": "https://www.marketonmorehead.com/event-details/new-years-eve-charlotte",
    "checked": "2026-12-21",
    "endTime": "1:00 AM",
-   "season": "holidays",
-   "id": "e313"
+   "season": "winter",
+   "id": "e303"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "10:00 PM",
+   "title": "New Year's Eve Bash with Sophie Buddle",
+   "venue": "The Comedy Zone",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "arts",
+   "tag": "Comedy",
+   "price": "$42.95 GA; $48.96 VIP",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Doors 9:30 PM. Party favors and midnight champagne toast (21+ for champagne). Sophie Buddle also plays Jan 1–2 at 8:45 PM. 18+.",
+   "url": "https://www.cltcomedyzone.com/",
+   "checked": "2026-12-21",
+   "ages": "18+",
+   "season": "winter",
+   "id": "e304"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "9:30 AM",
+   "title": "New Year's Eve Puppet Show and Countdown",
+   "venue": "Pineville Library",
+   "area": "Pineville",
+   "zone": "nearby",
+   "cat": "family",
+   "tag": "Noon Year's Eve",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Kids' puppet show and countdown; second show at 10:30 AM.",
+   "url": "https://www.charlotteonthecheap.com/new-year-charlotte-mecklenburg-library/",
+   "checked": "2026-12-28",
+   "times": [
+    "9:30 AM",
+    "10:30 AM"
+   ],
+   "kidsOnly": true,
+   "kids": true,
+   "id": "e305",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7176,8 +7294,8 @@
    "note": "Two shows: early show doors 6 PM, show 7 PM; late show doors 9:30 PM, show 10 PM (sold out, waitlist). Party band with complimentary champagne toast.",
    "url": "https://uptowncharlotte.com/do/new-years-eve-celebration-with-the-voltage-brothers-3",
    "checked": "2026-12-21",
-   "season": "holidays",
-   "id": "e314",
+   "season": "winter",
+   "id": "e306",
    "times": [
     "7:00 PM",
     "10:00 PM"
@@ -7199,11 +7317,60 @@
    "free": false,
    "priceTier": "varies",
    "kids": true,
-   "season": "holidays",
+   "season": "winter",
    "note": "Noon countdown, make-your-own noisemakers and a preview of the 2027 race season's tracks.",
    "url": "https://uptowncharlotte.com/do/new-year-new-season",
    "end": "2026-12-31",
-   "id": "e315"
+   "id": "e307"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "10:00 AM",
+   "endTime": "5:00 PM",
+   "title": "Noon Year's Eve at Discovery Place Kids",
+   "venue": "Discovery Place Kids Huntersville",
+   "area": "Huntersville",
+   "zone": "nearby",
+   "cat": "family",
+   "tag": "Kids Activity",
+   "price": "Tickets",
+   "free": false,
+   "priceTier": "ticketed",
+   "kidsOnly": true,
+   "kids": true,
+   "season": "winter",
+   "times": [
+    "10:00 AM",
+    "2:00 PM"
+   ],
+   "note": "Two sessions: 10 AM–1 PM and 2–5 PM",
+   "url": "https://dpkidshuntersville.org/noon-years-eve",
+   "checked": "2026-12-28",
+   "id": "e308"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "11:00 AM",
+   "title": "Noon Year's Eve Family Celebration",
+   "venue": "Sugar Creek Library",
+   "area": "Hidden Valley",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "Noon Year's Eve",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Family Noon Year's Eve, 11 AM–1 PM.",
+   "url": "https://www.charlotteonthecheap.com/new-year-charlotte-mecklenburg-library/",
+   "checked": "2026-12-28",
+   "kidsOnly": true,
+   "kids": true,
+   "id": "e309",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7227,8 +7394,8 @@
    "note": "Countdown at noon with eco-friendly noisemakers, leaf confetti, a story and a campfire with s'mores. Families stay; not drop-off. Register.",
    "url": "https://anc.apm.activecommunities.com/mecklenburgparks/activity/search/detail/182330?onlineSiteId=0&from_original_cui=true",
    "checked": "2026-12-14",
-   "season": "holidays",
-   "id": "e316"
+   "season": "winter",
+   "id": "e310"
   },
   {
    "kind": "dated",
@@ -7246,11 +7413,11 @@
    "priceTier": "under20",
    "note": "Apple-juice toast at noon, music and dancing, games, kids' vision boards, an adult spelling bee, and mimosas, cocktails and coffee for grown-ups. Adults and kids over 2 need tickets.",
    "url": "https://www.eventbrite.com/e/noon-years-eve-party-tickets-2006630203957",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "12:30 PM",
    "kids": true,
-   "season": "holidays",
-   "id": "e317"
+   "season": "winter",
+   "id": "e311"
   },
   {
    "kind": "dated",
@@ -7268,40 +7435,184 @@
    "priceTier": "under20",
    "note": "Family countdown at noon with a balloon drop, 10:30 AM–noon. Recommended for ages 4+ (loud music). Everyone needs a ticket, lap kids included; parents stay.",
    "url": "https://e.sparxo.com/Noon-Years-Eve-Party-2027",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "12:00 PM",
    "ages": "4+",
    "kidsOnly": true,
    "kids": true,
-   "season": "holidays",
+   "season": "winter",
+   "id": "e312"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "11:30 AM",
+   "title": "Noon Year's Eve Puppet Show and Balloon Drop",
+   "venue": "Independence Regional Library",
+   "area": "East Charlotte",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "Noon Year's Eve",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Puppet show and balloon drop for kids, 11:30 AM–noon.",
+   "url": "https://www.charlotteonthecheap.com/new-year-charlotte-mecklenburg-library/",
+   "checked": "2026-12-28",
+   "kidsOnly": true,
+   "kids": true,
+   "id": "e313",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "11:00 AM",
+   "title": "Noon Year's Glow Party & Silent Disco",
+   "venue": "North County Regional Library",
+   "area": "Huntersville",
+   "zone": "nearby",
+   "cat": "family",
+   "tag": "Noon Year's Eve",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Glow party with silent disco room, 11 AM–noon.",
+   "url": "https://www.charlotteonthecheap.com/new-year-charlotte-mecklenburg-library/",
+   "checked": "2026-12-28",
+   "kidsOnly": true,
+   "kids": true,
+   "id": "e314",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "7:00 PM",
+   "title": "NYE at Coyote Joe's",
+   "venue": "Coyote Joe's",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "New Year's Eve",
+   "price": "$15 + fees",
+   "free": false,
+   "priceTier": "under20",
+   "note": "Country dance hall NYE; doors 7 PM.",
+   "url": "https://www.etix.com/ticket/v/3556/coyote-joes",
+   "checked": "2026-12-21",
+   "season": "winter",
+   "id": "e315"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "9:00 PM",
+   "title": "NYE at Petra's: Carolina Down Boys, Noir Noir, Sinners & Saints, La Brava",
+   "venue": "Petra's",
+   "area": "Plaza Midwood",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$15 + fees",
+   "free": false,
+   "priceTier": "under20",
+   "ages": "21+",
+   "kids": false,
+   "note": "New Year's Eve live music with four bands.",
+   "url": "https://www.charlotteonthecheap.com/petras/",
+   "checked": "2026-12-28",
+   "season": "winter",
+   "id": "e316"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "5:00 PM",
+   "title": "NYE at Super Abari Game Bar",
+   "venue": "Super Abari Game Bar",
+   "area": "Optimist Park",
+   "zone": "charlotte",
+   "cat": "games",
+   "tag": "New Year's Eve",
+   "price": "Free entry",
+   "free": true,
+   "priceTier": "free",
+   "note": "DJ Pucci Mane, El Venenot food for purchase, midnight PBR toast and a rooftop \"Mario Drop.\" 21+.",
+   "url": "https://www.charlotteonthecheap.com/new-years-eve-super-abari-game-bar/",
+   "checked": "2026-12-28",
+   "ages": "21+",
+   "season": "winter",
+   "id": "e317"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "9:00 PM",
+   "title": "NYE Neon Party at Seoul Food South End",
+   "venue": "Seoul Food Meat Co. South End",
+   "area": "South End",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "New Year's Eve",
+   "price": "Free entry",
+   "free": true,
+   "priceTier": "free",
+   "note": "House-music DJ, party favors, glow photo booth, midnight champagne toast. 9 PM–2 AM. 21+.",
+   "url": "https://www.charlotteonthecheap.com/new-years-eve-seoul-food-south-end/",
+   "checked": "2026-12-28",
+   "endTime": "2:00 AM",
+   "ages": "21+",
+   "season": "winter",
    "id": "e318"
   },
   {
    "kind": "dated",
    "start": "2026-12-31",
    "end": "2026-12-31",
-   "time": "10:00 AM",
-   "endTime": "5:00 PM",
-   "title": "Noon Year's Eve at Discovery Place Kids",
-   "venue": "Discovery Place Kids Huntersville",
-   "area": "Huntersville",
-   "zone": "nearby",
-   "cat": "family",
-   "tag": "Kids Activity",
+   "time": "8:00 PM",
+   "title": "NYE Party at Canteen",
+   "venue": "Canteen at Camp North End",
+   "area": "Camp North End",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "New Year's Eve",
+   "price": "No cover",
+   "free": true,
+   "priceTier": "free",
+   "note": "DJ, photo backdrops, ball drop on the screens and a free champagne toast at midnight. 8 PM–1 AM.",
+   "url": "https://www.charlotteonthecheap.com/new-years-eve-canteen-camp-north-end/",
+   "checked": "2026-12-28",
+   "endTime": "1:00 AM",
+   "season": "winter",
+   "id": "e319"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "8:00 PM",
+   "title": "NYE: All That Glitters at Merchant & Trade",
+   "venue": "Merchant & Trade",
+   "area": "Uptown",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "New Year's Eve",
    "price": "Tickets",
    "free": false,
    "priceTier": "ticketed",
-   "kidsOnly": true,
-   "kids": true,
-   "season": "holidays",
-   "times": [
-    "10:00 AM",
-    "2:00 PM"
-   ],
-   "note": "Two sessions, 10 AM–1 PM (balloon drop at noon) and 2–5 PM (balloon drop at 4 PM): art, music, Big Fun dance party and countdown. Last big event before the museum closes Jan 4 for renovation.",
-   "url": "https://dpkidshuntersville.org/noon-years-eve",
-   "checked": "2026-12-14",
-   "id": "e319"
+   "note": "Rooftop party 8 PM–2 AM: champagne-and-caviar welcome, chef bites, cocktails, DJ, midnight toast above the city.",
+   "url": "https://uptowncharlotte.com/do/new-years-eve-all-that-glitters",
+   "checked": "2026-12-21",
+   "endTime": "2:00 AM",
+   "season": "winter",
+   "id": "e320"
   },
   {
    "kind": "dated",
@@ -7322,7 +7633,7 @@
    "checked": "2026-12-21",
    "endTime": "12:30 PM",
    "ages": "13+",
-   "id": "e320"
+   "id": "e321"
   },
   {
    "kind": "dated",
@@ -7340,9 +7651,9 @@
    "cat": "music",
    "tag": "Concert",
    "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/the-fillmore-charlotte/pages/0",
-   "season": "holidays",
+   "season": "winter",
    "end": "2026-12-31",
-   "id": "e321"
+   "id": "e322"
   },
   {
    "kind": "dated",
@@ -7361,8 +7672,8 @@
    "note": "GA 9 PM; early entry 8 PM (from $90).",
    "url": "https://www.eventbrite.com/e/rich-and-bennetts-nye-bash-2027-tickets-2005476526276",
    "checked": "2026-12-21",
-   "season": "holidays",
-   "id": "e322"
+   "season": "winter",
+   "id": "e323"
   },
   {
    "kind": "dated",
@@ -7370,10 +7681,10 @@
    "free": true,
    "priceTier": "free",
    "price": "Free",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "note": "Count down to noon with live music by Mr. Rocky Music; sensory-friendly option with noise-cancelling headphones to borrow.",
    "start": "2026-12-31",
-   "time": "12:00 PM",
+   "time": "11:15 AM",
    "title": "Rockin' Noon Year's Eve",
    "venue": "ImaginOn",
    "area": "Uptown",
@@ -7382,9 +7693,51 @@
    "url": "https://www.charlottesgotalot.com/blog/things-to-do/ways-to-celebrate-the-holidays-in-charlotte",
    "kids": true,
    "kidsOnly": true,
-   "season": "holidays",
+   "season": "winter",
    "end": "2026-12-31",
-   "id": "e323"
+   "id": "e324"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "8:00 PM",
+   "title": "Sheraton Charlotte NYE: Rock the Night & Toast the Heights",
+   "venue": "Sheraton Charlotte Hotel",
+   "area": "Uptown",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "New Year's Eve",
+   "price": "No cover",
+   "free": true,
+   "priceTier": "free",
+   "note": "Live music from The Queen's Court at CJ's Speakeasy 8–11:30 PM, then the City Lights Rooftop for skyline/fireworks views and a midnight countdown (11 PM).",
+   "url": "https://www.charlotteonthecheap.com/sheraton-charlotte-nye/",
+   "checked": "2026-12-28",
+   "id": "e325",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "8:00 PM",
+   "title": "Sofar Sounds NYE Show",
+   "venue": "Camp North End",
+   "area": "North End",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "New Year's Eve",
+   "price": "$24",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Surprise lineup in a secret space at Camp North End (location sent 36 hours before). Doors 7:30 PM. BYOB.",
+   "url": "https://www.charlotteonthecheap.com/new-years-eve-sofar-sounds/",
+   "checked": "2026-12-28",
+   "endTime": "10:00 PM",
+   "ages": "21+",
+   "id": "e326",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7408,8 +7761,8 @@
    "note": "Registration is full.",
    "url": "https://anc.apm.activecommunities.com/mecklenburgparks/activity/search/detail/182284?onlineSiteId=0&from_original_cui=true",
    "checked": "2026-12-14",
-   "season": "holidays",
-   "id": "e324"
+   "season": "winter",
+   "id": "e327"
   },
   {
    "kind": "dated",
@@ -7432,7 +7785,7 @@
    "ages": "14+",
    "outdoor": true,
    "season": "holidays",
-   "id": "e325"
+   "id": "e328"
   },
   {
    "kind": "dated",
@@ -7450,9 +7803,9 @@
    "priceTier": "free",
    "note": "11th annual: free bagel with cream cheese and a Central Coffee cup, while supplies last, for a food-bank donation.",
    "url": "https://www.facebook.com/events/1815826177213614",
-   "checked": "2026-12-21",
-   "season": "holidays",
-   "id": "e326"
+   "checked": "2026-12-28",
+   "season": "winter",
+   "id": "e329"
   },
   {
    "kind": "dated",
@@ -7470,15 +7823,15 @@
    "priceTier": "ticketed",
    "note": "5K at 10 AM, quarter-mile Kids Dash at 11 AM, starting across from the University Marriott. Prices go up after Dec 26.",
    "url": "https://runsignup.com/Race/NC/Charlotte/CharlotteNYD5K",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "times": [
     "10:00 AM",
     "11:00 AM"
    ],
    "kids": true,
    "outdoor": true,
-   "season": "holidays",
-   "id": "e327"
+   "season": "winter",
+   "id": "e330"
   },
   {
    "kind": "dated",
@@ -7496,8 +7849,8 @@
    "priceTier": "under20",
    "note": "Grateful Dead tribute, two nights (Jan 1 & 2). Doors 7 PM.",
    "url": "https://www.visulite.com/",
-   "checked": "2026-12-14",
-   "id": "e328"
+   "checked": "2026-12-28",
+   "id": "e331"
   },
   {
    "kind": "dated",
@@ -7517,8 +7870,30 @@
    "url": "https://happeningnext.com/event/first-day-hike-eid3a0e9o240l",
    "checked": "2026-12-21",
    "outdoor": true,
-   "season": "holidays",
-   "id": "e329"
+   "season": "winter",
+   "id": "e332"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "10:00 AM",
+   "title": "First Day Hike at Lake Norman State Park",
+   "venue": "Lake Norman State Park",
+   "area": "Troutman",
+   "zone": "region",
+   "cat": "outdoors",
+   "tag": "Hike",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "NC State Parks New Year's Day guided hike, 10–11 AM.",
+   "url": "https://www.charlotteonthecheap.com/first-day-hikes-in-all-nc-state-parks-new-years-day/",
+   "checked": "2026-12-28",
+   "endTime": "11:00 AM",
+   "outdoor": true,
+   "id": "e333",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7536,10 +7911,52 @@
    "priceTier": "free",
    "note": "Free soup, bread and sweets from 20+ local chefs on New Year's Day.",
    "url": "https://www.freerangebrewing.com/events/free-soup-day",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "kids": true,
    "season": "holidays",
-   "id": "e330"
+   "id": "e335"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "11:00 AM",
+   "title": "New Year's Brews and Brunch",
+   "venue": "Monday Night Brewing",
+   "area": "South End",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Brunch",
+   "price": "Free entry; food prices vary",
+   "free": true,
+   "priceTier": "free",
+   "note": "New Year's Day brunch at Monday Night Garden. RSVP required via Eventbrite.",
+   "url": "https://www.charlotteonthecheap.com/monday-night-brewing/",
+   "checked": "2026-12-28",
+   "endTime": "3:00 PM",
+   "id": "e336",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "8:00 AM",
+   "title": "New Year's Day at The Lost Plot",
+   "venue": "The Lost Plot",
+   "area": "Plaza Midwood",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Holiday Party",
+   "price": "Free admission",
+   "free": true,
+   "priceTier": "free",
+   "note": "Pay-what-you-can massages 11 AM–3 PM, tarot and astrology readings, DJ Teddy Bear 2–6 PM; $6 mimosas and Bloody Marys, BOGO cafe drinks until 11 AM.",
+   "url": "https://www.charlotteonthecheap.com/the-lost-plot/",
+   "checked": "2026-12-28",
+   "endTime": "6:00 PM",
+   "id": "e337",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7557,12 +7974,12 @@
    "priceTier": "under20",
    "note": "Guided ~2.25-mile walk past historic sites, trails and farm with history and folklore stops. Arrive 10 AM, walk steps off 10:30, refreshments at noon.",
    "url": "http://www.ruralhill.net/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "2:00 PM",
    "outdoor": true,
    "kids": true,
-   "season": "holidays",
-   "id": "e331"
+   "season": "winter",
+   "id": "e338"
   },
   {
    "kind": "dated",
@@ -7580,10 +7997,10 @@
    "priceTier": "free",
    "note": "6th annual cook-off, 2–5 PM. Judge (2-oz taster of each chili) free with a beverage; free to enter (email VOBchili@gmail.com); cash prizes.",
    "url": "https://www.charlotteonthecheap.com/vaulted-oak-brewing/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "5:00 PM",
    "season": "holidays",
-   "id": "e332"
+   "id": "e339"
   },
   {
    "kind": "dated",
@@ -7604,7 +8021,7 @@
    "checked": "2026-12-21",
    "endTime": "4:30 PM",
    "kids": true,
-   "id": "e333"
+   "id": "e340"
   },
   {
    "kind": "dated",
@@ -7625,7 +8042,7 @@
    "checked": "2026-12-21",
    "endTime": "11:30 AM",
    "kids": true,
-   "id": "e334"
+   "id": "e341"
   },
   {
    "kind": "dated",
@@ -7645,7 +8062,7 @@
    "url": "https://www.mintmuseum.org/event/bank-of-america-museums-on-us/2027-01-02/",
    "checked": "2026-12-14",
    "unconfirmedTime": true,
-   "id": "e335"
+   "id": "e342"
   },
   {
    "kind": "dated",
@@ -7664,7 +8081,7 @@
    "venue": "Dale F. Halton Arena",
    "area": "University City",
    "end": "2027-01-02",
-   "id": "e336"
+   "id": "e343"
   },
   {
    "kind": "dated",
@@ -7683,7 +8100,7 @@
    "venue": "The Fillmore",
    "area": "NC Music Factory",
    "end": "2027-01-02",
-   "id": "e337"
+   "id": "e344"
   },
   {
    "kind": "dated",
@@ -7705,7 +8122,8 @@
    "endTime": "12:00 PM",
    "ages": "18+",
    "outdoor": true,
-   "id": "e338"
+   "id": "e345",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7725,7 +8143,7 @@
    "url": "https://www.snugrock.com/",
    "checked": "2026-12-21",
    "ages": "18+",
-   "id": "e339"
+   "id": "e346"
   },
   {
    "kind": "dated",
@@ -7743,8 +8161,8 @@
    "priceTier": "ticketed",
    "note": "Buzz City Kids Day matinee.",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
-   "checked": "2026-12-14",
-   "id": "e340"
+   "checked": "2026-12-28",
+   "id": "e347"
   },
   {
    "kind": "dated",
@@ -7766,7 +8184,7 @@
    "endTime": "12:00 PM",
    "ages": "14+",
    "outdoor": true,
-   "id": "e341"
+   "id": "e348"
   },
   {
    "kind": "dated",
@@ -7788,7 +8206,8 @@
    "endTime": "3:30 PM",
    "ages": "18+",
    "outdoor": true,
-   "id": "e342"
+   "id": "e349",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7810,7 +8229,7 @@
    "endTime": "3:30 PM",
    "kids": true,
    "outdoor": true,
-   "id": "e343"
+   "id": "e350"
   },
   {
    "kind": "dated",
@@ -7827,10 +8246,10 @@
    "price": "Registration required",
    "free": false,
    "priceTier": "varies",
-   "note": "Talk on the history of Twelfth Night and its place in colonial Carolina. Register via the site's Tickettailor link.",
+   "note": "Talk on the history of Twelfth Night and its place in colonial Carolina. Register via the site's Tickettailor link. Site closed Dec 28 and Jan 1",
    "url": "https://jameskpolk.net/events.html",
-   "checked": "2026-12-14",
-   "id": "e344"
+   "checked": "2026-12-28",
+   "id": "e351"
   },
   {
    "kind": "dated",
@@ -7849,7 +8268,28 @@
    "note": "American Conference game; TV: ESPN2/ESPNU",
    "url": "https://charlotte49ers.com/sports/mens-basketball/schedule/2026-27",
    "checked": "2026-12-14",
-   "id": "e345"
+   "id": "e352"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "9:00 AM",
+   "title": "Coffee & Cows",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "outdoors",
+   "tag": "Farm",
+   "price": "$40",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Visit the highland cows at Overlook Barn with specialty coffee or cocoa and cow treats. Pants and closed-toe shoes required. Also Jan 17 and 31.",
+   "url": "https://whitewater.org/whitewater-farms/",
+   "checked": "2026-12-28",
+   "ages": "18+",
+   "outdoor": true,
+   "id": "e353"
   },
   {
    "kind": "dated",
@@ -7871,7 +8311,26 @@
    "endTime": "2:30 PM",
    "ages": "18+",
    "outdoor": true,
-   "id": "e346"
+   "id": "e354"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "11:00 AM",
+   "title": "Figure Drawing at Free Range Brewing",
+   "venue": "Free Range Brewing",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "arts",
+   "tag": "Workshop",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Free figure drawing session; Sunday live music follows at 3 PM.",
+   "url": "https://www.charlotteonthecheap.com/free-events-free-range-brewing/",
+   "checked": "2026-12-28",
+   "id": "e355"
   },
   {
    "kind": "dated",
@@ -7891,7 +8350,7 @@
    "url": "https://www.cltcomedyzone.com/",
    "checked": "2026-12-21",
    "ages": "18+",
-   "id": "e347"
+   "id": "e356"
   },
   {
    "kind": "dated",
@@ -7913,7 +8372,8 @@
    "endTime": "11:00 AM",
    "ages": "18+",
    "outdoor": true,
-   "id": "e348"
+   "id": "e357",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7935,7 +8395,8 @@
    "endTime": "4:00 PM",
    "ages": "4+",
    "kids": true,
-   "id": "e349"
+   "id": "e358",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -7957,7 +8418,7 @@
    "endTime": "12:30 PM",
    "kids": true,
    "outdoor": true,
-   "id": "e350"
+   "id": "e359"
   },
   {
    "kind": "dated",
@@ -7978,7 +8439,28 @@
    "checked": "2026-12-21",
    "endTime": "4:00 PM",
    "ages": "13+",
-   "id": "e351"
+   "id": "e360"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "2:00 PM",
+   "endTime": "4:30 PM",
+   "title": "Sensory-Friendly Hours at Discovery Place Kids",
+   "venue": "Discovery Place Kids Huntersville",
+   "area": "Huntersville",
+   "zone": "nearby",
+   "cat": "family",
+   "tag": "Museum Event",
+   "price": "Museum admission",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "First Sunday monthly. Last open weekend before the museum closes Jan 4 for renovation (reopens spring 2027)",
+   "url": "https://dpkidshuntersville.org/",
+   "checked": "2026-12-28",
+   "kids": true,
+   "id": "e361"
   },
   {
    "kind": "dated",
@@ -7996,10 +8478,10 @@
    "priceTier": "ticketed",
    "note": "Calmer, quieter museum and sensory-friendly IMAX, 10:30 AM–1:30 PM; sensory backpacks first come, first served. Also last day of Snow Days.",
    "url": "https://discoveryplace.org/things-to-do/events/sensory-friendly-hours/",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "1:30 PM",
    "kids": true,
-   "id": "e352"
+   "id": "e362"
   },
   {
    "kind": "dated",
@@ -8023,7 +8505,7 @@
     "2:00 PM"
    ],
    "kids": true,
-   "id": "e353"
+   "id": "e363"
   },
   {
    "kind": "dated",
@@ -8043,7 +8525,7 @@
    "url": "https://middlecjazz.com/event/willie-bradley-grammy-nominated-trumpeter/",
    "checked": "2026-12-21",
    "endTime": "7:30 PM",
-   "id": "e354"
+   "id": "e364"
   },
   {
    "kind": "dated",
@@ -8066,7 +8548,7 @@
    "kids": true,
    "kidsOnly": true,
    "outdoor": true,
-   "id": "e355"
+   "id": "e365"
   },
   {
    "kind": "dated",
@@ -8084,12 +8566,12 @@
    "priceTier": "free",
    "note": "Last-day-of-break animal encounter with ambassador animals and warm cocoa, 11 AM–noon, inside the nature center. Pre-register or drop in.",
    "url": "https://anc.apm.activecommunities.com/mecklenburgparks/activity/search/detail/183872?onlineSiteId=0&from_original_cui=true",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "endTime": "12:00 PM",
    "kids": true,
    "kidsOnly": true,
    "season": "holidays",
-   "id": "e356"
+   "id": "e366"
   },
   {
    "kind": "dated",
@@ -8112,7 +8594,7 @@
    "ages": "2–4",
    "kidsOnly": true,
    "kids": true,
-   "id": "e357"
+   "id": "e367"
   },
   {
    "kind": "dated",
@@ -8135,7 +8617,8 @@
    "note": "\"Swans and Snow\" silent disco for tweens 9–12 only; staff supervise. Registration on the library site.",
    "url": "https://cmlibrary.bibliocommons.com/v2/events/6a8498569d8416003f69ec24",
    "end": "2027-01-04",
-   "id": "e358"
+   "id": "e368",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -8156,7 +8639,7 @@
    "kidsOnly": true,
    "start": "2027-01-05",
    "end": "2027-01-05",
-   "id": "e359"
+   "id": "e369"
   },
   {
    "kind": "dated",
@@ -8174,8 +8657,96 @@
    "priceTier": "ticketed",
    "note": "Community Heroes Night.",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
-   "checked": "2026-12-14",
-   "id": "e360"
+   "checked": "2026-12-28",
+   "id": "e370"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "time": "10:00 AM",
+   "endTime": "11:00 AM",
+   "title": "Little Learners: Winter Plants & Trees",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "Kids Activity",
+   "price": "Included with Annual Pass, Day Pass or Single Activity Wildwoods Pass",
+   "free": false,
+   "priceTier": "varies",
+   "note": "Drop in any time 10–11 AM at Wildwoods; no registration; rain or shine (indoors in bad weather). With a parent or caregiver",
+   "url": "https://whitewater.org/little-learners/",
+   "checked": "2026-12-28",
+   "ages": "1–5",
+   "kidsOnly": true,
+   "kids": true,
+   "outdoor": true,
+   "id": "e371",
+   "season": "winter"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "time": "7:00 PM",
+   "title": "Monthly Bluegrass Jam at Birdsong",
+   "venue": "Birdsong Brewing",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Monthly bluegrass jam, 7–9 PM.",
+   "url": "https://www.charlotteonthecheap.com/live-music-birdsong-brewing-co/",
+   "checked": "2026-12-28",
+   "endTime": "9:00 PM",
+   "id": "e372"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "time": "6:30 PM",
+   "title": "Three Kings Day with Edwin Organix",
+   "venue": "Pilot Brewing",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Holiday Event",
+   "price": "Free (RSVP)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Rosca de Reyes from Cherry Berry Patisserie with hot chocolate; find the hidden figurine for a surprise.",
+   "url": "https://www.charlotteonthecheap.com/pilot-brewing/",
+   "checked": "2026-12-28",
+   "endTime": "7:30 PM",
+   "kids": true,
+   "id": "e373"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "time": "9:00 AM",
+   "title": "Birding at Stevens Creek",
+   "venue": "Stevens Creek Nature Center",
+   "area": "Mint Hill",
+   "zone": "nearby",
+   "cat": "outdoors",
+   "tag": "Nature Program",
+   "price": "Free (register)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Guided trail birding that teaches identification; bring binoculars or borrow a pair. Repeats Jan 21.",
+   "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
+   "checked": "2026-12-28",
+   "endTime": "10:30 AM",
+   "ages": "18+",
+   "outdoor": true,
+   "id": "e374"
   },
   {
    "kind": "dated",
@@ -8193,8 +8764,8 @@
    "priceTier": "ticketed",
    "note": "Coby White bobblehead giveaway.",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
-   "checked": "2026-12-14",
-   "id": "e361"
+   "checked": "2026-12-28",
+   "id": "e375"
   },
   {
    "kind": "dated",
@@ -8228,7 +8799,7 @@
    "url": "https://www.ichibancon.com/hours",
    "kids": true,
    "checked": "2026-12-21",
-   "id": "e362"
+   "id": "e376"
   },
   {
    "kind": "dated",
@@ -8260,7 +8831,26 @@
      "8:45 PM"
     ]
    },
-   "id": "e363"
+   "id": "e377"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": "8:00 PM",
+   "title": "Abbey Road Live! Beatles Tribute",
+   "venue": "Visulite Theatre",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$20 adv / $25 day of",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Doors 7 PM.",
+   "url": "https://visulite.com/shows/details/showID/11130",
+   "checked": "2026-12-28",
+   "id": "e378"
   },
   {
    "kind": "dated",
@@ -8279,7 +8869,32 @@
    "note": "Share the Warmth night",
    "url": "https://charlottecheckers.com/schedule/promotions",
    "checked": "2026-12-14",
-   "id": "e364"
+   "id": "e379"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": "6:30 PM",
+   "title": "Craft and Curl",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Dinner Event",
+   "price": "$75",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Cask curling (slide mini-kegs on ice) plus three-course dinner and a drink; groups at 6:30 and 8:30 PM. Also Fridays Jan 15, 22, 29.",
+   "url": "https://whitewater.org/dining/craft-and-curl/",
+   "checked": "2026-12-28",
+   "times": [
+    "6:30 PM",
+    "8:30 PM"
+   ],
+   "ages": "21+",
+   "id": "e380",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -8287,7 +8902,7 @@
    "free": false,
    "priceTier": "ticketed",
    "price": "Tickets",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "note": "Doors 7 PM. 18+ (under 18 admitted with a parent).",
    "start": "2027-01-08",
    "time": "8:00 PM",
@@ -8300,7 +8915,7 @@
    "venue": "Neighborhood Theatre",
    "area": "NoDa",
    "end": "2027-01-08",
-   "id": "e365"
+   "id": "e381"
   },
   {
    "kind": "dated",
@@ -8323,7 +8938,7 @@
    "url": "https://www.bechtler.org/jazzatthebechtler",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e366"
+   "id": "e382"
   },
   {
    "kind": "dated",
@@ -8343,7 +8958,29 @@
    "kids": true,
    "end": "2027-01-08",
    "checked": "2026-12-21",
-   "id": "e367"
+   "id": "e383"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": "10:00 AM",
+   "title": "National Bird Day Drop-In",
+   "venue": "Stevens Creek Nature Center",
+   "area": "Mint Hill",
+   "zone": "nearby",
+   "cat": "outdoors",
+   "tag": "Nature Program",
+   "price": "Free",
+   "free": true,
+   "priceTier": "free",
+   "note": "Binocular practice, backyard bird ID, beak tools and feathers, free s'more at the campfire. No registration.",
+   "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
+   "checked": "2026-12-28",
+   "endTime": "12:00 PM",
+   "kids": true,
+   "outdoor": true,
+   "id": "e384"
   },
   {
    "kind": "dated",
@@ -8362,7 +8999,28 @@
    "venue": "The Fillmore",
    "area": "NC Music Factory",
    "end": "2027-01-08",
-   "id": "e368"
+   "id": "e385"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "12:00 PM",
+   "title": "Charlotte Hike Fest",
+   "venue": "Piedmont Unitarian Universalist Church",
+   "area": "University City",
+   "zone": "charlotte",
+   "cat": "outdoors",
+   "tag": "Festival",
+   "price": "Free (RSVP)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Black Girl Trail Club's community celebration of the outdoors: intro to hiking/camping, compass and map workshops, gear demos, vendors, local outdoor groups. All ages, beginners welcome.",
+   "url": "https://www.charlotteonthecheap.com/charlotte-hike-fest/",
+   "checked": "2026-12-28",
+   "endTime": "2:00 PM",
+   "kids": true,
+   "id": "e386"
   },
   {
    "kind": "dated",
@@ -8381,7 +9039,7 @@
    "note": "Boat Night promotion.",
    "url": "https://charlottecheckers.com/schedule/promotions",
    "checked": "2026-12-14",
-   "id": "e369"
+   "id": "e387"
   },
   {
    "kind": "dated",
@@ -8402,7 +9060,7 @@
    "url": "https://ganttcenter.org/calendar/family-first-ink-and-identity/",
    "kids": true,
    "end": "2027-01-09",
-   "id": "e370"
+   "id": "e388"
   },
   {
    "kind": "dated",
@@ -8420,7 +9078,7 @@
    "priceTier": "ticketed",
    "note": "Monster truck shows with the Hot Wheels lineup. Sat noon and 7 PM, Sun 2 PM.",
    "url": "https://www.spectrumcentercharlotte.com/events/detail/hot-wheels-monster-trucks",
-   "checked": "2026-12-07",
+   "checked": "2026-12-28",
    "timesByDay": {
     "Sat": [
      "12:00 PM",
@@ -8431,7 +9089,7 @@
     ]
    },
    "kids": true,
-   "id": "e371"
+   "id": "e389"
   },
   {
    "kind": "dated",
@@ -8454,7 +9112,7 @@
    "kidsOnly": true,
    "kids": true,
    "ages": "4+",
-   "id": "e372",
+   "id": "e390",
    "onDays": [
     "Sat",
     "Sun"
@@ -8474,6 +9132,29 @@
    "kind": "dated",
    "start": "2027-01-09",
    "end": "2027-01-09",
+   "time": "10:00 AM",
+   "title": "Kids & Cows",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "family",
+   "tag": "Farm",
+   "price": "$40/kid, $20/adult",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Highland cow crafts, cookie decorating and time with the cows at Overlook Barn; adult must attend. Also Jan 23.",
+   "url": "https://whitewater.org/whitewater-farms/",
+   "checked": "2026-12-28",
+   "ages": "12 & under",
+   "kidsOnly": true,
+   "kids": true,
+   "outdoor": true,
+   "id": "e391"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
    "time": "8:00 PM",
    "title": "MJ: The Illusion",
    "venue": "Knight Theater",
@@ -8486,8 +9167,8 @@
    "priceTier": "ticketed",
    "note": "Michael Jackson tribute concert led by Michael Knight, with full staging and choreography.",
    "url": "https://www.blumenthalarts.org/events/detail/mj-the-illusion",
-   "checked": "2026-12-14",
-   "id": "e373"
+   "checked": "2026-12-28",
+   "id": "e392"
   },
   {
    "kind": "dated",
@@ -8511,12 +9192,12 @@
    "url": "https://whitewater.org/race/rocky-road/",
    "outdoor": true,
    "end": "2027-01-09",
-   "checked": "2026-12-21",
-   "id": "e374"
+   "checked": "2026-12-28",
+   "id": "e393"
   },
   {
    "kind": "dated",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "start": "2027-01-09",
    "time": "6:00 PM",
@@ -8534,7 +9215,48 @@
    "ages": "21+",
    "kids": false,
    "end": "2027-01-09",
-   "id": "e375"
+   "id": "e394"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "time": "11:00 AM",
+   "title": "Black Girl Trail Club Community Group Hike",
+   "venue": "Reedy Creek Nature Center",
+   "area": "Northeast Charlotte",
+   "zone": "charlotte",
+   "cat": "outdoors",
+   "tag": "Hike",
+   "price": "Free (RSVP)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Charlotte Hike Fest day 2: group hike on the Dragonfly trail.",
+   "url": "https://www.charlotteonthecheap.com/charlotte-hike-fest/",
+   "checked": "2026-12-28",
+   "endTime": "1:00 PM",
+   "outdoor": true,
+   "id": "e395"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "time": "11:00 AM",
+   "title": "Brunch at the Barn",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Brunch",
+   "price": "$45",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Meet the Wildwoods farm animals, then a catered brunch with a mimosa at Jack's Garage. Check-in 10:45 AM.",
+   "url": "https://whitewater.org/dining/brunch-at-the-barn/",
+   "checked": "2026-12-28",
+   "ages": "21+",
+   "id": "e396"
   },
   {
    "kind": "dated",
@@ -8553,7 +9275,29 @@
    "note": "American Conference home game.",
    "url": "https://charlotte49ers.com/sports/mens-basketball/schedule/2026-27",
    "checked": "2026-12-14",
-   "id": "e376"
+   "id": "e397"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "time": "10:00 AM",
+   "title": "Nature Nerds Walk & Talk",
+   "venue": "Stevens Creek Nature Center",
+   "area": "Mint Hill",
+   "zone": "nearby",
+   "cat": "outdoors",
+   "tag": "Nature Program",
+   "price": "Free (register)",
+   "free": true,
+   "priceTier": "free",
+   "note": "Educator-led walk of the first trail loop sharing nature facts; new topic monthly.",
+   "url": "https://www.charlotteonthecheap.com/stevens-creek-nature-center/",
+   "checked": "2026-12-28",
+   "endTime": "11:15 AM",
+   "ages": "18+",
+   "outdoor": true,
+   "id": "e398"
   },
   {
    "kind": "dated",
@@ -8578,7 +9322,7 @@
    ],
    "ages": "18+",
    "kids": false,
-   "id": "e377"
+   "id": "e399"
   },
   {
    "kind": "dated",
@@ -8597,7 +9341,7 @@
    "note": "American Conference home game.",
    "url": "https://charlotte49ers.com/sports/mens-basketball/schedule/2026-27",
    "checked": "2026-12-14",
-   "id": "e378"
+   "id": "e400"
   },
   {
    "kind": "dated",
@@ -8616,7 +9360,7 @@
    "note": "Carolina-based tribute to the band Chicago.",
    "url": "https://uptowncharlotte.com/do/chicago-rewired--the-premier-chicago-tribute-band",
    "checked": "2026-12-14",
-   "id": "e379"
+   "id": "e401"
   },
   {
    "kind": "dated",
@@ -8636,7 +9380,7 @@
    "url": "https://www.bechtler.org/event-details-registration/making-an-impression-an-evening-of-art-conversation",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e380"
+   "id": "e402"
   },
   {
    "kind": "dated",
@@ -8655,7 +9399,7 @@
    "venue": "The Underground",
    "area": "NC Music Factory",
    "end": "2027-01-13",
-   "id": "e381"
+   "id": "e403"
   },
   {
    "kind": "dated",
@@ -8674,7 +9418,7 @@
    "url": "https://www.bechtler.org/artbreak",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e382"
+   "id": "e404"
   },
   {
    "kind": "dated",
@@ -8694,7 +9438,7 @@
    "url": "https://mccollcenter.org/events/talk-tour",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e383"
+   "id": "e405"
   },
   {
    "kind": "dated",
@@ -8713,7 +9457,27 @@
    "venue": "Dale F. Halton Arena",
    "area": "University City",
    "end": "2027-01-14",
-   "id": "e384"
+   "id": "e406"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "time": "6:30 PM",
+   "title": "Fort Tuck After Dark",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Dinner Event",
+   "price": "$65",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Colonial-themed, scavenger-hunt-style multi-course tapas meal inside Fort Tuckaseegee at Wildwoods.",
+   "url": "https://whitewater.org/whitewater-farms/",
+   "checked": "2026-12-28",
+   "ages": "21+",
+   "id": "e407"
   },
   {
    "kind": "dated",
@@ -8732,7 +9496,7 @@
    "note": "Two nights of stand-up from Jo Koy.",
    "url": "https://www.livenation.com/venue/KovZpZAEkA6A/ovens-auditorium-events",
    "checked": "2026-12-14",
-   "id": "e385"
+   "id": "e408"
   },
   {
    "kind": "dated",
@@ -8760,7 +9524,7 @@
    "note": "Charlotte Jazz Buzz's 10th-anniversary weekend: jazz art exhibit, seminars, a film and a book signing with WBGO's Sheila E. Anderson. Fri 6:30 PM concert by the Lovell Bradford Quartet with Al Strong ($25); free JazzArts Youth Ensemble Sat 4:30 PM and anniversary reception 5:30–8 PM. Register on Eventbrite.",
    "url": "https://www.charlotteonthecheap.com/charlotte-jazz-buzz/",
    "checked": "2026-12-21",
-   "id": "e386"
+   "id": "e409"
   },
   {
    "kind": "dated",
@@ -8780,8 +9544,8 @@
    "ages": "21+",
    "kids": false,
    "end": "2027-01-15",
-   "checked": "2026-12-21",
-   "id": "e387"
+   "checked": "2026-12-28",
+   "id": "e410"
   },
   {
    "kind": "dated",
@@ -8799,8 +9563,8 @@
    "priceTier": "ticketed",
    "note": "Kwamé Ryan conducts Tchaikovsky's Sixth plus Beethoven's Piano Concerto No. 4 with Anne-Marie McDermott and a Levi Taylor premiere.",
    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-classical-5",
-   "checked": "2026-12-14",
-   "id": "e388"
+   "checked": "2026-12-28",
+   "id": "e411"
   },
   {
    "kind": "dated",
@@ -8821,7 +9585,7 @@
    "outdoor": true,
    "end": "2027-01-15",
    "checked": "2026-12-21",
-   "id": "e389"
+   "id": "e412"
   },
   {
    "kind": "dated",
@@ -8840,7 +9604,26 @@
    "venue": "The Fillmore",
    "area": "NC Music Factory",
    "end": "2027-01-15",
-   "id": "e390"
+   "id": "e413"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "8:00 PM",
+   "title": "Rattle and Hum: A Tribute to U2",
+   "venue": "Visulite Theatre",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$15 adv / $20 day of",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Doors 7 PM.",
+   "url": "https://visulite.com/shows/details/showID/11131",
+   "checked": "2026-12-28",
+   "id": "e414"
   },
   {
    "kind": "dated",
@@ -8859,7 +9642,7 @@
    "note": "Pink in the Rink game supporting breast cancer awareness.",
    "url": "https://charlottecheckers.com/schedule/promotions",
    "checked": "2026-12-14",
-   "id": "e391"
+   "id": "e415"
   },
   {
    "kind": "dated",
@@ -8880,7 +9663,28 @@
    "kids": true,
    "end": "2027-01-16",
    "checked": "2026-12-21",
-   "id": "e392"
+   "id": "e416"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "5:00 PM",
+   "title": "Moos & Brews",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "outdoors",
+   "tag": "Farm",
+   "price": "$40",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Visit the highland cows at Overlook Barn with a beer or wine ticket and cow treats. Also Jan 23.",
+   "url": "https://whitewater.org/whitewater-farms/",
+   "checked": "2026-12-28",
+   "ages": "18+",
+   "outdoor": true,
+   "id": "e417"
   },
   {
    "kind": "dated",
@@ -8899,7 +9703,26 @@
    "note": "Flutist Nestor Torres and Tito Puente Jr. bring Latin jazz to the club.",
    "url": "https://uptowncharlotte.com/do/the-kings-of-latin-jazz-nestor-torres-and-tito-puente-jr-charlotte",
    "checked": "2026-12-14",
-   "id": "e393"
+   "id": "e418"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "8:00 PM",
+   "title": "The Maxell 90: 40 Years of R.E.M.'s Document",
+   "venue": "Visulite Theatre",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$20",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Doors 7 PM.",
+   "url": "https://visulite.com/shows/details/showID/11107",
+   "checked": "2026-12-28",
+   "id": "e419"
   },
   {
    "kind": "dated",
@@ -8918,7 +9741,7 @@
    "note": "Aviation Night promotion.",
    "url": "https://charlottecheckers.com/schedule/promotions",
    "checked": "2026-12-14",
-   "id": "e394"
+   "id": "e420"
   },
   {
    "kind": "dated",
@@ -8937,7 +9760,27 @@
    "note": "Daytime K-pop dance party.",
    "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/the-underground/pages/0",
    "checked": "2026-12-14",
-   "id": "e395"
+   "id": "e421"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "time": "7:00 PM",
+   "title": "Nether Hour: Sunday Service on Tour",
+   "venue": "Neighborhood Theatre",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "Tickets via Ticketmaster",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Austin trio mixing swamp grooves, funk, blues and Southern rock. Doors 6 PM.",
+   "url": "https://neighborhoodtheatre.com/event/nether-hour-sunday-service-on-tour/",
+   "checked": "2026-12-28",
+   "ages": "18+",
+   "id": "e422"
   },
   {
    "kind": "dated",
@@ -8958,7 +9801,7 @@
    "kids": true,
    "end": "2027-01-18",
    "checked": "2026-12-21",
-   "id": "e396"
+   "id": "e423"
   },
   {
    "kind": "dated",
@@ -8979,11 +9822,11 @@
    "kids": true,
    "end": "2027-01-18",
    "checked": "2026-12-21",
-   "id": "e397"
+   "id": "e424"
   },
   {
    "kind": "dated",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "zone": "charlotte",
    "start": "2027-01-18",
    "time": "10:00 AM",
@@ -9000,7 +9843,7 @@
    "url": "https://www.museumofthenewsouth.org/lmns-events/mlk-family-day-2027/",
    "kids": true,
    "end": "2027-01-18",
-   "id": "e398"
+   "id": "e425"
   },
   {
    "kind": "dated",
@@ -9020,7 +9863,7 @@
    "url": "https://winghavengardens.org/events-calendar/history-log-buildings",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e399"
+   "id": "e426"
   },
   {
    "kind": "dated",
@@ -9039,7 +9882,7 @@
    "note": "American Conference home game.",
    "url": "https://charlotte49ers.com/sports/mens-basketball/schedule/2026-27",
    "checked": "2026-12-14",
-   "id": "e400"
+   "id": "e427"
   },
   {
    "kind": "dated",
@@ -9059,7 +9902,7 @@
    "note": "Free evening program on Free Wednesday.",
    "url": "https://ganttcenter.org/calendar/the-living-archive-blackness-memory-the-american-south/",
    "end": "2027-01-20",
-   "id": "e401"
+   "id": "e428"
   },
   {
    "kind": "dated",
@@ -9078,7 +9921,7 @@
    "venue": "The Underground",
    "area": "NC Music Factory",
    "end": "2027-01-20",
-   "id": "e402"
+   "id": "e429"
   },
   {
    "kind": "dated",
@@ -9098,7 +9941,7 @@
    "url": "https://winghavengardens.org/events-calendar/lectureseries/night-magic",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e403"
+   "id": "e430"
   },
   {
    "kind": "dated",
@@ -9116,8 +9959,8 @@
    "priceTier": "ticketed",
    "note": "Doors 7 PM.",
    "url": "https://www.visulite.com/",
-   "checked": "2026-12-14",
-   "id": "e404"
+   "checked": "2026-12-28",
+   "id": "e431"
   },
   {
    "kind": "dated",
@@ -9135,8 +9978,8 @@
    "priceTier": "ticketed",
    "note": "Pops program tracing 1920s New Orleans jazz into the blues, from Louis Armstrong and Bessie Smith to Muddy Waters.",
    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-3",
-   "checked": "2026-12-14",
-   "id": "e405"
+   "checked": "2026-12-28",
+   "id": "e432"
   },
   {
    "kind": "dated",
@@ -9154,8 +9997,8 @@
    "priceTier": "ticketed",
    "note": "",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
-   "checked": "2026-12-14",
-   "id": "e406"
+   "checked": "2026-12-28",
+   "id": "e433"
   },
   {
    "kind": "dated",
@@ -9175,7 +10018,7 @@
    "url": "https://theatrecharlotte.org/yonkers",
    "checked": "2026-12-14",
    "unconfirmedTime": true,
-   "id": "e407",
+   "id": "e434",
    "timesByDay": {
     "Thu": [
      "7:30 PM"
@@ -9208,7 +10051,7 @@
    "url": "https://www.nascarhall.com/plan-a-visit/events/class-of-2027-induction-ceremony",
    "end": "2027-01-22",
    "checked": "2026-12-21",
-   "id": "e408"
+   "id": "e435"
   },
   {
    "kind": "dated",
@@ -9228,7 +10071,7 @@
    "note": "10 days of three-course prix-fixe dinners at participating restaurants across metro Charlotte. Menus and reservations at CharlotteRestaurantWeek.com.",
    "url": "https://charlotterestaurantweek.com/",
    "checked": "2026-12-21",
-   "id": "e409"
+   "id": "e436"
   },
   {
    "kind": "dated",
@@ -9246,8 +10089,8 @@
    "priceTier": "ticketed",
    "note": "Stand-up from the Blue Collar Comedy veteran.",
    "url": "https://www.blumenthalarts.org/events/detail/ron-white",
-   "checked": "2026-12-14",
-   "id": "e410"
+   "checked": "2026-12-28",
+   "id": "e437"
   },
   {
    "kind": "dated",
@@ -9276,7 +10119,7 @@
      "8:45 PM"
     ]
    },
-   "id": "e411"
+   "id": "e438"
   },
   {
    "kind": "dated",
@@ -9294,8 +10137,8 @@
    "priceTier": "ticketed",
    "note": "Doors 7 PM. 18+ (under 18 admitted with a parent).",
    "url": "https://neighborhoodtheatre.com/event/the-california-honeydrops-winter-2027-tour/",
-   "checked": "2026-12-14",
-   "id": "e412",
+   "checked": "2026-12-28",
+   "id": "e439",
    "ages": "18+",
    "kids": false
   },
@@ -9326,7 +10169,7 @@
    "note": "Latin jazz trumpet legend (10 Grammys, Presidential Medal of Freedom, 2024 Kennedy Center Honoree). Sat 6 and 8:30 PM; Sun 5 and 7:30 PM.",
    "url": "https://www.uptowncharlotte.com/do/living-legend-arturo-sandoval",
    "checked": "2026-12-21",
-   "id": "e413"
+   "id": "e440"
   },
   {
    "kind": "dated",
@@ -9347,7 +10190,7 @@
    "url": "https://www.rostercon.com/en/event-convention/big-charlotte-anime-2027",
    "kids": true,
    "checked": "2026-12-21",
-   "id": "e414"
+   "id": "e441"
   },
   {
    "kind": "dated",
@@ -9366,7 +10209,7 @@
    "venue": "Dale F. Halton Arena",
    "area": "University City",
    "end": "2027-01-23",
-   "id": "e415"
+   "id": "e442"
   },
   {
    "kind": "dated",
@@ -9384,9 +10227,48 @@
    "priceTier": "ticketed",
    "note": "Family matinee exploring New Orleans jazz and blues during Mardi Gras season.",
    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-family-3",
-   "checked": "2026-12-07",
+   "checked": "2026-12-28",
    "kids": true,
-   "id": "e416"
+   "id": "e443"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "8:00 PM",
+   "title": "Emo Night Karaoke",
+   "venue": "Neighborhood Theatre",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Karaoke",
+   "price": "Tickets via Ticketmaster",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Doors 7 PM; balcony 21+.",
+   "url": "https://neighborhoodtheatre.com/event/emo-night-karaoke-18/",
+   "checked": "2026-12-28",
+   "ages": "18+",
+   "id": "e444"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "8:00 PM",
+   "title": "Hans Williams: Tour for the Neighbors",
+   "venue": "Visulite Theatre",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$21 adv / $26 day of",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "With Olivia Barnes. Doors 7 PM.",
+   "url": "https://visulite.com/shows/details/showID/11106",
+   "checked": "2026-12-28",
+   "id": "e445"
   },
   {
    "kind": "dated",
@@ -9405,7 +10287,27 @@
    "note": "Stand-up from comedian and podcaster Heather McMahan.",
    "url": "https://www.livenation.com/venue/KovZpZAEkA6A/ovens-auditorium-events",
    "checked": "2026-12-14",
-   "id": "e417"
+   "id": "e446"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "11:00 AM",
+   "title": "Brunch at the Barn",
+   "venue": "U.S. National Whitewater Center",
+   "area": "West Charlotte",
+   "zone": "charlotte",
+   "cat": "festival",
+   "tag": "Brunch",
+   "price": "$45",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Meet the Wildwoods farm animals, then a catered brunch with a mimosa at Jack's Garage. Check-in 10:45 AM.",
+   "url": "https://whitewater.org/dining/brunch-at-the-barn/",
+   "checked": "2026-12-28",
+   "ages": "21+",
+   "id": "e447"
   },
   {
    "kind": "dated",
@@ -9423,10 +10325,10 @@
    "priceTier": "ticketed",
    "note": "The Queer Eye star's stand-up tour. 18 and up.",
    "url": "https://www.blumenthalarts.org/events/detail/jonathan-van-ness-hot-healed-comedy-tour",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "ages": "18+",
    "kids": false,
-   "id": "e418"
+   "id": "e448"
   },
   {
    "kind": "dated",
@@ -9444,8 +10346,8 @@
    "priceTier": "ticketed",
    "note": "Star Wars Night.",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
-   "checked": "2026-12-14",
-   "id": "e419"
+   "checked": "2026-12-28",
+   "id": "e449"
   },
   {
    "kind": "dated",
@@ -9464,7 +10366,7 @@
    "url": "https://www.bechtler.org/musicmonday",
    "checked": "2026-12-14",
    "zone": "charlotte",
-   "id": "e420"
+   "id": "e450"
   },
   {
    "kind": "dated",
@@ -9483,7 +10385,7 @@
    "venue": "The Fillmore",
    "area": "NC Music Factory",
    "end": "2027-01-25",
-   "id": "e421"
+   "id": "e451"
   },
   {
    "kind": "dated",
@@ -9502,7 +10404,7 @@
    "note": "American Conference home game.",
    "url": "https://charlotte49ers.com/sports/mens-basketball/schedule/2026-27",
    "checked": "2026-12-14",
-   "id": "e422"
+   "id": "e452"
   },
   {
    "kind": "dated",
@@ -9521,8 +10423,8 @@
    "url": "https://visulite.com/shows/details/showID/11118",
    "ages": "16+",
    "end": "2027-01-26",
-   "checked": "2026-12-21",
-   "id": "e423"
+   "checked": "2026-12-28",
+   "id": "e453"
   },
   {
    "kind": "dated",
@@ -9541,7 +10443,7 @@
    "venue": "Dale F. Halton Arena",
    "area": "University City",
    "end": "2027-01-27",
-   "id": "e424"
+   "id": "e454"
   },
   {
    "kind": "dated",
@@ -9559,13 +10461,13 @@
    "priceTier": "ticketed",
    "note": "Staged reading about a WWII photo album found by a museum archivist, presented by the Stan Greenspon Holocaust Education Center. Recommended for ages 13+.",
    "url": "https://www.blumenthalarts.org/events/detail/here-are-the-bluberries",
-   "checked": "2026-11-30",
+   "checked": "2026-12-28",
    "times": [
     "11:00 AM",
     "7:00 PM"
    ],
    "ages": "13+",
-   "id": "e425"
+   "id": "e455"
   },
   {
    "kind": "dated",
@@ -9583,8 +10485,8 @@
    "priceTier": "ticketed",
    "note": "Singer-pianist Tony DeSare joins the orchestra for Billy Joel's songbook.",
    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-tony-desare-the-music-of-billy-joel",
-   "checked": "2026-12-14",
-   "id": "e426"
+   "checked": "2026-12-28",
+   "id": "e456"
   },
   {
    "kind": "dated",
@@ -9603,7 +10505,7 @@
    "venue": "The Fillmore",
    "area": "NC Music Factory",
    "end": "2027-01-28",
-   "id": "e427"
+   "id": "e457"
   },
   {
    "kind": "dated",
@@ -9621,12 +10523,12 @@
    "priceTier": "ticketed",
    "note": "Nashville stand-up comedian on her first theater tour. Two shows.",
    "url": "https://www.blumenthalarts.org/events/detail/amber-autry-happy-holler-tour",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "times": [
     "7:00 PM",
     "9:30 PM"
    ],
-   "id": "e428"
+   "id": "e458"
   },
   {
    "kind": "dated",
@@ -9644,8 +10546,28 @@
    "priceTier": "ticketed",
    "note": "The tenor brings his Romanza 30th Anniversary World Tour to Charlotte.",
    "url": "https://www.spectrumcentercharlotte.com/events/detail/andrea-bocelli-1",
-   "checked": "2026-12-14",
-   "id": "e429"
+   "checked": "2026-12-28",
+   "id": "e459"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "time": "8:00 PM",
+   "title": "Corduroy Cadets",
+   "venue": "Neighborhood Theatre",
+   "area": "NoDa",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "Tickets via Ticketmaster",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "Nashville folk/bluegrass quintet touring their debut EP; opener Wyatt Pike. Doors 7 PM.",
+   "url": "https://neighborhoodtheatre.com/event/corduroy-cadets-live-in-concert/",
+   "checked": "2026-12-28",
+   "ages": "18+",
+   "id": "e460"
   },
   {
    "kind": "dated",
@@ -9665,7 +10587,7 @@
    "url": "https://ganttcenter.org/calendar/opening-celebration-harmony-of-light/",
    "end": "2027-01-29",
    "checked": "2026-12-21",
-   "id": "e430"
+   "id": "e461"
   },
   {
    "kind": "dated",
@@ -9685,8 +10607,27 @@
    "ongoing": true,
    "note": "About 15 Tanner paintings and etchings, shown with work by Thomas Eakins, Edward Mitchell Banister and others, marking 90 years since his death. Gallery East, 3rd floor.",
    "url": "https://ganttcenter.org/exhibitions/harmony-of-light/",
-   "checked": "2026-12-21",
-   "id": "e431"
+   "checked": "2026-12-28",
+   "id": "e462"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "time": "8:00 PM",
+   "title": "Jolene Reunion",
+   "venue": "Visulite Theatre",
+   "area": "Elizabeth",
+   "zone": "charlotte",
+   "cat": "music",
+   "tag": "Concert",
+   "price": "$25 adv / $30 day of",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "With Time Parade and Leisure McCorkle. Doors 7 PM.",
+   "url": "https://visulite.com/shows/details/showID/11122",
+   "checked": "2026-12-28",
+   "id": "e463"
   },
   {
    "kind": "dated",
@@ -9709,7 +10650,7 @@
    "note": "Smooth-jazz veterans play two sets nightly, 6 and 8:30 PM.",
    "url": "https://www.uptowncharlotte.com/do/pieces-of-a-dream",
    "checked": "2026-12-21",
-   "id": "e432"
+   "id": "e464"
   },
   {
    "kind": "dated",
@@ -9741,7 +10682,7 @@
      "8:45 PM"
     ]
    },
-   "id": "e433"
+   "id": "e465"
   },
   {
    "kind": "dated",
@@ -9760,7 +10701,47 @@
    "venue": "Belk Theater, Blumenthal",
    "area": "Uptown",
    "end": "2027-01-30",
-   "id": "e434"
+   "id": "e466"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "time": "4:00 PM",
+   "title": "Checkers vs. Utica Comets",
+   "venue": "Bojangles Coliseum",
+   "area": "East Charlotte",
+   "zone": "charlotte",
+   "cat": "sports",
+   "tag": "AHL",
+   "price": "Tickets",
+   "free": false,
+   "priceTier": "ticketed",
+   "note": "",
+   "url": "https://charlottecheckers.com/schedule/promotions",
+   "checked": "2026-12-14",
+   "id": "e467"
+  },
+  {
+   "kind": "dated",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "time": "3:00 PM",
+   "title": "Children's Lunar New Year Showcase",
+   "venue": "Knight Theater",
+   "area": "Uptown",
+   "zone": "charlotte",
+   "cat": "arts",
+   "tag": "Theater",
+   "price": "From $9.50",
+   "free": false,
+   "priceTier": "under20",
+   "note": "Charlotte Chinese Story Time presents 22 performances: Chinese dance, Peking opera, taiko drumming, South/Southeast Asian dance, orchestra, family chorus, fashion show.",
+   "url": "https://www.blumenthalarts.org/events/detail/2027-childrens-lunar-new-year-showcase",
+   "checked": "2026-12-28",
+   "kids": true,
+   "id": "e468",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -9781,26 +10762,7 @@
    "kids": true,
    "end": "2027-01-30",
    "checked": "2026-12-21",
-   "id": "e435"
-  },
-  {
-   "kind": "dated",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "time": "4:00 PM",
-   "title": "Checkers vs. Utica Comets",
-   "venue": "Bojangles Coliseum",
-   "area": "East Charlotte",
-   "zone": "charlotte",
-   "cat": "sports",
-   "tag": "AHL",
-   "price": "Tickets",
-   "free": false,
-   "priceTier": "ticketed",
-   "note": "",
-   "url": "https://charlottecheckers.com/schedule/promotions",
-   "checked": "2026-12-14",
-   "id": "e436"
+   "id": "e469"
   },
   {
    "kind": "dated",
@@ -9820,7 +10782,8 @@
    "url": "https://whitewater.org/race/frigid-trail-race-and-plunge",
    "checked": "2026-12-14",
    "outdoor": true,
-   "id": "e437"
+   "id": "e470",
+   "season": "winter"
   },
   {
    "kind": "dated",
@@ -9828,7 +10791,7 @@
    "free": false,
    "priceTier": "ticketed",
    "price": "Tickets",
-   "checked": "2026-12-07",
+   "checked": "2026-12-28",
    "note": "",
    "start": "2027-01-30",
    "time": "2:30 PM",
@@ -9839,7 +10802,7 @@
    "venue": "Stage Door Theater, Blumenthal",
    "area": "Uptown",
    "end": "2027-01-30",
-   "id": "e438"
+   "id": "e471"
   },
   {
    "kind": "dated",
@@ -9859,8 +10822,8 @@
    "ages": "18+",
    "kids": false,
    "end": "2027-01-30",
-   "checked": "2026-12-21",
-   "id": "e439"
+   "checked": "2026-12-28",
+   "id": "e472"
   },
   {
    "kind": "dated",
@@ -9879,7 +10842,7 @@
    "note": "The '90s R&B group on tour.",
    "url": "https://www.concertlands.com/venues/s/north-carolina/c/charlotte/v/ovens-auditorium/pages/0",
    "checked": "2026-12-14",
-   "id": "e440"
+   "id": "e473"
   },
   {
    "kind": "dated",
@@ -9898,7 +10861,7 @@
    "note": "K-Pop themed afternoon game.",
    "url": "https://charlottecheckers.com/schedule/promotions",
    "checked": "2026-12-14",
-   "id": "e441"
+   "id": "e474"
   },
   {
    "kind": "dated",
@@ -9917,7 +10880,7 @@
    "note": "HBCU Night.",
    "url": "https://www.spectrumcentercharlotte.com/events/calendar/2027/01",
    "checked": "2026-12-14",
-   "id": "e442"
+   "id": "e475"
   },
   {
    "kind": "dated",
@@ -9936,111 +10899,8 @@
    "url": "https://neighborhoodtheatre.com/event/the-rock-roll-playhouse-music-of-the-grateful-dead-more-for-kids/",
    "kids": true,
    "end": "2027-01-31",
-   "checked": "2026-12-21",
-   "id": "e443"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Thu"
-   ],
-   "time": "9:00 PM",
-   "title": "Karaoke Thursdays",
-   "venue": "Hattie's Tap & Tavern",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Karaoke",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Weekly karaoke at the neighborhood dive on The Plaza.",
-   "url": "https://www.charlotteonthecheap.com/hatties-tap-tavern/",
-   "checked": "2026-12-24",
-   "id": "e445"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "6:00 PM",
-   "endTime": "9:00 PM",
-   "title": "The Bo-Stevens",
-   "venue": "The Thirsty Beaver Saloon",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Concert",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Free honky-tonk show.",
-   "url": "https://www.charlotteonthecheap.com/thirsty-beaver/",
-   "checked": "2026-12-27",
-   "id": "e446"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Mon"
-   ],
-   "time": "7:30 PM",
-   "title": "Bill Hanna Legacy Jazz Session",
-   "venue": "Petra's",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Jazz",
-   "price": "$7 advance, $10 door",
-   "free": false,
-   "priceTier": "under20",
-   "note": "Weekly jazz session; doors at 7 PM.",
-   "url": "https://www.charlotteonthecheap.com/petras/",
-   "checked": "2026-12-24",
-   "id": "e447"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "9:00 PM",
-   "title": "NYE at Petra's: Carolina Down Boys, Noir Noir, Sinners & Saints, La Brava",
-   "venue": "Petra's",
-   "area": "Plaza Midwood",
-   "zone": "charlotte",
-   "cat": "music",
-   "tag": "Concert",
-   "price": "$15 + fees",
-   "free": false,
-   "priceTier": "under20",
-   "ages": "21+",
-   "kids": false,
-   "note": "New Year's Eve live music with four bands.",
-   "url": "https://www.charlotteonthecheap.com/petras/",
-   "checked": "2026-12-24",
-   "season": "holidays",
-   "id": "e448"
-  },
-  {
-   "kind": "weekly",
-   "days": [
-    "Mon"
-   ],
-   "time": "6:30 PM",
-   "endTime": "9:30 PM",
-   "title": "Game Night",
-   "venue": "Urban District Market",
-   "area": "Villa Heights",
-   "zone": "charlotte",
-   "cat": "games",
-   "tag": "Game Night",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Free weekly game night at the North Davidson food hall.",
-   "url": "https://www.charlotteonthecheap.com/urban-district-market/",
-   "checked": "2026-12-24",
-   "id": "e449"
+   "checked": "2026-12-28",
+   "id": "e476"
   }
  ],
  "deals": [
@@ -10092,7 +10952,7 @@
    "area": "Wesley Heights",
    "deal": "$1 wings 4–10 PM, $8 Moscow Mules",
    "url": "https://www.townbrewing.com/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10102,7 +10962,7 @@
    "area": "Wesley Heights",
    "deal": "Kids eat free",
    "url": "https://www.townbrewing.com/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10112,7 +10972,7 @@
    "area": "Wesley Heights",
    "deal": "Half-off wine bottles from 4 PM",
    "url": "https://www.townbrewing.com/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10122,7 +10982,7 @@
    "area": "NoDa",
    "deal": "Mug Club: $5 20 oz pours on select beers",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10132,7 +10992,7 @@
    "area": "NoDa",
    "deal": "Half off all whiskey and bourbon",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10142,7 +11002,7 @@
    "area": "North End",
    "deal": "$2 off can pours",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10152,7 +11012,7 @@
    "area": "North End",
    "deal": "$4 cheese slices, $5 pepperoni",
    "url": "https://heistbrewery.com/events/upcoming-events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10182,7 +11042,7 @@
    "area": "East Charlotte",
    "deal": "$6 Guinness at trivia",
    "url": "https://hopclt.com/trivia-nights-charlotte",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10192,7 +11052,7 @@
    "area": "Wesley Heights",
    "deal": "25% off apps and flatbreads for teachers",
    "url": "https://www.townbrewing.com/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10302,23 +11162,13 @@
   },
   {
    "days": [
-    "Thu"
-   ],
-   "venue": "Suffolk Punch Birkdale",
-   "area": "Huntersville",
-   "deal": "$5 beers all night (Drunken Spelling Bee)",
-   "url": "https://suffolkpunchbrewing.com/event/drunken-spelling-bee-birkdale-7/",
-   "checked": "2026-11-23"
-  },
-  {
-   "days": [
     "Mon"
    ],
    "venue": "Sugar Creek Brewing",
    "area": "South End",
    "deal": "$5 margaritas",
    "url": "https://sugarcreekbrewing.com/event-calendar/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10328,7 +11178,7 @@
    "area": "South End",
    "deal": "$5 pints and $6 32 oz fills",
    "url": "https://sugarcreekbrewing.com/event-calendar/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10368,7 +11218,7 @@
    "area": "South End",
    "deal": "Rotating $5 beer special and $12 signature burger with fries (football season)",
    "url": "https://woodenrobotbrewery.com/events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10378,7 +11228,7 @@
    "area": "NoDa",
    "deal": "Rotating $5 beer special (football season)",
    "url": "https://woodenrobotbrewery.com/events/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10398,7 +11248,7 @@
    "area": "NoDa",
    "deal": "$12 pitchers of Rewind Lager (3–10 PM)",
    "url": "https://www.birdsongbrewing.com/tap-room-weekly-specials",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10408,7 +11258,7 @@
    "area": "NoDa",
    "deal": "Tappy Tuesday: rotating $4 draft special (3–10 PM)",
    "url": "https://www.birdsongbrewing.com/tap-room-weekly-specials",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10418,7 +11268,7 @@
    "area": "NoDa",
    "deal": "$4 pints of Higher Ground IPA, Lazy Bird Brown and Jalapeño Pale Ale (3–10 PM)",
    "url": "https://www.birdsongbrewing.com/tap-room-weekly-specials",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10428,7 +11278,7 @@
    "area": "NoDa",
    "deal": "$6 mimosas (11 AM–8 PM)",
    "url": "https://www.birdsongbrewing.com/tap-room-weekly-specials",
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   },
   {
    "days": [
@@ -10838,7 +11688,7 @@
    "freeTimes": "Free Wednesdays 5–9 PM; Bank of America Museums on Us Jan 2–3",
    "cost": "Admission",
    "kids": null,
-   "highlight": "Last weeks: Yashua Klos: Cornerstones (to Jan 22); Sown Together and Repossessions (to Jan 24). New: Harmony of Light: Henry Ossawa Tanner opens Jan 29 with a free 6–9 PM celebration. Free MLK Day program Jan 18, 9 AM–5 PM; free Living Archive talk Jan 20",
+   "highlight": "Last weeks: Forget Me Not and Yashua Klos: Cornerstones (to Jan 22); Sown Together and Repossessions (to Jan 24). New: Harmony of Light: Henry Ossawa Tanner opens Jan 29 (to Jun 6) with a free 6–9 PM celebration. Free MLK Day program Jan 18; free Living Archive talk Jan 20. Free Wednesdays 5–9 PM",
    "url": "https://www.ganttcenter.org/exhibitions",
    "zone": "charlotte"
   },
@@ -10862,7 +11712,7 @@
    "freeTimes": "$3 per person with EBT or WIC",
    "cost": "Admission",
    "kids": true,
-   "highlight": "Last chance: Julia Child: A Recipe for Life closes Jan 17. Laser Nights: Michael Jackson Jan 8, 6 PM; Science on the Rocks (21+) Jan 15. More 45th-anniversary exhibits coming through 2027",
+   "highlight": "Last days: Snow Days (to Jan 3). Julia Child: A Recipe for Life closes Jan 17. Sensory-friendly hours Jan 3; Laser Nights: Michael Jackson Jan 8, 6 PM; Science on the Rocks (21+) Jan 15. 45th-anniversary season brings five new exhibits through Sept 2027",
    "url": "https://discoveryplace.org/visit/exhibitions",
    "zone": "charlotte"
   },
@@ -10886,7 +11736,7 @@
    "freeTimes": "Free for ages 0–3 and members; Bank of America Museums on Us first Saturday of the month; free/reduced with SNAP/EBT (Museums for All)",
    "cost": "$15 adults; $12 seniors, students, ages 4–17",
    "kids": true,
-   "highlight": "Open Tue–Sat 11 AM–5 PM. Twelfth Night (21+) Sat, Jan 9, 6–9 PM; African American Heritage Festival Feb 27",
+   "highlight": "Open Tue–Sat 11 AM–5 PM. Twelfth Night (21+) Sat, Jan 9, 6–9 PM; African American Heritage Festival Sat, Feb 27, 10 AM–5 PM; Women in the Revolution lecture & tea Mar 27",
    "url": "https://charlottemuseum.org/programs-events/events/",
    "zone": "charlotte"
   },
@@ -10898,7 +11748,7 @@
    "freeTimes": "",
    "cost": "Event pricing",
    "kids": null,
-   "highlight": "No events on the calendar Dec 14–Jan 31 except the This Is Our New South mobile exhibit for MLK Day at One Independence Center, 10 AM–1 PM (registration)",
+   "highlight": "No permanent home right now (future home planned in South End). MLK Family Day Jan 18, 10 AM–1 PM at One Independence Center: children's storytime, hands-on activities, performances and the This Is Our New South mobile exhibit",
    "url": "https://www.museumofthenewsouth.org/exhibition/this-is-our-new-south/",
    "zone": "charlotte"
   },
@@ -10922,7 +11772,7 @@
    "freeTimes": "Always free",
    "cost": "Free",
    "kids": true,
-   "highlight": "Free Historical Hearth Cooks holiday cooking demo Sat, Dec 19, 10 AM–2 PM; tatting demos Thursdays 10 AM–2 PM; Twelfth Night talk Sat, Jan 2, 11 AM. Open Tue–Sat 9 AM–5 PM",
+   "highlight": "Always free. Closed Dec 28 and Jan 1. Twelfth Night talk Sat, Jan 2, 11 AM; tatting demos Thursdays 10 AM–2 PM. Open Tue–Sat 9 AM–5 PM",
    "url": "https://jameskpolk.net/events.html",
    "zone": "nearby"
   },
@@ -10946,7 +11796,7 @@
    "freeTimes": "Free for members and kids 10 and under",
    "cost": "$10 adults",
    "kids": true,
-   "highlight": "Open Wed–Sat 10 AM–5 PM. Story Time & More Dec 14 & Jan 11, 10 AM; lectures: log buildings Jan 19 (6:30 PM), Night Magic Jan 21 (10 AM); adult bird walk Jan 25, 2:30 PM",
+   "highlight": "Open Wed–Sat 10 AM–5 PM. Story Time & More Jan 11, 10 AM; lectures: log buildings Jan 19 (6:30 PM), Night Magic Jan 21 (10 AM); adult bird walk Jan 25, 2:30 PM",
    "url": "https://winghavengardens.org/visit",
    "zone": "charlotte"
   }
@@ -11028,14 +11878,6 @@
    "Bojangles Coliseum": {
     "lat": 35.20502,
     "lon": -80.79517
-   },
-   "Booth Playhouse, Blumenthal": {
-    "lat": 35.22739,
-    "lon": -80.84165,
-    "rail": {
-     "st": "CTC/Arena",
-     "mi": 0.2
-    }
    },
    "Brewers at 4001 Yancey": {
     "lat": 35.18667,
@@ -11690,11 +12532,6 @@
     "lat": 35.22743,
     "lon": -80.83833
    },
-   "Downtown McAdenville": {
-    "lat": 35.26226,
-    "lon": -81.08398,
-    "approx": true
-   },
    "Greenville Memorial AME Zion Church": {
     "lat": 35.26963,
     "lon": -80.77332,
@@ -11714,14 +12551,6 @@
    "Stowe Park, Belmont": {
     "lat": 35.24188,
     "lon": -81.03953
-   },
-   "VAPA Center": {
-    "lat": 35.23169,
-    "lon": -80.83545,
-    "rail": {
-     "st": "9th Street",
-     "mi": 0.2
-    }
    },
    "Kanna Collective": {
     "lat": 35.21221,
@@ -11822,10 +12651,6 @@
      "st": "CTC/Arena",
      "mi": 0.1
     }
-   },
-   "The Ballantyne Hotel": {
-    "lat": 35.05655,
-    "lon": -80.84819
    },
    "Snug Harbor": {
     "lat": 35.21997,
@@ -11936,10 +12761,6 @@
     "lon": -80.84384,
     "approx": true
    },
-   "Fonta Flora Brewery Optimist Hall": {
-    "lat": 35.23433,
-    "lon": -80.82728
-   },
    "Matthews Community Center": {
     "lat": 35.11595,
     "lon": -80.72244,
@@ -11952,22 +12773,6 @@
      "st": "JW Clay Boulevard/UNC Charlotte",
      "mi": 0.3
     }
-   },
-   "The Asbury": {
-    "lat": 35.22889,
-    "lon": -80.84115,
-    "rail": {
-     "st": "CTC/Arena",
-     "mi": 0.3
-    }
-   },
-   "Tommy's Pub": {
-    "lat": 35.21831,
-    "lon": -80.81297
-   },
-   "The Thirsty Beaver Saloon": {
-    "lat": 35.22134,
-    "lon": -80.81732
    },
    "Petra's": {
     "lat": 35.21886,
@@ -12100,6 +12905,44 @@
     "lon": -80.81447,
     "rail": {
      "st": "25th Street",
+     "mi": 0.2
+    }
+   },
+   "Lake Norman State Park": {
+    "lat": 35.66153,
+    "lon": -80.94654
+   },
+   "Sheraton Charlotte Hotel": {
+    "lat": 35.21646,
+    "lon": -80.83754,
+    "rail": {
+     "st": "3rd Street/Convention Center",
+     "mi": 0.7
+    }
+   },
+   "The Lost Plot": {
+    "lat": 35.21903,
+    "lon": -80.80007
+   },
+   "Piedmont Unitarian Universalist Church": {
+    "lat": 35.33415,
+    "lon": -80.77292
+   },
+   "Mother's Comfort Food & Cocktails": {
+    "lat": 35.17356,
+    "lon": -80.84995
+   },
+   "Small Bar Morehead": {
+    "lat": 35.23287,
+    "lon": -80.86436,
+    "approx": true
+   },
+   "Small Bar NoDa": {
+    "lat": 35.24699,
+    "lon": -80.80578,
+    "approx": true,
+    "rail": {
+     "st": "36th Street",
      "mi": 0.2
     }
    }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 6,
+   "players": 9,
    "cap": 84,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 11,
+   "players": 13,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 3,
+   "players": 5,
    "cap": 100,
    "regOpen": true
   },
@@ -150,6 +150,21 @@
    "close": false,
    "players": 2,
    "cap": null,
+   "regOpen": true
+  },
+  {
+   "name": "Renske3 Presented By The Disc Office, Renny Renovators, and KK & CO Realty",
+   "url": "https://www.discgolfscene.com/tournaments/Renske3_2027_2026",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "tier": "PDGA B-tier",
+   "format": "",
+   "course": "Renaissance Park Renske DGC",
+   "city": "Charlotte",
+   "state": "NC",
+   "close": true,
+   "players": 9,
+   "cap": 72,
    "regOpen": true
   }
  ],

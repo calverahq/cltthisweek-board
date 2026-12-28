@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "method": "(one entry per thread or article, never per comment):\n  Reddit or forum thread from locals ... 3 points, +2 if it was a top-voted pick or named by 3+ commenters\n  Local guide or article ............... 2 points if from the last ~2 years, 1.5 if 2-3 years old, 1 if older or undated\n  Seen only in a search snippet ........ half points\n  Sources more than 3 years old count half (threads too).\nTies go to the place with more independent sources. Places not confirmed open are held back, unless someone recommended them in the last 12 months.",
  "categories": [
   {
@@ -242,6 +242,51 @@
      "rank": 4
     },
     {
+     "name": "Albertine",
+     "area": "Uptown",
+     "address": "525 S Tryon St, Charlotte, NC 28202",
+     "website": "https://www.albertinerestaurant.com/",
+     "price": "$$$$",
+     "cuisine": "Mediterranean, wood-fired",
+     "why": "Observer's editor picked the meze platter and wood-grilled steelhead trout as his top meal of the year, praising the service.",
+     "score": 10,
+     "threads": 0,
+     "guides": 5,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
+       "date": "2026-10-22",
+       "label": "visitnc.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
+       "date": "2026-10-22",
+       "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
+       "date": "2026-11-09",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 5
+    },
+    {
      "name": "Fin & Fino",
      "area": "Uptown",
      "address": "135 Levine Avenue of the Arts, Ste 100, Charlotte, NC 28202",
@@ -290,7 +335,7 @@
        "label": "The Infatuation"
       }
      ],
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "La Belle Hélène",
@@ -332,45 +377,6 @@
        "type": "article",
        "url": "https://unpretentiouspalate.com/2026-holiday-guide-christmas-dine-in-and-take-out-spots/",
        "date": "2026-12-08",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 6
-    },
-    {
-     "name": "Albertine",
-     "area": "Uptown (Duke Energy Plaza)",
-     "address": "525 S Tryon St Ste 125, Charlotte, NC 28202",
-     "website": "https://www.albertinerestaurant.com/",
-     "price": "$$$",
-     "cuisine": "Mediterranean with Southern influences",
-     "why": "The Kindred team's Uptown dining room mixes Mediterranean cooking with Southern touches and was newly Michelin-recommended in 2026. Its take on shrimp cocktail is chilled deepwater shrimp with a garlicky black-mustard toum.",
-     "score": 8,
-     "threads": 0,
-     "guides": 4,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.visitnc.com/media/news-release/michelin-toasts-new-class-nc-restaurants",
-       "date": "2026-10-22",
-       "label": "visitnc.com"
-      },
-      {
-       "type": "article",
-       "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
-       "date": "2026-10-22",
-       "label": "WSOC"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
-       "date": "2026-11-09",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
-       "date": "2026-12-03",
        "label": "Unpretentious Palate"
       }
      ],
@@ -539,6 +545,45 @@
      "rank": 11
     },
     {
+     "name": "PostScript",
+     "area": "Plaza Shamrock (East Charlotte)",
+     "address": "2121 Shamrock Dr, Charlotte, NC 28205",
+     "website": "https://www.postscriptrestaurant.com/",
+     "price": "$$$",
+     "cuisine": "European-leaning comfort food",
+     "why": "Small husband-and-wife restaurant in the old Letty's space with a short seasonal menu, mains in the mid-$20s to low-$30s. A reader singled out the steak frites and Caesar, and it made Axios's best-new list for 2026. Book ahead; it does tarot nights on the 21st.",
+     "score": 7.0,
+     "threads": 0,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
+       "date": "2026-11-09",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.diningandcooking.com/2931743/charlottes-italian-seafood-spots-stand-out-in-readers-best-meals-of-2026/",
+       "date": "2026-12-22",
+       "label": "diningandcooking.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 12
+    },
+    {
      "name": "Spaghett",
      "area": "Uptown (Fourth Ward)",
      "address": "224 W 10th St, Charlotte, NC 28202",
@@ -575,7 +620,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Sea Level NC",
@@ -614,7 +659,7 @@
        "label": "stacker.com"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Yunta Nikkei",
@@ -647,7 +692,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
      "name": "L'Ostrica",
@@ -680,7 +725,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 15
+     "rank": 16
     },
     {
      "name": "Mariposa",
@@ -719,7 +764,40 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 16
+     "rank": 17
+    },
+    {
+     "name": "Zamindar's Clubhouse",
+     "area": "South End",
+     "address": "155 New Bern St, Charlotte, NC 28203",
+     "website": "https://zamindarsclubhouse.com/",
+     "price": "$$$",
+     "cuisine": "Modern Indian",
+     "why": "Another Observer staffer's best dish of the year was the charred Kasauli lemon chicken from the shared plates.",
+     "score": 5.0,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
+       "date": "2026-11-21",
+       "label": "Scoop Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 18
     },
     {
      "name": "The Artisan's Palate",
@@ -752,34 +830,7 @@
        "label": "The Infatuation"
       }
      ],
-     "rank": 17
-    },
-    {
-     "name": "PostScript",
-     "area": "Plaza Shamrock (east of Plaza Midwood)",
-     "address": "2121 Shamrock Dr, Charlotte, NC 28205",
-     "website": "https://www.postscriptrestaurant.com/",
-     "price": "$$",
-     "cuisine": "French, Italian and American comfort food",
-     "why": "Husband-and-wife neighborhood spot in the old Letty's space doing seasonal European-leaning comfort dishes like chicken scarpariello and mushroom stroganoff cavatelli; warm, low-key room for a relaxed date.",
-     "score": 4,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/unpretentious-palates-2026-people-of-the-year/",
-       "date": "2026-11-09",
-       "label": "Unpretentious Palate"
-      },
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      }
-     ],
-     "rank": 18
+     "rank": 19
     },
     {
      "name": "Seaboy",
@@ -804,33 +855,6 @@
        "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
        "date": "2026-12-03",
        "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 19
-    },
-    {
-     "name": "Zamindar's Clubhouse",
-     "area": "South End",
-     "address": "155 New Bern St, Charlotte, NC 28203",
-     "website": "https://zamindarsclubhouse.com/",
-     "price": "$$$",
-     "cuisine": "Upscale Indian, cocktail lounge",
-     "why": "Modern, fine-dining take on Indian food with a cocktail lounge attached. It opened in early 2026 and quickly became one of the hardest South End tables to book; Axios put it on its list of the year's best new restaurants.",
-     "score": 3.0,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.scoopcharlotte.com/2026/11/21/add-these-new-charlotte-restaurants-to-your-foodie-bucket-list/",
-       "date": "2026-11-21",
-       "label": "Scoop Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
-       "date": "2026-12-18",
-       "label": "Axios Charlotte"
       }
      ],
      "rank": 20
@@ -968,6 +992,27 @@
      "rank": 26
     },
     {
+     "name": "Guard and Grace",
+     "area": "South End",
+     "address": "111 E Carson Blvd Ste 100, Charlotte, NC 28203",
+     "website": "https://www.google.com/maps/search/?api=1&query=Guard+and+Grace+111+E+Carson+Blvd+Charlotte",
+     "price": "$$$$",
+     "cuisine": "Modern steakhouse",
+     "why": "Polished steakhouse in the Queensbridge Collective tower. An Observer editor's meal of the year was the black cod in yuzu butter, and the big chocolate chip cookies are the dessert to split.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 27
+    },
+    {
      "name": "Steak 48",
      "area": "SouthPark",
      "address": "4425 Sharon Rd, Charlotte, NC 28211",
@@ -986,7 +1031,7 @@
        "label": "Unpretentious Palate"
       }
      ],
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "The Asbury",
@@ -1007,7 +1052,28 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 28
+     "rank": 29
+    },
+    {
+     "name": "The Belly of the Whale",
+     "area": "Cotswold",
+     "address": "4422 Colwick Rd, Charlotte, NC 28211",
+     "website": "https://www.google.com/maps/search/?api=1&query=The+Belly+of+the+Whale+4422+Colwick+Rd+Charlotte",
+     "price": "$$$",
+     "cuisine": "North Carolina coastal seafood",
+     "why": "Seafood spot in the former Pizza Peel space that sources almost entirely from the North Carolina coast. A reader named the blue crab cake and Carolina gold barbecue shrimp among the best things she ate this year.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.diningandcooking.com/2931743/charlottes-italian-seafood-spots-stand-out-in-readers-best-meals-of-2026/",
+       "date": "2026-12-22",
+       "label": "diningandcooking.com"
+      }
+     ],
+     "rank": 30
     }
    ]
   },
@@ -1387,6 +1453,51 @@
    "blurb": "Great food for around $15 or less a person.",
    "places": [
     {
+     "name": "Lang Van",
+     "area": "East Charlotte",
+     "address": "3019 Shamrock Dr, Charlotte, NC 28215",
+     "website": "https://www.google.com/maps/search/?api=1&query=Lang+Van+3019+Shamrock+Dr+Charlotte",
+     "price": "$",
+     "cuisine": "Vietnamese",
+     "why": "Bib Gourmand Vietnamese stalwart; an Observer reporter's cold-day go-to is the sweet potato curry soup.",
+     "score": 9,
+     "threads": 1,
+     "guides": 4,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
+       "date": "2026-03",
+       "label": "The Infatuation"
+      },
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2022/05/19/50-cheap-eats-charlotte-89766",
+       "date": "2022-05",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://aol.com/best-restaurants-grab-cheap-dinner-100000975.html",
+       "date": "undated (syndicated local list)",
+       "label": "aol.com"
+      },
+      {
+       "type": "forum",
+       "url": "https://www.fishbowlapp.com/post/just-moved-to-the-city-and-im-excited-to-get-out-and-try-some-new-restaurants-whats-your-all-time-favorite-spot-to-grab-a-bite",
+       "date": "c.2022",
+       "label": "fishbowlapp.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 1
+    },
+    {
      "name": "Pinky's Westside Grill",
      "area": "Wesley Heights / FreeMoreWest (also Huntersville)",
      "address": "1600 W Morehead St, Charlotte, NC 28208",
@@ -1415,45 +1526,6 @@
        "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
        "date": "2025-06",
        "label": "r/Charlotte thread"
-      }
-     ],
-     "rank": 1
-    },
-    {
-     "name": "Lang Van",
-     "area": "East Charlotte",
-     "address": "3019 Shamrock Dr, Charlotte, NC 28215",
-     "website": "https://www.google.com/maps/search/?api=1&query=Lang+Van+3019+Shamrock+Dr+Charlotte",
-     "price": "$",
-     "cuisine": "Vietnamese",
-     "why": "Beloved family-run Vietnamese spot with huge menu, pho and curries at low prices.",
-     "score": 7,
-     "threads": 1,
-     "guides": 3,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.theinfatuation.com/charlotte/guides/best-restaurants-charlotte",
-       "date": "2026-03",
-       "label": "The Infatuation"
-      },
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2022/05/19/50-cheap-eats-charlotte-89766",
-       "date": "2022-05",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://aol.com/best-restaurants-grab-cheap-dinner-100000975.html",
-       "date": "undated (syndicated local list)",
-       "label": "aol.com"
-      },
-      {
-       "type": "forum",
-       "url": "https://www.fishbowlapp.com/post/just-moved-to-the-city-and-im-excited-to-get-out-and-try-some-new-restaurants-whats-your-all-time-favorite-spot-to-grab-a-bite",
-       "date": "c.2022",
-       "label": "fishbowlapp.com"
       }
      ],
      "rank": 2
@@ -1525,6 +1597,39 @@
      "rank": 4
     },
     {
+     "name": "Common Market",
+     "area": "Plaza Midwood / South End / Oakwold",
+     "address": "",
+     "website": "https://www.google.com/maps/search/?api=1&query=Common+Market+Charlotte",
+     "price": "$",
+     "cuisine": "Deli and bottle shop",
+     "why": "An Observer reporter's pick: the $12 Bull Durham banh mi, best ordered at lunch.",
+     "score": 4,
+     "threads": 0,
+     "guides": 3,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2022/05/19/50-cheap-eats-charlotte-89766",
+       "date": "2022-05",
+       "label": "Axios Charlotte"
+      },
+      {
+       "type": "article",
+       "url": "https://www.waywardblog.com/?p=10013",
+       "date": "2022-01 (updated 2026-05)",
+       "label": "waywardblog.com"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 5
+    },
+    {
      "name": "Curry Gate",
      "area": "Optimist Park / North End",
      "address": "630 W 24th St, Charlotte, NC 28206",
@@ -1549,7 +1654,7 @@
        "label": "aol.com"
       }
      ],
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Rhino Market & Deli",
@@ -1576,7 +1681,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Skrimp Shack",
@@ -1603,7 +1708,7 @@
        "label": "r/Charlotte thread"
       }
      ],
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Mert's Heart & Soul",
@@ -1630,7 +1735,7 @@
        "label": "aol.com"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "The Diamond",
@@ -1655,33 +1760,6 @@
        "url": "https://www.axios.com/local/charlotte/2022/05/19/50-cheap-eats-charlotte-89766",
        "date": "2022-05",
        "label": "Axios Charlotte"
-      }
-     ],
-     "rank": 9
-    },
-    {
-     "name": "Common Market",
-     "area": "South End, Plaza Midwood, Oakwold",
-     "address": "",
-     "website": "https://www.google.com/maps/search/?api=1&query=Common+Market+Charlotte",
-     "price": "$",
-     "cuisine": "Deli, bottle shop",
-     "why": "Laid-back deli/bottle shop with cheap sandwiches and patio hangs.",
-     "score": 2,
-     "threads": 0,
-     "guides": 2,
-     "sources": [
-      {
-       "type": "article",
-       "url": "https://www.axios.com/local/charlotte/2022/05/19/50-cheap-eats-charlotte-89766",
-       "date": "2022-05",
-       "label": "Axios Charlotte"
-      },
-      {
-       "type": "article",
-       "url": "https://www.waywardblog.com/?p=10013",
-       "date": "2022-01 (updated 2026-05)",
-       "label": "waywardblog.com"
       }
      ],
      "rank": 10
@@ -1741,6 +1819,27 @@
      "rank": 12
     },
     {
+     "name": "Mezzo Market",
+     "area": "Plaza Midwood",
+     "address": "2212 The Plaza, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Mezzo+Market+2212+The+Plaza+Charlotte",
+     "price": "$",
+     "cuisine": "Mediterranean market and cafe",
+     "why": "Neighborhood market counter whose lentil, kale and vegetable soup runs about $8 and is good enough that it sells out.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 13
+    },
+    {
      "name": "Mochi's Deli",
      "area": "Dilworth (Dilworth Crossing)",
      "address": "2216 Park Rd, Charlotte, NC 28203",
@@ -1759,7 +1858,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Olivelli Deli",
@@ -1780,7 +1879,7 @@
        "label": "Scoop Charlotte"
       }
      ],
-     "rank": 14
+     "rank": 15
     },
     {
      "name": "Kabab-Je Rotisserie & Grille",
@@ -1801,7 +1900,7 @@
        "label": "waywardblog.com"
       }
      ],
-     "rank": 15
+     "rank": 16
     }
    ]
   },
@@ -3281,6 +3380,69 @@
    "blurb": "Barbecue, fried chicken, meat-and-threes and soul food.",
    "places": [
     {
+     "name": "Midwood Smokehouse",
+     "area": "Plaza Midwood",
+     "address": "1401 Central Ave, Charlotte, NC 28205",
+     "website": "https://midwoodsmokehouse.com/",
+     "price": "$$",
+     "cuisine": "Barbecue",
+     "why": "Observer pick for brisket burnt ends in a cola barbecue sauce with bacon-wrapped jalapenos on the side.",
+     "score": 15.0,
+     "threads": 1,
+     "guides": 7,
+     "sources": [
+      {
+       "type": "reddit",
+       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
+       "date": "2025-06",
+       "label": "r/Charlotte thread"
+      },
+      {
+       "type": "article",
+       "url": "https://cardinalpine.com/community/bbq-charlotte-reddit/",
+       "date": "2024-09",
+       "label": "cardinalpine.com"
+      },
+      {
+       "type": "article",
+       "url": "https://barbecuebros.co/category/best-of-charlotte-barbecue/",
+       "date": "2024-11",
+       "label": "barbecuebros.co"
+      },
+      {
+       "type": "article",
+       "url": "https://timeout.com/charlotte/restaurants/best-bbq-in-charlotte",
+       "date": "2023-05",
+       "label": "Time Out"
+      },
+      {
+       "type": "article",
+       "url": "https://www.aol.com/articles/north-carolinas-5-best-affordable-120000318.html",
+       "date": "n.d. (undated page, read 2026-10)",
+       "label": "aol.com"
+      },
+      {
+       "type": "article",
+       "url": "https://barbecuebros.co/rankings/charlotte-rankings/",
+       "date": "2023-11",
+       "label": "barbecuebros.co"
+      },
+      {
+       "type": "article",
+       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
+       "date": "2026-12-03",
+       "label": "Unpretentious Palate"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 1
+    },
+    {
      "name": "Sweet Lew's BBQ",
      "area": "Belmont (Charlotte)",
      "address": "923 Belmont Ave, Charlotte, NC 28205",
@@ -3350,63 +3512,6 @@
        "type": "article",
        "url": "https://unpretentiouspalate.com/where-to-celebrate-new-years-eve-in-charlotte/",
        "date": "2026-12-15",
-       "label": "Unpretentious Palate"
-      }
-     ],
-     "rank": 1
-    },
-    {
-     "name": "Midwood Smokehouse",
-     "area": "Plaza Midwood (plus Park Rd, Ballantyne, other locations)",
-     "address": "1401 Central Ave, Charlotte, NC 28205",
-     "website": "https://midwoodsmokehouse.com/",
-     "price": "$$",
-     "cuisine": "Barbecue, Tex-Mex leaning",
-     "why": "The sit-down barbecue spot locals send visitors to, known for brisket, ribs, queso and brisket tacos. It is also an easy way to cover a holiday potluck: order meats and sides by the tray from any location.",
-     "score": 13.0,
-     "threads": 1,
-     "guides": 6,
-     "sources": [
-      {
-       "type": "reddit",
-       "url": "https://reddit.sentinel-team.org/posts/1r6k63d/snapshots/2026-02-21T00%3A02%3A37.13455Z",
-       "date": "2025-06",
-       "label": "r/Charlotte thread"
-      },
-      {
-       "type": "article",
-       "url": "https://cardinalpine.com/community/bbq-charlotte-reddit/",
-       "date": "2024-09",
-       "label": "cardinalpine.com"
-      },
-      {
-       "type": "article",
-       "url": "https://barbecuebros.co/category/best-of-charlotte-barbecue/",
-       "date": "2024-11",
-       "label": "barbecuebros.co"
-      },
-      {
-       "type": "article",
-       "url": "https://timeout.com/charlotte/restaurants/best-bbq-in-charlotte",
-       "date": "2023-05",
-       "label": "Time Out"
-      },
-      {
-       "type": "article",
-       "url": "https://www.aol.com/articles/north-carolinas-5-best-affordable-120000318.html",
-       "date": "n.d. (undated page, read 2026-10)",
-       "label": "aol.com"
-      },
-      {
-       "type": "article",
-       "url": "https://barbecuebros.co/rankings/charlotte-rankings/",
-       "date": "2023-11",
-       "label": "barbecuebros.co"
-      },
-      {
-       "type": "article",
-       "url": "https://unpretentiouspalate.com/qa-holiday-covered-dish-takeout-shrimp-cocktails/",
-       "date": "2026-12-03",
        "label": "Unpretentious Palate"
       }
      ],
@@ -3582,6 +3687,27 @@
       }
      ],
      "rank": 7
+    },
+    {
+     "name": "Ken Cooks",
+     "area": "West Charlotte",
+     "address": "430 Old Little Rock Rd, Charlotte, NC 28214",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ken+Cooks+430+Old+Little+Rock+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Fried chicken and soul food sides",
+     "why": "The Observer food reporter's meal of the year: a crisp two-piece fried chicken plate with three sides for under $20, with the mac and cheese the standout and a friendly owner.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 8
     }
    ]
   },
@@ -3868,6 +3994,27 @@
       }
      ],
      "rank": 9
+    },
+    {
+     "name": "Sabores de Oaxaca",
+     "area": "East Charlotte (Central Ave)",
+     "address": "3654 Central Ave, Charlotte, NC 28205",
+     "website": "https://www.google.com/maps/search/?api=1&query=Sabores+de+Oaxaca+3654+Central+Ave+Charlotte",
+     "price": "$",
+     "cuisine": "Oaxacan, fast casual",
+     "why": "Counter-service spot from the Tacos El Nevado family that cooks only Oaxacan dishes, opened in May; it shows up on Axios's best new restaurants of 2026.",
+     "score": 1.0,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 10
     }
    ]
   },
@@ -4211,6 +4358,27 @@
       }
      ],
      "rank": 10
+    },
+    {
+     "name": "Luigi's Pizza",
+     "area": "Steele Creek",
+     "address": "13551 Steelecroft Pkwy, Charlotte, NC 28278",
+     "website": "https://www.google.com/maps/search/?api=1&query=Luigi's+Pizza+13551+Steelecroft+Pkwy+Charlotte",
+     "price": "$$",
+     "cuisine": "New York-style pizza and subs",
+     "why": "Longtime Steele Creek pizzeria an Observer reporter keeps going back to for New York-style pepperoni pies, a chef salad, Italian subs and cannoli; about $50 feeds two with leftovers.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 11
     }
    ]
   },
@@ -4497,10 +4665,10 @@
      "website": "https://langvanrestaurant.com/",
      "price": "$",
      "cuisine": "Vietnamese",
-     "why": "East Charlotte Vietnamese mainstay that held onto its Bib Gourmand in the 2026 Michelin guide.",
-     "score": 14.5,
+     "why": "Bib Gourmand Vietnamese stalwart; an Observer reporter's cold-day go-to is the sweet potato curry soup.",
+     "score": 16.5,
      "threads": 0,
-     "guides": 8,
+     "guides": 9,
      "sources": [
       {
        "type": "article",
@@ -4549,6 +4717,12 @@
        "url": "https://www.wsoctv.com/your704/queen-city-restaurants-earn-michelin-guide-honors/IC3JDS6V3JARPOIFABPKP7SVJI/",
        "date": "2026-10-22",
        "label": "WSOC"
+      },
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
       }
      ],
      "rank": 1
@@ -5146,6 +5320,27 @@
       }
      ],
      "rank": 19
+    },
+    {
+     "name": "Juicy Dumpling",
+     "area": "University City",
+     "address": "8933 J M Keynes Dr Ste 1, Charlotte, NC 28262",
+     "website": "https://www.google.com/maps/search/?api=1&query=Juicy+Dumpling+8933+J+M+Keynes+Dr+Charlotte",
+     "price": "$",
+     "cuisine": "Dumplings, Chinese comfort food",
+     "why": "Handmade dumpling shop near UNC Charlotte with pork soup dumplings and spicy chicken wontons around $13, plus chocolate dumplings for dessert. Axios named it one of the best openings of 2026.",
+     "score": 1.0,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.axios.com/local/charlotte/2026/12/18/charlotte-best-new-restaurants-2026",
+       "date": "2026-12-18",
+       "label": "Axios Charlotte"
+      }
+     ],
+     "rank": 20
     }
    ]
   },
@@ -5777,6 +5972,27 @@
      "rank": 7
     },
     {
+     "name": "Ken Cooks",
+     "area": "West Charlotte",
+     "address": "430 Old Little Rock Rd, Charlotte, NC 28214",
+     "website": "https://www.google.com/maps/search/?api=1&query=Ken+Cooks+430+Old+Little+Rock+Rd+Charlotte",
+     "price": "$",
+     "cuisine": "Fried chicken and soul food sides",
+     "why": "Little-known west side kitchen that the Observer's food reporter picked over every big-name spot as his best meal of 2026.",
+     "score": 2,
+     "threads": 0,
+     "guides": 1,
+     "sources": [
+      {
+       "type": "article",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/best-meals-ate-2026-newsroom-100000812.html",
+       "date": "2026-12-12",
+       "label": "yahoo.com"
+      }
+     ],
+     "rank": 8
+    },
+    {
      "name": "Kopper Kettle",
      "area": "Pineville",
      "address": "11000 Nations Ford Rd, Pineville, NC 28134",
@@ -5795,7 +6011,7 @@
        "label": "WBTV"
       }
      ],
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "Crispy Banh Mi",
@@ -5816,7 +6032,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 9
+     "rank": 10
     },
     {
      "name": "King of Spicy",
@@ -5837,7 +6053,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "Malaya Kitchen",
@@ -5858,7 +6074,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Nile Ethiopian Restaurant & Grocery",
@@ -5879,7 +6095,7 @@
        "label": "Charlotte's Got A Lot"
       }
      ],
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Rice and Spice",
@@ -5900,7 +6116,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Saigon Palace",
@@ -5921,7 +6137,7 @@
        "label": "Axios Charlotte"
       }
      ],
-     "rank": 14
+     "rank": 15
     }
    ]
   }
