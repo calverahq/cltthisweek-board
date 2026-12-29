@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "weekOf": "2026-12-28",
   "coverage": "2026-12-28 to 2027-01-31",
   "featured": {
@@ -64,63 +64,63 @@
   ],
   "forecast": [
    {
-    "date": "2026-12-28",
-    "hi": 54,
-    "lo": 31,
-    "sky": "Sunny",
-    "wind": "NW 10 to 13 mph",
-    "gust": 28,
-    "detail": "Sunny, with a high near 54. Northwest wind 10 to 13 mph, with gusts as high as 28 mph.",
-    "night": "Mostly clear, low 31°"
-   },
-   {
     "date": "2026-12-29",
-    "hi": 51,
-    "lo": 30,
-    "sky": "Increasing clouds",
+    "hi": 49,
+    "lo": 29,
+    "sky": "Chance of rain, then increasing clouds",
+    "rain": 40,
     "wind": "W 5 to 9 mph",
-    "gust": 20,
-    "detail": "Patchy fog before 8am.  Otherwise, increasing clouds, with a high near 51. Calm wind becoming west 5 to 9 mph in the afternoon. Winds could gust as high as 20 mph.",
-    "night": "Mostly clear, low 30°"
+    "gust": 18,
+    "detail": "A 40 percent chance of rain, mainly between 4pm and 5pm.  Increasing clouds, with a high near 49. Calm wind becoming west 5 to 9 mph in the afternoon. Winds could gust as high as 18 mph.",
+    "night": "Mostly clear, low 29°"
    },
    {
     "date": "2026-12-30",
-    "hi": 53,
-    "lo": 28,
-    "sky": "Sunny",
-    "wind": "NW 3 to 6 mph",
-    "detail": "Sunny, with a high near 53. Northwest wind 3 to 6 mph.",
-    "night": "Partly cloudy, low 28°"
+    "hi": 50,
+    "lo": 25,
+    "sky": "Increasing clouds",
+    "wind": "NW 6 mph",
+    "detail": "Increasing clouds, with a high near 50. Northwest wind around 6 mph.",
+    "night": "Partly cloudy, low 25°"
    },
    {
     "date": "2026-12-31",
-    "hi": 53,
-    "lo": 30,
+    "hi": 50,
+    "lo": 26,
     "sky": "Sunny",
-    "detail": "Sunny, with a high near 53.",
-    "night": "Mostly clear, low 30°"
+    "detail": "Sunny, with a high near 50. Calm wind.",
+    "night": "Mostly clear, low 26°"
    },
    {
     "date": "2027-01-01",
-    "hi": 55,
+    "hi": 52,
     "lo": 34,
     "sky": "Mostly sunny",
-    "detail": "Mostly sunny, with a high near 55.",
+    "detail": "Mostly sunny, with a high near 52.",
     "night": "Partly cloudy, low 34°"
    },
    {
     "date": "2027-01-02",
-    "hi": 54,
-    "lo": 31,
-    "sky": "Sunny",
-    "detail": "Sunny, with a high near 54.",
-    "night": "Mostly clear, low 31°"
+    "hi": 55,
+    "lo": 30,
+    "sky": "Mostly sunny",
+    "detail": "Mostly sunny, with a high near 55.",
+    "night": "Mostly clear, low 30°"
    },
    {
     "date": "2027-01-03",
-    "hi": 54,
+    "hi": 49,
+    "lo": 28,
     "sky": "Mostly sunny",
-    "detail": "Mostly sunny, with a high near 54."
+    "detail": "Mostly sunny, with a high near 49.",
+    "night": "Partly cloudy, low 28°"
+   },
+   {
+    "date": "2027-01-04",
+    "hi": 48,
+    "sky": "Partly sunny",
+    "rain": 30,
+    "detail": "A 30 percent chance of rain.  Partly sunny, with a high near 48."
    }
   ],
   "forecastSource": "https://forecast.weather.gov/MapClick.php?lat=35.2271&lon=-80.8431",
@@ -4111,7 +4111,7 @@
    "free": true,
    "priceTier": "free",
    "url": "https://triplecbrewing.com/live-music-events",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "gameKind": "Themed",
    "note": "Themes: Dec 30 Sabrina Carpenter; Jan 6 Friends. Free to play, 7–9 PM.",
    "endTime": "9:00 PM",
@@ -4628,9 +4628,9 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "Host: Gerardo.",
+   "note": "Host: Gerardo. Dec 29: House of Relics Trivia Night with $5 featured pints, 7–9 PM (per HOP CLT).",
    "url": "https://www.mindlessminutiatrivia.com/weekly-charlotte-trivia",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
@@ -4675,9 +4675,9 @@
    "tag": "Trivia",
    "price": "Free",
    "free": true,
-   "note": "Mindless Minutia trivia every Tuesday. Host: Ryce. On break until Jan 12, 2027 (per HOP CLT).",
+   "note": "Mindless Minutia trivia every Tuesday. Host: Ryce. No trivia Dec 29 or Jan 5; back Jan 12, 2027.",
    "url": "https://hopclt.com/trivia-nights-charlotte",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "priceTier": "free",
    "zone": "charlotte",
    "gameKind": "General knowledge",
@@ -5983,31 +5983,6 @@
    "kids": true,
    "unconfirmedTime": true,
    "id": "e250"
-  },
-  {
-   "kind": "dated",
-   "start": "2026-11-09",
-   "end": "2026-12-28",
-   "onDays": [
-    "Mon"
-   ],
-   "time": "11:30 AM",
-   "endTime": "12:00 PM",
-   "title": "Buds & Bubbles",
-   "venue": "North County Regional Library",
-   "area": "Huntersville",
-   "zone": "nearby",
-   "cat": "family",
-   "tag": "Kids Activity",
-   "price": "Free",
-   "free": true,
-   "priceTier": "free",
-   "note": "Outdoor deck garden program",
-   "url": "https://cmlibrary.bibliocommons.com/v2/events/6a7ce625452bb101b574c345",
-   "checked": "2026-12-14",
-   "kids": true,
-   "kidsOnly": true,
-   "id": "e251"
   },
   {
    "kind": "dated",
@@ -10901,6 +10876,48 @@
    "end": "2027-01-31",
    "checked": "2026-12-28",
    "id": "e476"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "time": "7:00 PM",
+   "cat": "games",
+   "zone": "nearby",
+   "url": "https://hopclt.com/trivia-nights-charlotte",
+   "checked": "2026-12-29",
+   "endTime": "9:00 PM",
+   "title": "Trivia: Year in Review 2026",
+   "venue": "Ghostface Brewing",
+   "area": "Mooresville",
+   "tag": "Trivia",
+   "gameKind": "Themed",
+   "note": "One-off trivia on everything that happened in 2026.",
+   "id": "e477",
+   "price": "See venue",
+   "free": false,
+   "priceTier": "varies"
+  },
+  {
+   "kind": "dated",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "time": "7:00 PM",
+   "cat": "games",
+   "zone": "nearby",
+   "url": "https://hopclt.com/trivia-nights-charlotte",
+   "checked": "2026-12-29",
+   "endTime": "8:00 PM",
+   "title": "Family Feud Game Night",
+   "venue": "Royal Bliss Brewing",
+   "area": "Denver",
+   "tag": "Survey Says",
+   "gameKind": "Survey Says",
+   "note": "One-night Family Feud-style game night.",
+   "id": "e478",
+   "price": "See venue",
+   "free": false,
+   "priceTier": "varies"
   }
  ],
  "deals": [
@@ -12945,6 +12962,15 @@
      "st": "36th Street",
      "mi": 0.2
     }
+   },
+   "Ghostface Brewing": {
+    "lat": 35.58163,
+    "lon": -80.81511
+   },
+   "Royal Bliss Brewing": {
+    "lat": 35.53125,
+    "lon": -81.0298,
+    "approx": true
    }
   },
   "stations": [

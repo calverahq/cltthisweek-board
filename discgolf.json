@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 9,
+   "players": 10,
    "cap": 84,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 32,
+   "players": 37,
    "cap": null,
    "regOpen": true
   },
@@ -58,7 +58,22 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 13,
+   "players": 14,
+   "cap": null,
+   "regOpen": true
+  },
+  {
+   "name": "Chain Reactions Winter Series #3 (Y6) @Bradford",
+   "url": "https://www.discgolfscene.com/tournaments/Chain_Reactions_Winter_Series_3_Y6_atBradford_2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "tier": "",
+   "format": "Flex start",
+   "course": "Robert Caldwell Bradford Park",
+   "city": "Huntersville",
+   "state": "NC",
+   "close": true,
+   "players": null,
    "cap": null,
    "regOpen": true
   },
