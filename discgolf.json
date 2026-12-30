@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
+  {
+   "name": "Charlotte Roar Warmup Flex @ The Gully Powered by MVP Disc Sports & GMT",
+   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_at_The_Gully_Powered_by_MVP_Disc_Sports_and_GMT_2027",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "tier": "",
+   "format": "",
+   "course": "Robert L. Smith Park",
+   "city": "Charlotte",
+   "state": "NC",
+   "close": true,
+   "players": 3,
+   "cap": 20,
+   "regOpen": true
+  },
   {
    "name": "Charlotte Roar Warmup Flex Powered by MVP Disc Sports & GMT",
    "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
@@ -13,7 +28,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 10,
+   "players": 14,
    "cap": 84,
    "regOpen": true
   },
@@ -28,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 227,
+   "players": 230,
    "cap": null,
    "regOpen": true
   },
@@ -43,7 +58,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 37,
+   "players": 43,
    "cap": null,
    "regOpen": true
   },
@@ -58,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 14,
+   "players": 16,
    "cap": null,
    "regOpen": true
   },
@@ -88,7 +103,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 5,
+   "players": 7,
    "cap": 100,
    "regOpen": true
   },
