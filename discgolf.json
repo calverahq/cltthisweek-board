@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
+  {
+   "name": "Charlotte Roar Warmup At The Ravine Flex Powered by MVP Disc Sports & GMT",
+   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "tier": "PDGA C-tier",
+   "format": "",
+   "course": "Robert L. Smith Park",
+   "city": "Charlotte",
+   "state": "NC",
+   "close": true,
+   "players": 21,
+   "cap": 84,
+   "regOpen": true
+  },
   {
    "name": "Charlotte Roar Warmup Flex @ The Gully Powered by MVP Disc Sports & GMT",
    "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_at_The_Gully_Powered_by_MVP_Disc_Sports_and_GMT_2027",
@@ -13,23 +28,8 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 3,
-   "cap": 20,
-   "regOpen": true
-  },
-  {
-   "name": "Charlotte Roar Warmup Flex Powered by MVP Disc Sports & GMT",
-   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Robert L. Smith Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 14,
-   "cap": 84,
+   "players": 5,
+   "cap": 88,
    "regOpen": true
   },
   {
@@ -43,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 230,
+   "players": 233,
    "cap": null,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 43,
+   "players": 54,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 16,
+   "players": 18,
    "cap": null,
    "regOpen": true
   },
@@ -88,7 +88,7 @@
    "city": "Huntersville",
    "state": "NC",
    "close": true,
-   "players": null,
+   "players": 2,
    "cap": null,
    "regOpen": true
   },
@@ -150,7 +150,7 @@
    "close": true,
    "players": null,
    "cap": null,
-   "regOpen": false
+   "regOpen": true
   },
   {
    "name": "Charlotte Masters Championship Presented by Innova",
