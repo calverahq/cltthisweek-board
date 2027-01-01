@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
   {
@@ -13,7 +13,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 21,
+   "players": 39,
    "cap": 84,
    "regOpen": true
   },
@@ -22,13 +22,13 @@
    "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_at_The_Gully_Powered_by_MVP_Disc_Sports_and_GMT_2027",
    "start": "2027-01-01",
    "end": "2027-01-01",
-   "tier": "",
+   "tier": "PDGA C-tier",
    "format": "",
    "course": "Robert L. Smith Park",
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 5,
+   "players": 6,
    "cap": 88,
    "regOpen": true
   },
@@ -43,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 233,
+   "players": 232,
    "cap": null,
    "regOpen": true
   },
@@ -58,7 +58,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 54,
+   "players": 55,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +73,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 18,
+   "players": 19,
    "cap": null,
    "regOpen": true
   },
@@ -103,9 +103,24 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 7,
+   "players": 8,
    "cap": 100,
    "regOpen": true
+  },
+  {
+   "name": "Boyd Hill Blizzard",
+   "url": "https://www.discgolfscene.com/tournaments/Boyd_Hill_Blizzard_2027",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "tier": "PDGA C-tier",
+   "format": "",
+   "course": "Boyd Hill",
+   "city": "Rock Hill",
+   "state": "SC",
+   "close": false,
+   "players": null,
+   "cap": null,
+   "regOpen": false
   },
   {
    "name": "2027 Double Down Dubs Run Kickoff (USDGC Dubs Qualifier)",
@@ -163,7 +178,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 16,
+   "players": 17,
    "cap": null,
    "regOpen": true
   },
