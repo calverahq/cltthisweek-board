@@ -1,37 +1,7 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "https://www.discgolfscene.com",
  "tournaments": [
-  {
-   "name": "Charlotte Roar Warmup At The Ravine Flex Powered by MVP Disc Sports & GMT",
-   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_Powered_by_MVP_Disc_Sports_and_GMT_2027",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Robert L. Smith Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 39,
-   "cap": 84,
-   "regOpen": true
-  },
-  {
-   "name": "Charlotte Roar Warmup Flex @ The Gully Powered by MVP Disc Sports & GMT",
-   "url": "https://www.discgolfscene.com/tournaments/Charlotte_Roar_Warmup_Flex_at_The_Gully_Powered_by_MVP_Disc_Sports_and_GMT_2027",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "tier": "PDGA C-tier",
-   "format": "",
-   "course": "Robert L. Smith Park",
-   "city": "Charlotte",
-   "state": "NC",
-   "close": true,
-   "players": 6,
-   "cap": 88,
-   "regOpen": true
-  },
   {
    "name": "2027 Charlotte Roar - Presented by MVP Disc Sports and GMT, Powered by Infinite Discs",
    "url": "https://www.discgolfscene.com/tournaments/2026_Charlotte_Roar_Presented_by_MVP_Discs_and_GMT_Powered_by_Infinite_Discs_2027",
@@ -43,9 +13,9 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 232,
+   "players": 233,
    "cap": null,
-   "regOpen": true
+   "regOpen": false
   },
   {
    "name": "Chain Reactions Winter Series #2 (Y6) @Stumpy Creek",
@@ -58,7 +28,7 @@
    "city": "Mooresville",
    "state": "NC",
    "close": false,
-   "players": 55,
+   "players": 62,
    "cap": null,
    "regOpen": true
   },
@@ -73,7 +43,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 19,
+   "players": 22,
    "cap": null,
    "regOpen": true
   },
@@ -88,7 +58,7 @@
    "city": "Huntersville",
    "state": "NC",
    "close": true,
-   "players": 2,
+   "players": 3,
    "cap": null,
    "regOpen": true
   },
@@ -103,12 +73,12 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 8,
+   "players": 9,
    "cap": 100,
    "regOpen": true
   },
   {
-   "name": "Boyd Hill Blizzard",
+   "name": "Boyd Hill Blizzard sponsored by Get Out and Throw",
    "url": "https://www.discgolfscene.com/tournaments/Boyd_Hill_Blizzard_2027",
    "start": "2027-01-30",
    "end": "2027-01-30",
@@ -120,7 +90,7 @@
    "close": false,
    "players": null,
    "cap": null,
-   "regOpen": false
+   "regOpen": true
   },
   {
    "name": "2027 Double Down Dubs Run Kickoff (USDGC Dubs Qualifier)",
@@ -148,7 +118,7 @@
    "city": "Indian Trail",
    "state": "NC",
    "close": false,
-   "players": 2,
+   "players": 4,
    "cap": 124,
    "regOpen": true
   },
@@ -178,7 +148,7 @@
    "city": "Charlotte",
    "state": "NC",
    "close": true,
-   "players": 17,
+   "players": 18,
    "cap": null,
    "regOpen": true
   },
